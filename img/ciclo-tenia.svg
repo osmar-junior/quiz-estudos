@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" class="fig fig-ciclo-tenia" role="img">
+  <style>
+    .fig .caixa { fill: var(--fig-orgao, #F4F2FA); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .caixa.hum { fill: var(--fig-hum, #FBEBD5); }
+    .fig .caixa.amb { fill: var(--fig-amb, #DDF0E6); }
+    .fig .caixa.hosp { fill: var(--fig-hosp, #E6E2FA); }
+    .fig .txt { fill: var(--fig-linha, #1C1838); font: 500 13.5px system-ui, sans-serif; text-anchor: middle; }
+    .fig .trilha { fill: none; stroke: var(--fig-seta, #6B6788); stroke-width: 2.2; }
+    .fig .ponta { fill: var(--fig-seta, #6B6788); }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .titulo { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; }
+  </style>
+  <line class="trilha" x1="240" y1="83.0" x2="240.0" y2="109.0"/><path class="ponta" d="M240.0 118.0 L246.0 103.0 L234.0 103.0 Z"/>
+  <line class="trilha" x1="214" y1="179.0" x2="146.8" y2="220.8"/><path class="ponta" d="M139.2 225.5 L155.1 222.7 L148.7 212.5 Z"/>
+  <line class="trilha" x1="266" y1="179.0" x2="333.2" y2="220.8"/><path class="ponta" d="M340.8 225.5 L331.3 212.5 L324.9 222.7 Z"/>
+  <line class="trilha" x1="118" y1="287.0" x2="118.0" y2="313.0"/><path class="ponta" d="M118.0 322.0 L124.0 307.0 L112.0 307.0 Z"/>
+  <line class="trilha" x1="118" y1="383.0" x2="118.0" y2="409.0"/><path class="ponta" d="M118.0 418.0 L124.0 403.0 L112.0 403.0 Z"/>
+  <line class="trilha" x1="362" y1="287.0" x2="362.0" y2="313.0"/><path class="ponta" d="M362.0 322.0 L368.0 307.0 L356.0 307.0 Z"/>
+  <path class="trilha" d="M25.0 448 L14 448 L14 52 L139.0 52"/>
+  <path class="ponta" d="M148.0 52.0 L133.0 46.0 L133.0 58.0 Z"/>
+  <rect class="caixa hum" x="147.0" y="21.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="240.0" y="43.5" dominant-baseline="central">Tênia adulta no intestino</text>
+  <text class="txt" x="240.0" y="60.5" dominant-baseline="central">humano (teníase)</text>
+  <g class="num"><circle cx="151.0" cy="25.0" r="13"/><text x="151.0" y="25.0">1</text></g>
+  <rect class="caixa amb" x="147.0" y="117.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="240.0" y="139.5" dominant-baseline="central">Ovos eliminados</text>
+  <text class="txt" x="240.0" y="156.5" dominant-baseline="central">nas fezes humanas</text>
+  <g class="num"><circle cx="151.0" cy="121.0" r="13"/><text x="151.0" y="121.0">2</text></g>
+  <rect class="caixa hosp" x="25.0" y="225.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="118.0" y="247.5" dominant-baseline="central">Porco ingere</text>
+  <text class="txt" x="118.0" y="264.5" dominant-baseline="central">os ovos</text>
+  <g class="num"><circle cx="29.0" cy="229.0" r="13"/><text x="29.0" y="229.0">3</text></g>
+  <rect class="caixa hosp" x="25.0" y="321.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="118.0" y="343.5" dominant-baseline="central">Cisticercos na</text>
+  <text class="txt" x="118.0" y="360.5" dominant-baseline="central">carne do porco</text>
+  <g class="num"><circle cx="29.0" cy="325.0" r="13"/><text x="29.0" y="325.0">4</text></g>
+  <rect class="caixa hum" x="25.0" y="417.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="118.0" y="439.5" dominant-baseline="central">Pessoa come a carne</text>
+  <text class="txt" x="118.0" y="456.5" dominant-baseline="central">crua ou malcozida</text>
+  <g class="num"><circle cx="29.0" cy="421.0" r="13"/><text x="29.0" y="421.0">5</text></g>
+  <rect class="caixa hum" x="269.0" y="225.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="362.0" y="247.5" dominant-baseline="central">Pessoa ingere ovos</text>
+  <text class="txt" x="362.0" y="264.5" dominant-baseline="central">em água ou alimentos</text>
+  <g class="num"><circle cx="273.0" cy="229.0" r="13"/><text x="273.0" y="229.0">6</text></g>
+  <rect class="caixa hum" x="269.0" y="321.0" width="186" height="62" rx="14"/>
+  <text class="txt" x="362.0" y="343.5" dominant-baseline="central">Cisticercos em músculos</text>
+  <text class="txt" x="362.0" y="360.5" dominant-baseline="central">e cérebro (cisticercose)</text>
+  <g class="num"><circle cx="273.0" cy="325.0" r="13"/><text x="273.0" y="325.0">7</text></g>
+</svg>

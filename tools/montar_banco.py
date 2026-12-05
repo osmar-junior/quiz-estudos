@@ -24,6 +24,12 @@ ASSUNTOS = [
 # Figuras (img/<nome>.svg) com o texto alternativo lido por leitores de tela.
 FIGURAS = {
     "coracao": "Esquema do coração em vista frontal, com cavidades, valvas e grandes vasos numerados de 1 a 12. Azul indica sangue pobre em oxigênio e vermelho, sangue rico em oxigênio.",
+    "vias-aereas": "Esquema do sistema respiratório em vista frontal, com vias aéreas, pulmões, alvéolos e diafragma numerados de 1 a 10. O pulmão à esquerda de quem olha tem três lobos e o outro tem dois lobos e uma reentrância para o coração.",
+    "alveolo": "Esquema de um alvéolo pulmonar ligado a um bronquíolo e envolvido por um capilar. O capilar vai do azul (ponto 3) ao vermelho (ponto 4). A seta A vai do alvéolo para o sangue e a seta B, do sangue para o alvéolo.",
+    "ventilacao": "Dois painéis do tórax. No A, a caixa torácica está ampliada, o diafragma está mais baixo e achatado, e uma seta mostra o ar entrando. No B, a caixa torácica está menor, o diafragma está em cúpula, mais alto, e uma seta mostra o ar saindo.",
+    "ciclo-ascaris": "Ciclo do Ascaris lumbricoides em seis etapas: 1 ovos nas fezes, 2 ovos no solo, na água e nos alimentos, 3 pessoa ingere os ovos e as larvas saem no intestino, 4 larvas vão pelo sangue ao fígado, coração e pulmões, 5 larvas sobem pela traqueia e são engolidas, 6 vermes adultos no intestino delgado.",
+    "ciclo-schistosoma": "Ciclo do Schistosoma mansoni em seis etapas: 1 vermes adultos nas veias do sistema porta, 2 ovos nas fezes, 3 ovos na água doce liberam larvas, 4 larvas penetram no caramujo Biomphalaria, 5 caramujo libera cercárias na água, 6 cercárias penetram na pele humana.",
+    "ciclo-tenia": "Ciclo da Taenia solium: 1 tênia adulta no intestino humano (teníase), 2 ovos nas fezes; de um lado, 3 porco ingere os ovos, 4 cisticercos na carne do porco, 5 pessoa come a carne crua ou malcozida, voltando a 1; do outro, 6 pessoa ingere ovos em água ou alimentos, 7 cisticercos em músculos e cérebro (cisticercose).",
     "circulacao": "Esquema da circulação dupla: coração com quatro cavidades numeradas de 1 a 4, pulmões, tecidos do corpo e quatro vasos numerados de 5 a 8, com setas indicando o sentido do sangue.",
 }
 

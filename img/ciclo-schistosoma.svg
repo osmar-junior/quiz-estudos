@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" class="fig fig-ciclo-schistosoma" role="img">
+  <style>
+    .fig .caixa { fill: var(--fig-orgao, #F4F2FA); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .caixa.hum { fill: var(--fig-hum, #FBEBD5); }
+    .fig .caixa.amb { fill: var(--fig-amb, #DDF0E6); }
+    .fig .caixa.hosp { fill: var(--fig-hosp, #E6E2FA); }
+    .fig .txt { fill: var(--fig-linha, #1C1838); font: 500 13.5px system-ui, sans-serif; text-anchor: middle; }
+    .fig .trilha { fill: none; stroke: var(--fig-seta, #6B6788); stroke-width: 2.2; }
+    .fig .ponta { fill: var(--fig-seta, #6B6788); }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .titulo { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; }
+  </style>
+  <ellipse class="trilha" cx="300" cy="240" rx="218" ry="186"/>
+  <path class="ponta" d="M417.1 82.9 L406.3 70.9 L401.0 81.7 Z"/>
+  <path class="ponta" d="M518.0 249.0 L524.0 234.0 L512.0 234.0 Z"/>
+  <path class="ponta" d="M400.9 405.1 L417.0 403.8 L411.7 393.0 Z"/>
+  <path class="ponta" d="M182.9 397.1 L193.7 409.1 L199.0 398.3 Z"/>
+  <path class="ponta" d="M82.0 231.0 L76.0 246.0 L88.0 246.0 Z"/>
+  <path class="ponta" d="M199.1 74.9 L183.0 76.2 L188.3 87.0 Z"/>
+  <rect class="caixa hum" x="212.0" y="23.0" width="176" height="62" rx="14"/>
+  <text class="txt" x="300.0" y="45.5" dominant-baseline="central">Vermes adultos nas</text>
+  <text class="txt" x="300.0" y="62.5" dominant-baseline="central">veias do sistema porta</text>
+  <g class="num"><circle cx="216.0" cy="27.0" r="13"/><text x="216.0" y="27.0">1</text></g>
+  <rect class="caixa amb" x="400.8" y="116.0" width="176" height="62" rx="14"/>
+  <text class="txt" x="488.8" y="138.5" dominant-baseline="central">Ovos eliminados</text>
+  <text class="txt" x="488.8" y="155.5" dominant-baseline="central">nas fezes</text>
+  <g class="num"><circle cx="404.8" cy="120.0" r="13"/><text x="404.8" y="120.0">2</text></g>
+  <rect class="caixa amb" x="400.8" y="302.0" width="176" height="62" rx="14"/>
+  <text class="txt" x="488.8" y="324.5" dominant-baseline="central">Ovos na água doce</text>
+  <text class="txt" x="488.8" y="341.5" dominant-baseline="central">liberam larvas</text>
+  <g class="num"><circle cx="404.8" cy="306.0" r="13"/><text x="404.8" y="306.0">3</text></g>
+  <rect class="caixa hosp" x="212.0" y="395.0" width="176" height="62" rx="14"/>
+  <text class="txt" x="300.0" y="417.5" dominant-baseline="central">Larvas penetram no</text>
+  <text class="txt" x="300.0" y="434.5" dominant-baseline="central">caramujo <tspan font-style="italic">Biomphalaria</tspan></text>
+  <g class="num"><circle cx="216.0" cy="399.0" r="13"/><text x="216.0" y="399.0">4</text></g>
+  <rect class="caixa hosp" x="23.2" y="302.0" width="176" height="62" rx="14"/>
+  <text class="txt" x="111.2" y="324.5" dominant-baseline="central">Caramujo libera</text>
+  <text class="txt" x="111.2" y="341.5" dominant-baseline="central">cercárias na água</text>
+  <g class="num"><circle cx="27.2" cy="306.0" r="13"/><text x="27.2" y="306.0">5</text></g>
+  <rect class="caixa hum" x="23.2" y="116.0" width="176" height="62" rx="14"/>
+  <text class="txt" x="111.2" y="138.5" dominant-baseline="central">Cercárias penetram</text>
+  <text class="txt" x="111.2" y="155.5" dominant-baseline="central">na pele humana</text>
+  <g class="num"><circle cx="27.2" cy="120.0" r="13"/><text x="27.2" y="120.0">6</text></g>
+</svg>

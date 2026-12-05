@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 470" class="fig fig-vias" role="img">
+  <style>
+    .fig .via { fill: var(--fig-orgao, #F4F2FA); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .tb { fill: none; stroke: var(--fig-linha, #1C1838); stroke-linecap: round; }
+    .fig .tbi { fill: none; stroke: var(--fig-orgao, #F4F2FA); stroke-linecap: round; }
+    .fig .anel { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .pulmao { fill: var(--fig-pulmao, #F5D5DA); stroke: var(--fig-pulmao-borda, #B85A6E); stroke-width: 2; }
+    .fig .fissura { fill: none; stroke: var(--fig-pulmao-borda, #B85A6E); stroke-width: 1.8; stroke-dasharray: 5 4; }
+    .fig .bronq { fill: none; stroke: var(--fig-linha, #1C1838); stroke-width: 3; stroke-linecap: round; }
+    .fig .alv { fill: var(--fig-orgao, #F4F2FA); stroke: var(--fig-linha, #1C1838); stroke-width: 1.4; }
+    .fig .diaf { fill: none; stroke: var(--fig-musc-borda, #A3584A); stroke-width: 12; stroke-linecap: round; }
+    .fig .diafi { fill: none; stroke: var(--fig-musc, #E9B8AC); stroke-width: 8; stroke-linecap: round; }
+    .fig .coracao { fill: none; stroke: var(--fig-seta, #6B6788); stroke-width: 1.6; stroke-dasharray: 4 4; }
+    .fig .leve { fill: var(--fig-seta, #6B6788); font: 500 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .guia { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Coração (referência, atrás dos pulmões) -->
+  <ellipse class="coracao" cx="228" cy="372" rx="40" ry="44"/>
+  <text class="leve" x="232" y="376">coração</text>
+
+  <!-- Pulmão direito da pessoa (à esquerda de quem olha): 3 lobos -->
+  <path class="pulmao" d="M186 206 Q120 192 84 252 Q52 322 58 402 Q62 434 98 430 L178 418 Q192 416 192 402 L192 232 Q192 210 186 206 Z"/>
+  <path class="fissura" d="M66 284 Q122 336 168 420"/>
+  <path class="fissura" d="M104 318 Q150 314 192 318"/>
+  <!-- Pulmão esquerdo: 2 lobos e reentrância do coração -->
+  <path class="pulmao" d="M234 206 Q300 192 336 252 Q368 322 362 402 Q358 434 322 430 L282 424 Q262 420 266 402 Q272 372 260 346 Q252 332 236 328 L232 232 Q232 210 234 206 Z"/>
+  <path class="fissura" d="M354 284 Q306 338 290 426"/>
+
+  <!-- Cavidade nasal, faringe, laringe e traqueia -->
+  <rect class="via" x="160" y="14" width="100" height="56" rx="24"/>
+  <line class="anel" x1="210" y1="22" x2="210" y2="62"/>
+  <rect class="via" x="196" y="68" width="28" height="50"/>
+  <path class="via" d="M186 116 L234 116 L226 164 L194 164 Z"/>
+  <rect class="via" x="198" y="162" width="24" height="94"/>
+  <line class="anel" x1="200" y1="174" x2="220" y2="174"/><line class="anel" x1="200" y1="186" x2="220" y2="186"/>
+  <line class="anel" x1="200" y1="198" x2="220" y2="198"/><line class="anel" x1="200" y1="210" x2="220" y2="210"/>
+  <line class="anel" x1="200" y1="222" x2="220" y2="222"/><line class="anel" x1="200" y1="234" x2="220" y2="234"/>
+  <line class="anel" x1="200" y1="246" x2="220" y2="246"/>
+
+  <!-- Brônquios -->
+  <path class="tb" d="M206 252 L150 304 M214 252 L270 304" stroke-width="18"/>
+  <path class="tbi" d="M206 250 L150 304 M214 250 L270 304" stroke-width="13"/>
+  <!-- Bronquíolos -->
+  <path class="bronq" d="M150 304 L112 342 M150 304 L134 366 M134 366 L120 392 M112 342 L90 356"/>
+  <path class="bronq" d="M270 304 L310 340 M270 304 L292 362 M310 340 L330 356 M292 362 L304 388"/>
+  <!-- Alvéolos (cacho na ponta de um bronquíolo) -->
+  <g>
+    <circle class="alv" cx="82" cy="362" r="7"/><circle class="alv" cx="92" cy="370" r="7"/><circle class="alv" cx="78" cy="374" r="7"/>
+    <circle class="alv" cx="88" cy="382" r="7"/><circle class="alv" cx="98" cy="360" r="6"/>
+  </g>
+
+  <!-- Diafragma -->
+  <path class="diaf" d="M36 452 Q210 388 384 452"/>
+  <path class="diafi" d="M36 452 Q210 388 384 452"/>
+
+  <!-- Numeração -->
+  <line class="guia" x1="146" y1="42" x2="160" y2="42"/>
+  <g class="num"><circle cx="132" cy="42" r="14"/><text x="132" y="42">1</text></g>
+  <line class="guia" x1="182" y1="93" x2="196" y2="93"/>
+  <g class="num"><circle cx="168" cy="93" r="14"/><text x="168" y="93">2</text></g>
+  <line class="guia" x1="230" y1="140" x2="250" y2="140"/>
+  <g class="num"><circle cx="264" cy="140" r="14"/><text x="264" y="140">3</text></g>
+  <line class="guia" x1="222" y1="200" x2="250" y2="200"/>
+  <g class="num"><circle cx="264" cy="200" r="14"/><text x="264" y="200">4</text></g>
+  <g class="num"><circle cx="252" cy="276" r="13"/><text x="252" y="276">5</text></g>
+  <line class="guia" x1="318" y1="346" x2="336" y2="330"/>
+  <g class="num"><circle cx="346" cy="322" r="13"/><text x="346" y="322">6</text></g>
+  <line class="guia" x1="76" y1="378" x2="62" y2="390"/>
+  <g class="num"><circle cx="54" cy="398" r="13"/><text x="54" y="398">7</text></g>
+  <g class="num"><circle cx="118" cy="262" r="14"/><text x="118" y="262">8</text></g>
+  <g class="num"><circle cx="304" cy="262" r="14"/><text x="304" y="262">9</text></g>
+  <g class="num"><circle cx="384" cy="436" r="14"/><text x="384" y="436">10</text></g>
+</svg>

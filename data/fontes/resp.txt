@@ -658,3 +658,159 @@ Q: Na intoxicação por monóxido de carbono, a vítima muitas vezes não sente 
   > Isso não explica a ausência de falta de ar.
 - O CO aumenta a produção de hemácias, compensando a falta de oxigênio.
   > O CO não estimula imediatamente a produção de hemácias.
+
+#! Questões com figura (resp-051 a resp-061)
+
+## resp-051 | 1 | Vias aéreas (esquema)
+IMG: vias-aereas
+Q: No esquema do sistema respiratório, qual número indica a **traqueia**?
+- 3
+  > O 3 é a laringe, onde ficam a epiglote e as pregas vocais.
+* 4
+  > O 4 é a traqueia, tubo reforçado por anéis de cartilagem que ligam a laringe aos brônquios.
+- 2
+  > O 2 é a faringe, comum aos sistemas respiratório e digestório.
+- 5
+  > O 5 é um brônquio, ramificação da traqueia que entra no pulmão.
+- 1
+  > O 1 representa as cavidades nasais.
+
+## resp-052 | 1 | Vias aéreas (esquema)
+IMG: vias-aereas
+Q: Qual número do esquema indica o órgão que também faz parte do sistema digestório?
+* 2
+  > O 2 é a faringe, por onde passam tanto o ar quanto o alimento.
+- 3
+  > O 3 é a laringe, exclusiva das vias aéreas.
+- 4
+  > O 4 é a traqueia, que conduz apenas o ar.
+- 1
+  > O 1 são as cavidades nasais, que filtram, aquecem e umedecem o ar.
+- 5
+  > O 5 é um brônquio, já dentro do pulmão.
+
+## resp-053 | 2 | Vias aéreas (esquema)
+IMG: vias-aereas
+Q: Em qual número do esquema ficam a **epiglote** e as **pregas vocais**?
+- 2
+  > A faringe é um canal de passagem, sem pregas vocais.
+* 3
+  > O 3 é a laringe: a epiglote fica na entrada dela e as pregas vocais, no seu interior.
+- 4
+  > A traqueia tem anéis de cartilagem, mas não abriga a epiglote.
+- 1
+  > As cavidades nasais têm pelos e muco, não pregas vocais.
+- 6
+  > O 6 é um bronquíolo, ramificação fina dentro do pulmão.
+
+## resp-054 | 2 | Pulmões (esquema)
+IMG: vias-aereas
+Q: No esquema, o pulmão 9 é menor e tem dois lobos, enquanto o pulmão 8 tem três. Essa diferença se relaciona com:
+- o fígado, que ocupa o lado do pulmão 9 e o empurra para cima.
+  > O fígado fica abaixo do diafragma, do lado do pulmão 8.
+* o espaço ocupado pelo coração, deslocado para o lado do pulmão 9.
+  > O pulmão 9 é o esquerdo da pessoa, que tem uma reentrância para acomodar o coração.
+- o fato de o pulmão 9 receber menos ar pelo brônquio 5.
+  > Os dois pulmões são ventilados normalmente.
+- a ausência de alvéolos no pulmão 9.
+  > Os dois pulmões têm milhões de alvéolos.
+- o diafragma 10, que é mais alto do lado do pulmão 8.
+  > A diferença de lobos se deve ao coração, não à altura do diafragma.
+
+## resp-055 | 2 | Mecânica respiratória (esquema)
+IMG: vias-aereas
+Q: Durante a inspiração, o que acontece com a estrutura 10?
+- Relaxa e sobe, diminuindo o volume do tórax.
+  > Isso acontece na expiração.
+* Contrai e desce, aumentando o volume do tórax.
+  > O 10 é o diafragma. Ao descer, ele amplia a caixa torácica, a pressão nos pulmões cai e o ar entra.
+- Contrai e sobe, empurrando o ar para dentro dos pulmões.
+  > O diafragma desce ao se contrair e não empurra o ar para dentro.
+- Permanece parada, pois só as costelas se movem.
+  > O diafragma é o principal músculo da respiração.
+- Relaxa e desce, aumentando a pressão nos pulmões.
+  > Ao relaxar, o diafragma sobe. E pressão interna maior faria o ar sair.
+
+## resp-056 | 3 | Vias aéreas (esquema)
+IMG: vias-aereas
+Q: Em qual número do esquema ocorre a hematose, e o que impede que o tubo 4 se feche?
+* 7; os anéis de cartilagem do tubo 4.
+  > O 7 são os alvéolos, onde o O~2~ passa para o sangue. Os anéis da traqueia mantêm o tubo sempre aberto.
+- 4; o muco produzido pelas células caliciformes.
+  > A traqueia não faz trocas gasosas, e o muco serve para reter partículas.
+- 5; a contração do diafragma.
+  > O brônquio conduz o ar, e o diafragma não sustenta a traqueia.
+- 1; a epiglote fechada.
+  > As cavidades nasais preparam o ar, e a epiglote só fecha ao engolir.
+- 6; os cílios do epitélio respiratório.
+  > O bronquíolo conduz o ar, e os cílios fazem a limpeza, não a sustentação.
+
+## resp-057 | 2 | Hematose (esquema)
+IMG: alveolo
+Q: No esquema do alvéolo, as setas A e B representam, respectivamente, a passagem de:
+* O~2~ para o sangue e CO~2~ para o alvéolo.
+  > A seta A vai do ar alveolar para o capilar (O~2~). A seta B vai do sangue para o alvéolo (CO~2~).
+- CO~2~ para o sangue e O~2~ para o alvéolo.
+  > O sentido está invertido: o sangue recebe O~2~ e libera CO~2~.
+- O~2~ para o sangue e O~2~ de volta para o alvéolo.
+  > A seta B representa o CO~2~ que sai do sangue.
+- nitrogênio para o sangue e O~2~ para o alvéolo.
+  > O nitrogênio não participa das trocas da hematose.
+- vapor d'água para o sangue e CO~2~ para o alvéolo.
+  > A seta A representa o oxigênio, o gás que o sangue precisa receber.
+
+## resp-058 | 3 | Hematose (esquema)
+IMG: alveolo
+Q: No esquema, o sangue chega ao alvéolo pelo ponto 3 e sai pelo ponto 4. De onde ele vem e para onde segue?
+- Vem da aorta e segue pelas veias cavas ao átrio direito.
+  > A aorta leva sangue ao corpo, não aos pulmões.
+* Vem da artéria pulmonar e segue pelas veias pulmonares ao átrio esquerdo.
+  > O sangue venoso chega pela artéria pulmonar, recebe O~2~ no alvéolo e volta oxigenado ao lado esquerdo do coração.
+- Vem das veias pulmonares e segue pela artéria pulmonar ao ventrículo direito.
+  > O trajeto está invertido.
+- Vem das veias cavas e segue direto para o ventrículo esquerdo.
+  > As veias cavas chegam ao átrio direito, não aos pulmões.
+- Vem da artéria pulmonar e segue pelas veias pulmonares ao átrio direito.
+  > As veias pulmonares desembocam no átrio esquerdo.
+
+## resp-059 | 2 | Hematose (esquema)
+IMG: alveolo
+Q: As trocas indicadas pelas setas A e B no esquema ocorrem por:
+- transporte ativo, com gasto de energia pelas células do alvéolo.
+  > Não há gasto de energia: os gases seguem a diferença de concentração.
+* difusão simples, de onde cada gás está mais concentrado para onde está menos.
+  > O ar alveolar tem mais O~2~ que o sangue que chega, e o sangue tem mais CO~2~ que o ar alveolar.
+- bombeamento feito pelos cílios que revestem o alvéolo.
+  > Os cílios ficam na traqueia e nos brônquios e fazem a limpeza das vias aéreas.
+- osmose, que movimenta a água entre o alvéolo e o capilar.
+  > Osmose é a passagem de água. A hematose envolve gases.
+- contração da parede do alvéolo a cada batimento do coração.
+  > O alvéolo não se contrai, e as trocas não dependem dos batimentos.
+
+## resp-060 | 2 | Mecânica respiratória (esquema)
+IMG: ventilacao
+Q: Qual painel do esquema representa a **inspiração**, e por quê?
+* A, porque o diafragma contraído desce, o tórax aumenta e a pressão interna cai.
+  > Com mais volume, a pressão nos pulmões fica menor que a atmosférica e o ar entra.
+- B, porque o diafragma sobe e empurra o ar para dentro dos pulmões.
+  > No B o diafragma relaxado sobe e o ar sai.
+- A, porque o diafragma relaxa e desce, aumentando a pressão interna.
+  > O diafragma desce ao se contrair, e pressão interna maior expulsaria o ar.
+- B, porque os pulmões se contraem e puxam o ar para dentro.
+  > Os pulmões não têm músculos para se contrair.
+- A, porque a pressão nos pulmões fica maior que a atmosférica.
+  > Na inspiração, a pressão interna fica menor que a atmosférica.
+
+## resp-061 | 3 | Mecânica respiratória (esquema)
+IMG: ventilacao
+Q: Sobre o painel B do esquema, qual afirmação está correta?
+- O diafragma está contraído e a pressão interna caiu abaixo da atmosférica.
+  > Essa é a situação do painel A, na inspiração.
+- Os pulmões se contraíram por conta própria para expulsar o ar.
+  > Os pulmões acompanham a caixa torácica: não se contraem sozinhos.
+* O diafragma relaxou, o tórax diminuiu e a pressão interna superou a atmosférica.
+  > Na expiração em repouso, o relaxamento muscular reduz o volume do tórax e o ar sai.
+- O diafragma desceu e o ar está saindo dos pulmões por difusão.
+  > No B o diafragma subiu, e o ar sai por diferença de pressão, não por difusão.
+- O volume do tórax aumentou e o ar está entrando nos pulmões.
+  > O tórax do B está menor, e a seta indica ar saindo.

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" class="fig fig-alveolo" role="img">
+  <style>
+    .fig .via { fill: var(--fig-orgao, #F4F2FA); stroke: var(--fig-linha, #1C1838); stroke-width: 2.4; }
+    .fig .capb { fill: none; stroke: var(--fig-linha, #1C1838); stroke-width: 38; stroke-linecap: round; }
+    .fig .capi { fill: none; stroke-width: 33; stroke-linecap: round; }
+    .fig .hem { fill: var(--fig-fundo, #FFFFFF); opacity: .55; }
+    .fig .seta { stroke: var(--fig-linha, #1C1838); stroke-width: 3; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .leve { fill: var(--fig-seta, #6B6788); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <linearGradient id="grad-capilar" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0.15" style="stop-color: var(--fig-ven, #CFE0FA)"/>
+      <stop offset="0.85" style="stop-color: var(--fig-art, #F6CFD3)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bronquíolo e alvéolo -->
+  <rect class="via" x="176" y="-4" width="44" height="80"/>
+  <circle class="via" cx="198" cy="176" r="104"/>
+  <rect x="179" y="60" width="38" height="30" style="fill: var(--fig-orgao, #F4F2FA)"/>
+
+  <!-- Capilar sanguíneo contornando o alvéolo -->
+  <path class="capb" d="M22 330 Q130 336 210 300 Q300 258 322 170 Q336 110 330 40"/>
+  <path class="capi" stroke="url(#grad-capilar)" d="M22 330 Q130 336 210 300 Q300 258 322 170 Q336 110 330 40"/>
+  <ellipse class="hem" cx="80" cy="330" rx="9" ry="6"/><ellipse class="hem" cx="160" cy="318" rx="9" ry="6"/>
+  <ellipse class="hem" cx="262" cy="270" rx="9" ry="6"/><ellipse class="hem" cx="318" cy="190" rx="6" ry="9"/>
+  <ellipse class="hem" cx="330" cy="110" rx="6" ry="9"/>
+
+  <!-- Trocas: A do alvéolo para o sangue, B do sangue para o alvéolo -->
+  <line class="seta" x1="224" y1="214" x2="264" y2="256"/>
+  <path class="ponta" d="M272 264 L254 258 L266 246 Z"/>
+  <g class="letra"><circle cx="214" cy="204" r="13"/><text x="214" y="204">A</text></g>
+  <line class="seta" x1="300" y1="206" x2="262" y2="170"/>
+  <path class="ponta" d="M254 162 L272 168 L260 180 Z"/>
+  <g class="letra"><circle cx="312" cy="216" r="13"/><text x="312" y="216">B</text></g>
+
+  <text class="leve" x="150" y="160">ar</text>
+
+  <!-- Numeração -->
+  <g class="num"><circle cx="246" cy="34" r="14"/><text x="246" y="34">1</text></g>
+  <g class="num"><circle cx="130" cy="210" r="14"/><text x="130" y="210">2</text></g>
+  <g class="num"><circle cx="40" cy="296" r="14"/><text x="40" y="296">3</text></g>
+  <g class="num"><circle cx="376" cy="58" r="14"/><text x="376" y="58">4</text></g>
+</svg>

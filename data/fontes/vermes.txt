@@ -653,3 +653,131 @@ Q: Um município registra aumento de casos de elefantíase. Qual ação é a mai
   > O controle de caramujos combate a esquistossomose.
 - Ferver toda a água consumida.
   > A filariose não é transmitida pela água.
+
+#! Questões com figura (verm-051 a verm-059)
+
+## verm-051 | 1 | Ascaridíase (esquema)
+IMG: ciclo-ascaris
+Q: No ciclo da lombriga, em qual etapa a pessoa adquire a verminose?
+- 1
+  > Na etapa 1 os ovos saem com as fezes de uma pessoa já infectada.
+* 3
+  > A infecção começa com a ingestão dos ovos presentes em água, alimentos ou mãos sujas.
+- 4
+  > Na etapa 4 a pessoa já está infectada e as larvas migram pelo sangue.
+- 5
+  > Na etapa 5 as larvas já percorreram os pulmões.
+- 6
+  > Na etapa 6 o verme já é adulto no intestino.
+
+## verm-052 | 2 | Ascaridíase (esquema)
+IMG: ciclo-ascaris
+Q: Em qual etapa do ciclo da lombriga a pessoa pode apresentar **tosse e pigarro**?
+- 3
+  > Na ingestão dos ovos ainda não há irritação das vias aéreas.
+* 5
+  > As larvas sobem pela traqueia até a faringe e irritam as vias aéreas antes de serem engolidas.
+- 6
+  > Os vermes adultos ficam no intestino e causam sintomas abdominais.
+- 1
+  > A eliminação de ovos nas fezes não causa tosse.
+- 2
+  > Na etapa 2 os ovos estão no ambiente, fora do corpo.
+
+## verm-053 | 2 | Ascaridíase (esquema)
+IMG: ciclo-ascaris
+Q: Lavar bem os alimentos e beber água tratada interrompe o ciclo da lombriga entre quais etapas?
+- 1 e 2
+  > Impedir que os ovos das fezes cheguem ao ambiente é papel do saneamento básico.
+* 2 e 3
+  > Essas medidas impedem que os ovos presentes na água e nos alimentos sejam ingeridos.
+- 4 e 5
+  > A migração das larvas ocorre dentro do corpo, e a higiene dos alimentos não age sobre ela.
+- 5 e 6
+  > Essa passagem acontece dentro do corpo de quem já está infectado.
+- 6 e 1
+  > Para isso seria preciso tratar a pessoa com vermífugo.
+
+## verm-054 | 1 | Esquistossomose (esquema)
+IMG: ciclo-schistosoma
+Q: No ciclo da esquistossomose, em quais etapas aparece o **hospedeiro intermediário**?
+* 4 e 5
+  > O caramujo *Biomphalaria* recebe as larvas na etapa 4 e libera as cercárias na etapa 5.
+- 1 e 6
+  > Nas etapas 1 e 6 aparece o ser humano, que é o hospedeiro definitivo.
+- 2 e 3
+  > Nas etapas 2 e 3 os ovos e as larvas estão no ambiente.
+- 1 e 2
+  > Essas etapas ocorrem no ser humano e nas fezes dele.
+- 3 e 6
+  > Na etapa 3 as larvas estão na água e na etapa 6 penetram no ser humano.
+
+## verm-055 | 2 | Esquistossomose (esquema)
+IMG: ciclo-schistosoma
+Q: A coceira na pele logo após um banho de lagoa corresponde a qual etapa do ciclo?
+- 5
+  > Na etapa 5 as cercárias ainda estão na água.
+* 6
+  > A coceira marca a penetração das cercárias pela pele.
+- 3
+  > Na etapa 3 os ovos liberam larvas na água, que vão infectar o caramujo.
+- 1
+  > Na etapa 1 os vermes já são adultos e vivem no sistema porta.
+- 4
+  > Na etapa 4 as larvas penetram no caramujo, não na pessoa.
+
+## verm-056 | 3 | Esquistossomose (esquema)
+IMG: ciclo-schistosoma
+Q: O saneamento básico combate a esquistossomose atuando principalmente entre quais etapas do ciclo?
+* 2 e 3, impedindo que fezes com ovos cheguem à água doce.
+  > Sem ovos na água, os caramujos não se infectam e o ciclo é interrompido.
+- 5 e 6, matando as cercárias com o cloro da água das lagoas.
+  > As lagoas não recebem tratamento de água.
+- 4 e 5, eliminando os caramujos com o tratamento do esgoto.
+  > O tratamento de esgoto não elimina os caramujos das lagoas.
+- 1 e 2, curando as pessoas que já têm vermes adultos.
+  > Quem cura é o tratamento com remédio, não o saneamento.
+- 6 e 1, impedindo que as cercárias cheguem ao sistema porta.
+  > O saneamento não age dentro do corpo humano.
+
+## verm-057 | 2 | Teníase e cisticercose (esquema)
+IMG: ciclo-tenia
+Q: No ciclo da *Taenia solium*, qual caminho leva à **neurocisticercose**?
+- 2, 3, 4, 5, 1
+  > Esse caminho leva à teníase, com a tênia adulta no intestino.
+* 2, 6, 7
+  > A pessoa ingere os ovos eliminados nas fezes humanas e desenvolve cisticercos, inclusive no cérebro.
+- 4, 5, 1
+  > Comer carne com cisticercos causa teníase, não cisticercose.
+- 1, 2, 3
+  > Esse trecho mostra o porco se infectando.
+- 3, 4, 7
+  > O porco não transmite a cisticercose diretamente. O que leva ao 7 é a ingestão de ovos.
+
+## verm-058 | 2 | Teníase e cisticercose (esquema)
+IMG: ciclo-tenia
+Q: Cozinhar bem a carne de porco interrompe o ciclo em qual passagem do esquema?
+* De 5 para 1.
+  > O cozimento mata os cisticercos da carne, que se transformariam na tênia adulta no intestino.
+- De 2 para 6.
+  > Essa passagem é bloqueada por higiene dos alimentos e água tratada.
+- De 6 para 7.
+  > Depois que os ovos são ingeridos, o cozimento da carne não interfere.
+- De 1 para 2.
+  > Essa passagem só é interrompida com o tratamento da pessoa infectada.
+- De 2 para 3.
+  > Essa passagem é bloqueada impedindo que porcos tenham acesso a fezes humanas.
+
+## verm-059 | 3 | Hospedeiros (esquema)
+IMG: ciclo-tenia
+Q: Nas etapas 1 e 7 do esquema, o ser humano atua, respectivamente, como:
+- hospedeiro intermediário e hospedeiro definitivo.
+  > A ordem está invertida: na etapa 1 vive a tênia adulta.
+* hospedeiro definitivo e hospedeiro intermediário acidental.
+  > Na teníase o ser humano abriga o verme adulto. Na cisticercose abriga a larva, como o porco faria.
+- vetor e hospedeiro definitivo.
+  > O ser humano não é vetor da tênia.
+- hospedeiro definitivo nas duas etapas.
+  > Na etapa 7 há apenas larvas (cisticercos), que não viram adultos.
+- hospedeiro intermediário nas duas etapas.
+  > Na etapa 1 o ser humano abriga a tênia adulta.
