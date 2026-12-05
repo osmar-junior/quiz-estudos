@@ -27,6 +27,7 @@
   --resp: #2C68C9;
   --cardio: #C22F57;
   --org: #0D7A84;
+  --prot: #4F7A1C;
   --display: "Bricolage", system-ui, sans-serif;
   --body: "Atkinson", system-ui, sans-serif;
   color-scheme: light;
@@ -51,6 +52,7 @@
   --resp: #74A6F7;
   --cardio: #F2708F;
   --org: #4CC6CE;
+  --prot: #9CCB5E;
   color-scheme: dark;
 }
 
@@ -70,6 +72,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--hema); outline-
 .resp   { --tema: var(--resp); }
 .cardio { --tema: var(--cardio); }
 .org    { --tema: var(--org); }
+.prot   { --tema: var(--prot); }
 
 /* ---------- barra superior ---------- */
 .topbar {

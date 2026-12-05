@@ -1,0 +1,883 @@
+#! Proteínas e enzimas: 50 questões (15 básicas, 22 intermediárias, 13 avançadas)
+
+## prot-001 | 1 | Aminoácidos
+Q: Quais são as unidades (monômeros) que formam as proteínas?
+- Nucleotídeos.
+  > Nucleotídeos formam os ácidos nucleicos, DNA e RNA.
+- Monossacarídeos.
+  > Monossacarídeos, como a glicose, formam os carboidratos.
+* Aminoácidos.
+  > As proteínas são polímeros de aminoácidos unidos por ligações peptídicas.
+- Ácidos graxos.
+  > Ácidos graxos fazem parte de lipídios, como os triglicerídeos.
+- Glicerol.
+  > O glicerol forma os triglicerídeos junto com os ácidos graxos.
+
+## prot-002 | 1 | Ligação peptídica
+Q: Como se chama a ligação química que une dois aminoácidos?
+- Ligação glicosídica.
+  > A ligação glicosídica une monossacarídeos.
+* Ligação peptídica.
+  > Ela se forma entre o grupo carboxila de um aminoácido e o grupo amina do outro.
+- Ligação de hidrogênio.
+  > Ligações de hidrogênio ajudam a dobrar a proteína, mas não unem os aminoácidos em cadeia.
+- Ligação fosfodiéster.
+  > A ligação fosfodiéster une nucleotídeos no DNA e no RNA.
+- Ligação iônica.
+  > Ligações iônicas não formam a cadeia de aminoácidos.
+
+## prot-003 | 1 | Aminoácidos
+Q: O que diferencia os 20 tipos de aminoácidos que formam as proteínas?
+- O grupo amina.
+  > O grupo amina é igual em todos os aminoácidos.
+- O grupo carboxila.
+  > A carboxila também é comum a todos.
+* O radical (R).
+  > O radical é a cadeia lateral variável. É ele que dá a cada aminoácido suas propriedades.
+- O carbono central.
+  > Todos os aminoácidos têm um carbono central ligado aos demais grupos.
+- O átomo de hidrogênio.
+  > O hidrogênio ligado ao carbono central é comum a todos.
+
+## prot-004 | 1 | Composição
+Q: Quais elementos químicos estão sempre presentes nas proteínas?
+- Carbono, hidrogênio e oxigênio, apenas.
+  > Faltou o nitrogênio, que está no grupo amina de todo aminoácido.
+* Carbono, hidrogênio, oxigênio e nitrogênio.
+  > Muitas proteínas também têm enxofre, presente em alguns aminoácidos.
+- Carbono, fósforo e cálcio.
+  > Fósforo é característico dos ácidos nucleicos, e cálcio não forma proteínas.
+- Ferro, magnésio e sódio.
+  > Esses elementos podem se associar a algumas proteínas, mas não as formam.
+- Hidrogênio e oxigênio, apenas.
+  > Essa é a composição da água.
+
+## prot-005 | 1 | Enzimas
+Q: O que são as **enzimas**?
+* Catalisadores biológicos.
+  > A maioria é formada por proteínas, e elas aceleram reações sem serem consumidas.
+- Reservas de energia guardadas no fígado e nos músculos.
+  > A principal reserva de energia do fígado é o glicogênio.
+- Hormônios que circulam no sangue.
+  > Alguns hormônios são proteínas, mas hormônios e enzimas são coisas diferentes.
+- Células de defesa do sistema imune.
+  > Enzimas são moléculas, não células.
+- Moléculas que guardam a informação genética.
+  > Isso é o papel do DNA.
+
+## prot-006 | 1 | Aminoácidos
+Q: O que é um **aminoácido essencial**?
+- Um aminoácido que o corpo produz em excesso.
+  > Esse seria um aminoácido não essencial.
+* Um aminoácido que precisa vir da dieta.
+  > Por isso a dieta deve conter proteínas variadas.
+- Um aminoácido presente em todas as proteínas.
+  > Nem toda proteína tem todos os 20 aminoácidos.
+- Um aminoácido sem radical.
+  > Todo aminoácido tem um radical.
+- Um aminoácido que só existe nas proteínas das plantas.
+  > Aminoácidos essenciais existem em alimentos animais e vegetais.
+
+## prot-007 | 1 | Funções
+Q: Os anticorpos são proteínas com qual função principal?
+- Estrutural.
+  > A função estrutural é exemplificada por queratina e colágeno.
+- Hormonal.
+  > A função hormonal é exemplificada pela insulina.
+- Catalítica.
+  > A função catalítica é a das enzimas.
+* Defesa.
+  > Os anticorpos reconhecem e neutralizam agentes estranhos, como vírus e bactérias.
+- Transporte de oxigênio.
+  > Quem transporta oxigênio é a hemoglobina.
+
+## prot-008 | 1 | Funções
+Q: A **insulina**, produzida pelo pâncreas, é uma proteína com qual função?
+- Estrutural.
+  > A insulina não forma tecidos.
+* Hormonal.
+  > Ela sinaliza às células que absorvam e armazenem glicose.
+- Enzimática.
+  > A insulina não catalisa reações.
+- De defesa.
+  > Essa é a função dos anticorpos.
+- De transporte de oxigênio.
+  > Essa é a função da hemoglobina.
+
+## prot-009 | 1 | Enzimas
+Q: A **lactase** é a enzima que:
+- quebra proteínas no estômago.
+  > Isso é feito pela pepsina.
+* quebra a lactose, o açúcar do leite.
+  > O sufixo "-ase" indica enzima, e o início do nome indica o substrato: lactose.
+- produz leite nas glândulas mamárias.
+  > A lactase digere a lactose; não a produz.
+- transporta oxigênio no sangue.
+  > Isso é feito pela hemoglobina.
+- coagula o sangue em ferimentos.
+  > A coagulação envolve plaquetas e outras proteínas do sangue.
+
+## prot-010 | 1 | Fatores
+Q: Onde a **pepsina** atua e em que tipo de meio?
+- No intestino, em meio básico.
+  > Esse é o meio da tripsina.
+* No estômago, em meio muito ácido.
+  > A pepsina inicia a digestão das proteínas no suco gástrico, com pH próximo de 2.
+- Na boca, em meio neutro.
+  > Na boca atua a amilase salivar, que digere amido.
+- No sangue, em meio levemente ácido.
+  > O sangue é levemente básico, e a pepsina age no estômago.
+- No fígado, em meio neutro.
+  > O fígado não produz pepsina.
+
+## prot-011 | 1 | Ligação peptídica
+Q: Um **dipeptídeo** é formado por quantos aminoácidos?
+- Um.
+  > Um aminoácido sozinho não forma peptídeo.
+* Dois.
+  > O prefixo "di" indica dois aminoácidos, unidos por uma ligação peptídica.
+- Três.
+  > Três aminoácidos formam um tripeptídeo.
+- Quatro.
+  > Quatro aminoácidos formam um tetrapeptídeo.
+- Vinte.
+  > Vinte é o número de tipos de aminoácidos, não o tamanho de um dipeptídeo.
+
+## prot-012 | 1 | Funções
+Q: Queratina (de cabelos e unhas) e colágeno (da pele e dos tendões) são exemplos de proteínas com função:
+* estrutural.
+  > Elas dão resistência e sustentação aos tecidos.
+- hormonal.
+  > A função hormonal é a de proteínas como a insulina.
+- enzimática.
+  > Queratina e colágeno não catalisam reações.
+- de defesa.
+  > A defesa é feita por anticorpos.
+- de reserva de energia.
+  > Proteínas só são usadas como energia em situações extremas.
+
+## prot-013 | 1 | Enzimas
+Q: O que acontece com uma enzima depois que ela catalisa uma reação?
+- É consumida e desaparece.
+  > As enzimas não são consumidas na reação.
+- Vira parte do produto.
+  > O produto é formado a partir do substrato, não da enzima.
+* Fica livre para agir de novo.
+  > Por isso pequenas quantidades de enzima bastam para muitas reações.
+- Transforma-se em outro tipo de enzima, mais lento.
+  > A enzima volta à forma original.
+- É eliminada pela urina logo em seguida.
+  > Ela continua funcionando por muito tempo.
+
+## prot-014 | 1 | Enzimas
+Q: O que é o **sítio ativo** de uma enzima?
+- O local da célula onde a enzima é produzida.
+  > Enzimas são produzidas nos ribossomos.
+- A parte da enzima que a prende à membrana.
+  > O sítio ativo é onde se encaixa o substrato.
+* A região da enzima onde o substrato se encaixa.
+  > É ali que a reação acontece. Sua forma explica a especificidade da enzima.
+- O momento em que a enzima atinge 37 °C.
+  > Isso seria a temperatura ótima, não o sítio ativo.
+- O aminoácido mais pesado da enzima.
+  > O sítio ativo é uma região formada por vários aminoácidos dobrados.
+
+## prot-015 | 1 | Desnaturação
+Q: O que é a **desnaturação** de uma proteína?
+- A quebra da proteína em aminoácidos livres.
+  > Isso é a digestão (hidrólise), não a desnaturação.
+* A perda da forma tridimensional.
+  > Calor, pH extremo ou substâncias químicas desmancham o dobramento, sem quebrar a sequência de aminoácidos.
+- A produção de uma nova proteína pelo ribossomo.
+  > Isso é a síntese de proteínas.
+- A troca de um aminoácido por outro no DNA.
+  > Alterações no DNA são mutações.
+- O aumento da atividade da proteína quando aquecida.
+  > O calor em excesso inativa a proteína.
+
+## prot-016 | 2 | Ligação peptídica
+Q: Sobre a formação e a quebra das ligações peptídicas, é correto afirmar:
+- A formação consome água, e a quebra libera água.
+  > É o contrário.
+* A formação libera água, e a quebra consome água.
+  > Na digestão, as enzimas usam água para separar os aminoácidos.
+- As duas liberam água.
+  > A hidrólise consome água.
+- As duas consomem água.
+  > A síntese libera água.
+- Nenhuma das duas reações envolve a água.
+  > A água participa das duas reações.
+
+## prot-017 | 2 | Ligação peptídica
+Q: Quantas moléculas de água são liberadas na formação de um **tetrapeptídeo**?
+- 1
+  > Uma molécula de água corresponde a uma única ligação, como num dipeptídeo.
+- 2
+  > Duas ligações formam um tripeptídeo.
+* 3
+  > Quatro aminoácidos se unem por três ligações peptídicas, e cada uma libera uma molécula de água.
+- 4
+  > O número de ligações é sempre um a menos que o de aminoácidos.
+- 5
+  > Esse valor corresponderia a seis aminoácidos.
+
+## prot-018 | 2 | Ligação peptídica
+Q: Na digestão completa de um **tripeptídeo**, quantas moléculas de água são consumidas e quantos aminoácidos são liberados?
+- 3 águas e 3 aminoácidos.
+  > O tripeptídeo tem só duas ligações para quebrar.
+* 2 águas e 3 aminoácidos.
+  > Cada ligação quebrada consome uma molécula de água.
+- 1 água e 2 aminoácidos.
+  > Isso corresponde à hidrólise de um dipeptídeo.
+- 2 águas e 2 aminoácidos.
+  > O tripeptídeo libera três aminoácidos.
+- Nenhuma água e 3 aminoácidos.
+  > A hidrólise sempre consome água.
+
+## prot-019 | 2 | Estrutura
+Q: O que define a **estrutura primária** de uma proteína?
+- O enrolamento da cadeia em hélice.
+  > Isso faz parte da estrutura secundária.
+* A sequência de aminoácidos da cadeia.
+  > Essa sequência é determinada pelo gene, e dela depende todo o dobramento posterior.
+- A união de várias cadeias.
+  > Isso é a estrutura quaternária.
+- O dobramento tridimensional completo.
+  > Isso é a estrutura terciária.
+- A ligação a um grupo não proteico.
+  > Isso caracteriza uma proteína conjugada.
+
+## prot-020 | 2 | Estrutura
+Q: A hemoglobina é formada por quatro cadeias de aminoácidos associadas. Isso caracteriza qual nível estrutural?
+- Primário.
+  > O nível primário é a sequência de uma cadeia.
+- Secundário.
+  > O nível secundário é o enrolamento local da cadeia.
+- Terciário.
+  > O nível terciário é o dobramento de uma única cadeia.
+* Quaternário.
+  > A estrutura quaternária só existe em proteínas com mais de uma cadeia.
+- Desnaturado.
+  > Desnaturação é a perda da forma, não um nível estrutural.
+
+## prot-021 | 2 | Desnaturação
+Q: Na desnaturação de uma enzima pelo calor, o que permanece intacto?
+- O formato do sítio ativo.
+  > O sítio ativo é justamente deformado.
+* A sequência de aminoácidos.
+  > A desnaturação desfaz o dobramento, mas não quebra as ligações peptídicas.
+- A estrutura terciária.
+  > A estrutura terciária é a que se perde.
+- A atividade catalítica.
+  > A enzima desnaturada perde a atividade.
+- A capacidade de se encaixar no substrato certo.
+  > Sem a forma correta, o substrato não se encaixa.
+
+## prot-022 | 2 | Desnaturação
+Q: A clara de um ovo frito não volta a ficar transparente depois de esfriar. O que isso mostra?
+- Que a clara não tem proteínas.
+  > A clara é rica em proteínas, como a albumina.
+* Que a desnaturação foi irreversível.
+  > Algumas proteínas recuperam a forma quando as condições voltam ao normal, mas não é o caso da clara cozida.
+- Que o calor transformou as proteínas da clara em gordura.
+  > O calor não converte proteína em gordura.
+- Que o ovo perdeu todos os seus aminoácidos.
+  > Os aminoácidos continuam lá, ainda unidos em cadeia.
+- Que toda desnaturação pode ser revertida no frio.
+  > Muitas desnaturações não se revertem.
+
+## prot-023 | 2 | Enzimas
+Q: Como as enzimas aceleram as reações químicas?
+- Aumentando a energia de ativação.
+  > É o contrário.
+* Diminuindo a energia de ativação.
+  > Com menos energia necessária para começar, a reação acontece muito mais rápido.
+- Aumentando a temperatura do corpo.
+  > Enzimas não aquecem o corpo.
+- Sendo consumidas na reação.
+  > Enzimas não são consumidas.
+- Mudando o produto final da reação.
+  > A enzima não altera quais são os produtos.
+
+## prot-024 | 2 | Enzimas
+Q: Por que cada enzima costuma agir sobre um único tipo de substrato?
+- Porque cada célula produz só uma enzima.
+  > As células produzem milhares de enzimas diferentes.
+* Porque o sítio ativo combina com um substrato específico.
+  > Essa especificidade é explicada pelos modelos de chave e fechadura e de encaixe induzido.
+- Porque as enzimas são consumidas após a primeira reação.
+  > Enzimas não são consumidas.
+- Porque os substratos são todos iguais entre si.
+  > Os substratos são muito variados.
+- Porque a temperatura do corpo só permite uma reação por vez.
+  > Milhares de reações ocorrem ao mesmo tempo.
+
+## prot-025 | 2 | Enzimas
+Q: Qual é a diferença entre o modelo **chave-fechadura** e o modelo do **encaixe induzido**?
+- No encaixe induzido, a enzima não tem sítio ativo.
+  > Os dois modelos têm sítio ativo.
+* No encaixe induzido, o sítio ativo se ajusta ao substrato.
+  > O modelo chave-fechadura imagina um encaixe rígido. O do encaixe induzido, mais aceito hoje, considera um ajuste dinâmico.
+- No chave-fechadura, a enzima é consumida.
+  > Nos dois modelos a enzima não é consumida.
+- No chave-fechadura, qualquer substrato se encaixa na enzima.
+  > O modelo explica justamente a especificidade.
+- Os dois são idênticos e só mudam de nome.
+  > Eles diferem na rigidez do encaixe.
+
+## prot-026 | 2 | Fatores
+Q: O que acontece com a velocidade de uma reação enzimática quando a temperatura sobe além da temperatura ótima?
+- Continua aumentando sem limite.
+  > Além do ótimo, a enzima começa a perder a forma.
+* Cai, porque a enzima começa a desnaturar.
+  > Até o ótimo, o calor acelera a reação. Acima dele, a perda da forma reduz a atividade.
+- Fica constante, porque a enzima se adapta.
+  > A enzima não se adapta ao calor excessivo.
+- Aumenta, porque o substrato se multiplica.
+  > O calor não aumenta a quantidade de substrato.
+- Não muda, porque enzimas não dependem da temperatura.
+  > A temperatura afeta muito a atividade enzimática.
+
+## prot-027 | 2 | Fatores
+Q: Por que os alimentos duram mais na geladeira?
+- Porque o frio desnatura todas as enzimas dos microrganismos.
+  > O frio não desnatura as enzimas: só as deixa mais lentas.
+* Porque o frio deixa as enzimas mais lentas.
+  > Ao voltar à temperatura ambiente, as enzimas voltam a funcionar.
+- Porque o frio reduz a zero a energia de ativação das reações.
+  > Energia de ativação zero aceleraria as reações.
+- Porque o frio destrói todas as proteínas do alimento.
+  > As proteínas do alimento continuam lá.
+- Porque o frio transforma enzimas em lipídios.
+  > O frio não transforma moléculas dessa forma.
+
+## prot-028 | 2 | Fatores
+Q: A **tripsina**, produzida pelo pâncreas, atua no intestino delgado. Em que faixa de pH ela funciona melhor?
+- Próximo de 2, como no estômago.
+  > Esse é o pH ótimo da pepsina, no estômago.
+- Próximo de 4, moderadamente ácido.
+  > A tripsina seria pouco ativa nesse pH.
+* Entre 7 e 8, neutro a levemente básico.
+  > O suco pancreático neutraliza a acidez que vem do estômago.
+- Próximo de 12, muito básico.
+  > Um meio tão básico desnaturaria a tripsina.
+- Qualquer pH, sem diferença.
+  > Cada enzima tem um pH ótimo.
+
+## prot-029 | 2 | Fatores
+Q: Por que a velocidade de uma reação enzimática para de aumentar quando há muito substrato?
+- Porque o substrato passa a inibir a enzima.
+  > O substrato não age como inibidor.
+* Porque todos os sítios ativos ficam ocupados.
+  > Com todas as enzimas trabalhando no máximo, mais substrato não acelera a reação.
+- Porque a enzima é consumida aos poucos.
+  > Enzimas não são consumidas.
+- Porque o excesso de substrato desnatura a enzima.
+  > O substrato não desnatura a enzima.
+- Porque a temperatura do meio cai automaticamente.
+  > A temperatura não depende da quantidade de substrato.
+
+## prot-030 | 2 | Inibição
+Q: Como atua um **inibidor competitivo**?
+- Liga-se fora do sítio ativo e deforma a enzima.
+  > Isso descreve o inibidor não competitivo.
+* Ocupa o sítio ativo, imitando o substrato.
+  > Ele disputa o sítio ativo com o substrato, por isso se chama competitivo.
+- Destrói permanentemente a enzima.
+  > Isso descreve um inibidor irreversível.
+- Aumenta a temperatura do meio onde ocorre a reação.
+  > Inibidores não mudam a temperatura.
+- Transforma o substrato em produto.
+  > Isso é o que a enzima faz.
+
+## prot-031 | 2 | Inibição
+Q: Como atua um **inibidor não competitivo**?
+- Ocupa o sítio ativo por ter forma igual à do substrato.
+  > Isso descreve o competitivo.
+* Liga-se fora do sítio ativo e deforma a enzima.
+  > Como ele não disputa o sítio ativo, aumentar o substrato não desfaz essa inibição.
+- Rompe as ligações peptídicas da enzima.
+  > Isso seria uma digestão da enzima.
+- Acelera a enzima até ela se esgotar.
+  > Inibidores reduzem a atividade.
+- Une-se ao produto da reação.
+  > O inibidor age sobre a enzima.
+
+## prot-032 | 2 | Enzimas
+Q: As **ribozimas** são consideradas exceção entre as enzimas porque:
+- não aceleram reações.
+  > Elas aceleram reações, como qualquer enzima.
+- são consumidas nas reações.
+  > Também não são consumidas.
+* são formadas por RNA.
+  > O RNA do ribossomo, por exemplo, catalisa a ligação entre aminoácidos.
+- só existem fora das células, no sangue.
+  > Elas atuam dentro das células.
+- funcionam em qualquer temperatura.
+  > Como toda enzima, dependem das condições do meio.
+
+## prot-033 | 2 | Enzimas
+Q: Qual afirmação sobre proteínas e enzimas está correta?
+- Toda proteína é uma enzima.
+  > Há proteínas estruturais, hormonais e de defesa que não catalisam reações.
+* Nem toda proteína é enzima.
+  > A exceção são as ribozimas, formadas por RNA.
+- Nenhuma enzima é proteína.
+  > A grande maioria das enzimas é proteica.
+- Enzimas são carboidratos que aceleram reações.
+  > Enzimas não são carboidratos.
+- Proteínas e enzimas são formadas por nucleotídeos de DNA.
+  > Proteínas são formadas por aminoácidos.
+
+## prot-034 | 2 | Enzimas
+Q: Por que pessoas com **intolerância à lactose** sentem gases e diarreia ao tomar leite?
+- Porque produzem lactase em excesso.
+  > O problema é a falta da enzima.
+* Porque a lactose não digerida é fermentada por bactérias.
+  > A fermentação produz gases e atrai água para o intestino.
+- Porque a lactose é uma proteína tóxica.
+  > A lactose é um açúcar, não uma proteína.
+- Porque o leite desnatura a pepsina.
+  > O problema está na digestão da lactose, no intestino.
+- Porque o organismo produz anticorpos contra as proteínas do leite.
+  > Reação imune ao leite é alergia, não intolerância.
+
+## prot-035 | 2 | Genes e proteínas
+Q: Uma mutação no DNA troca um aminoácido de uma proteína. Qual pode ser a consequência?
+- Nenhuma, porque a forma da proteína não depende dos aminoácidos.
+  > A forma depende diretamente da sequência de aminoácidos.
+* A proteína pode mudar de forma e perder ou alterar sua função.
+  > A sequência determina o dobramento, e o dobramento determina a função.
+- A proteína passa a ser feita de nucleotídeos.
+  > Proteínas continuam sendo feitas de aminoácidos.
+- A proteína vira automaticamente uma enzima.
+  > Uma mutação não transforma a proteína numa enzima.
+- O ribossomo deixa de existir.
+  > O ribossomo não depende dessa proteína específica.
+
+## prot-036 | 2 | Funções
+Q: Em que situação as proteínas passam a ser usadas como fonte de energia pelo corpo?
+- Logo após qualquer refeição rica em pão, arroz ou massas.
+  > Com carboidratos disponíveis, o corpo os usa primeiro.
+* Em jejum prolongado ou desnutrição.
+  > Nessa situação o corpo degrada proteínas, inclusive dos músculos.
+- Sempre, pois são a principal fonte de energia.
+  > A principal fonte é a glicose.
+- Só durante o sono.
+  > O sono, por si, não faz o corpo usar proteínas como combustível principal.
+- Nunca, pois proteínas não fornecem energia.
+  > Proteínas podem fornecer energia em situações extremas.
+
+## prot-037 | 2 | Estrutura
+Q: As **glicoproteínas** são exemplos de proteínas:
+- formadas só por moléculas de glicose.
+  > A parte principal continua sendo uma cadeia de aminoácidos.
+* conjugadas a carboidratos.
+  > Proteínas conjugadas têm um grupo não proteico ligado à cadeia de aminoácidos.
+- sem estrutura terciária.
+  > Glicoproteínas são dobradas normalmente.
+- formadas por RNA.
+  > Proteínas formadas por RNA não existem. As ribozimas são RNA, não proteína.
+- desnaturadas pelo excesso de açúcar.
+  > O açúcar ligado faz parte da estrutura da proteína.
+
+## prot-038 | 3 | Hormônios proteicos
+Q: Por que a insulina não pode ser tomada em comprimidos, como outros remédios?
+- Porque a insulina é um lipídio insolúvel em água.
+  > A insulina é uma proteína.
+- Porque o estômago produz insulina em excesso.
+  > A insulina é produzida pelo pâncreas.
+* Porque seria digerida por proteases como qualquer proteína.
+  > Quebrada em aminoácidos no estômago e no intestino, ela perde a função. Por isso é aplicada em injeção.
+- Porque a insulina só age se passar pelo fígado antes.
+  > Isso não explica a impossibilidade do uso oral.
+- Porque comprimidos não podem conter proteínas.
+  > O problema não é a forma do remédio, e sim a digestão.
+
+## prot-039 | 3 | Fatores
+Q: Sobre a febre, qual afirmação é mais adequada?
+- Qualquer febre destrói imediatamente as enzimas humanas.
+  > Febres moderadas não desnaturam as enzimas humanas.
+- A febre não tem nenhuma relação com a atividade das enzimas.
+  > A temperatura influencia diretamente a atividade enzimática.
+* Febre muito alta pode desnaturar proteínas do corpo.
+  > Temperaturas muito elevadas, acima de cerca de 41 °C, colocam em risco as proteínas do próprio corpo. Por isso a febre alta exige cuidado médico.
+- A febre aumenta a atividade das enzimas sem limite.
+  > Acima da temperatura ótima, a atividade cai.
+- A febre só afeta enzimas de bactérias, nunca as humanas.
+  > Calor excessivo afeta qualquer proteína.
+
+## prot-040 | 3 | Fatores
+Q: Em um experimento, pepsina ativa foi transferida do suco gástrico para uma solução com pH 8. O que se espera?
+- Que ela fique mais ativa, como a tripsina.
+  > Cada enzima tem seu pH ótimo, e o da pepsina é ácido.
+* Que ela perca a atividade.
+  > Longe do pH ótimo, a forma do sítio ativo se modifica e a enzima deixa de funcionar.
+- Que ela se transforme em tripsina.
+  > Uma enzima não se transforma em outra por mudança de pH.
+- Que ela passe a digerir carboidratos em vez de proteínas.
+  > O pH não muda o substrato da enzima.
+- Que nada mude, pois pH não afeta enzimas.
+  > O pH afeta muito a atividade enzimática.
+
+## prot-041 | 3 | Fatores
+Q: Uma reação enzimática já está na velocidade máxima, mesmo com muito substrato. O que pode aumentar a velocidade?
+- Adicionar ainda mais substrato.
+  > Na saturação, mais substrato não acelera a reação.
+* Adicionar mais enzima.
+  > Com mais enzimas, há mais sítios ativos disponíveis para trabalhar ao mesmo tempo.
+- Aquecer muito acima do ótimo.
+  > Isso desnaturaria a enzima.
+- Adicionar um inibidor competitivo.
+  > Inibidores reduzem a velocidade.
+- Mudar o pH para um valor extremo.
+  > Isso também inativaria a enzima.
+
+## prot-042 | 3 | Inibição
+Q: Em qual tipo de inibição o efeito do inibidor pode ser reduzido aumentando muito a quantidade de substrato?
+* Competitiva.
+  > Com muito substrato, ele vence a disputa pelo sítio ativo com mais frequência.
+- Não competitiva.
+  > O inibidor age fora do sítio ativo, então mais substrato não resolve.
+- Irreversível.
+  > A enzima fica inativada de forma permanente.
+- Por desnaturação térmica.
+  > A desnaturação não depende da quantidade de substrato.
+- Por falta de água.
+  > Isso não é um tipo de inibição enzimática.
+
+## prot-043 | 3 | Inibição
+Q: Inseticidas organofosforados se ligam de forma permanente a uma enzima do sistema nervoso. Que tipo de inibição é essa?
+- Competitiva, desfeita com mais substrato.
+  > Uma ligação permanente não é desfeita com mais substrato.
+- Não competitiva.
+  > A ligação descrita é permanente.
+* Irreversível.
+  > O organismo precisa produzir novas enzimas para recuperar a função.
+- Desnaturação.
+  > O inseticida age quimicamente, não pelo calor.
+- Saturação.
+  > Saturação é o limite de velocidade com excesso de substrato.
+
+## prot-044 | 3 | Aminoácidos
+Q: Leia: "Os 20 aminoácidos diferem entre si pelo grupo amina e pelo grupo carboxila." Qual é o erro?
+- Não existem 20 tipos de aminoácidos nas proteínas humanas.
+  > São 20 tipos que formam as proteínas.
+* O que varia entre eles é o radical.
+  > Por isso o radical define as propriedades de cada aminoácido.
+- Os aminoácidos não têm grupo amina.
+  > Todo aminoácido tem um grupo amina.
+- A frase está correta.
+  > A frase atribui a diferença aos grupos errados.
+- O que varia é o carbono central.
+  > O carbono central também é comum a todos.
+
+## prot-045 | 3 | Enzimas
+Q: Considere as afirmações:
+I. As enzimas não são consumidas nas reações que catalisam.
+II. As enzimas aumentam a energia de ativação das reações.
+III. Cada enzima é, em geral, específica para um substrato.
+Está correto o que se afirma em:
+- I, apenas.
+  > A III também está correta.
+* I e III, apenas.
+  > A II está errada: enzimas diminuem a energia de ativação.
+- II e III, apenas.
+  > A II está errada.
+- I e II, apenas.
+  > A II está errada.
+- I, II e III.
+  > A II está errada.
+
+## prot-046 | 3 | Aplicações
+Q: Na fabricação de queijos, uma pequena quantidade de protease coagula grandes volumes de leite. Por que tão pouca enzima é suficiente?
+- Porque a enzima se multiplica dentro do leite.
+  > Enzimas não se reproduzem.
+* Porque a enzima é reutilizada muitas vezes.
+  > Cada molécula de enzima age sobre uma enorme quantidade de substrato.
+- Porque o leite já é formado por enzimas.
+  > O leite contém proteínas, gorduras e lactose.
+- Porque a protease aumenta a energia de ativação.
+  > Enzimas diminuem a energia de ativação.
+- Porque a protease transforma as proteínas do leite em lactose.
+  > O leite já contém lactose. A protease age sobre proteínas.
+
+## prot-047 | 3 | Ligação peptídica
+Q: Na digestão completa de um peptídeo com 10 aminoácidos, quantas ligações peptídicas são quebradas e quantas moléculas de água são consumidas?
+- 10 ligações e 10 moléculas de água.
+  > Dez aminoácidos têm nove ligações entre si.
+* 9 ligações e 9 moléculas de água.
+  > Cada ligação quebrada consome uma molécula de água.
+- 9 ligações e nenhuma água.
+  > A hidrólise sempre consome água.
+- 10 ligações e 9 moléculas de água.
+  > O número de águas é igual ao de ligações quebradas.
+- 11 ligações e 11 moléculas de água.
+  > Há sempre uma ligação a menos que o número de aminoácidos.
+
+## prot-048 | 3 | Genes e proteínas
+Q: Na anemia falciforme, a troca de um único aminoácido na hemoglobina deixa as hemácias em forma de foice. O que esse caso ilustra?
+- Que a hemoglobina não tem estrutura quaternária.
+  > A hemoglobina tem estrutura quaternária, com quatro cadeias.
+* Que a sequência de aminoácidos define a forma da proteína.
+  > A sequência (estrutura primária) define o dobramento, e o dobramento define a função.
+- Que doenças genéticas nunca afetam proteínas.
+  > A doença surge justamente por causa de uma proteína alterada.
+- Que a hemoglobina é uma enzima digestiva.
+  > A hemoglobina transporta oxigênio.
+- Que a febre causou a mudança na forma da hemoglobina.
+  > A causa é uma mutação genética.
+
+## prot-049 | 3 | Enzimas
+Q: Considere as afirmações:
+I. No modelo chave-fechadura, o encaixe entre enzima e substrato é rígido.
+II. No modelo do encaixe induzido, o sítio ativo se ajusta ao substrato.
+III. Os dois modelos explicam por que as enzimas são consumidas nas reações.
+Está correto o que se afirma em:
+- I, apenas.
+  > A II também está correta.
+- II, apenas.
+  > A I também está correta.
+* I e II, apenas.
+  > A III está errada: enzimas não são consumidas.
+- II e III, apenas.
+  > A III está errada.
+- I, II e III.
+  > A III está errada.
+
+## prot-050 | 3 | Desnaturação
+Q: Um ovo cozido tem suas proteínas desnaturadas. Ao comê-lo, a pessoa ainda aproveita os aminoácidos dessas proteínas?
+- Não, porque a desnaturação destrói os aminoácidos.
+  > A desnaturação mantém os aminoácidos e suas ligações.
+* Sim, porque os aminoácidos continuam na cadeia.
+  > A digestão quebra as proteínas em aminoácidos, que são absorvidos normalmente.
+- Não, porque proteína desnaturada vira gordura.
+  > Desnaturação não transforma proteína em gordura.
+- Sim, mas só se o ovo for comido cru.
+  > Cozido ou cru, os aminoácidos são aproveitados.
+- Não, porque o calor do cozimento transforma aminoácidos em glicose.
+  > O cozimento não converte aminoácidos em glicose.
+
+## prot-051 | 1 | Aminoácido (esquema)
+IMG: aminoacido
+Q: No painel A, qual número indica o **radical (R)**, a parte que diferencia um aminoácido de outro?
+- 1
+  > O 1 é o grupo amina (NH~2~), igual em todos os aminoácidos.
+- 2
+  > O 2 é o carbono alfa, ao qual os outros grupos se ligam.
+- 3
+  > O 3 é a carboxila (COOH), comum a todos.
+- 4
+  > O 4 é um hidrogênio, também presente em todos.
+* 5
+  > O radical muda de um aminoácido para outro e define suas propriedades.
+
+## prot-052 | 1 | Aminoácido (esquema)
+IMG: aminoacido
+Q: No painel A, qual número indica o **grupo amina**?
+* 1
+  > O grupo amina (NH~2~) é o que dá nome ao aminoácido, junto com o grupo ácido.
+- 3
+  > O 3 é a carboxila, o grupo ácido.
+- 2
+  > O 2 é o carbono alfa, o centro da molécula.
+- 5
+  > O 5 é o radical, que varia entre os aminoácidos.
+- 4
+  > O 4 é um átomo de hidrogênio ligado ao carbono alfa.
+
+## prot-053 | 2 | Ligação peptídica (esquema)
+IMG: aminoacido
+Q: No painel B, a ligação destacada (6) une dois aminoácidos. Ela se forma entre:
+- os radicais dos dois aminoácidos.
+  > Os radicais ficam para fora da cadeia e não formam a ligação peptídica.
+* a carboxila de um e a amina do outro.
+  > O C do grupo COOH de um aminoácido se liga ao N do grupo amina do seguinte.
+- as duas carboxilas, uma de cada aminoácido.
+  > Repare que a ligação 6 une um C a um N, e não dois grupos COOH.
+- os dois grupos amina, um de cada aminoácido.
+  > Uma amina se liga à carboxila do vizinho, não a outra amina.
+- os carbonos alfa dos dois aminoácidos, diretamente entre si.
+  > Entre os carbonos alfa estão o C da carboxila e o N da amina.
+
+## prot-054 | 2 | Ligação peptídica (esquema)
+IMG: aminoacido
+Q: A molécula 7, liberada quando a ligação 6 se forma, mostra que essa reação é uma:
+- hidrólise.
+  > A hidrólise é o contrário: consome água para quebrar a ligação, como na digestão.
+- desnaturação da proteína recém-formada pelo calor.
+  > Desnaturação é a perda de forma da proteína, sem formar ligações peptídicas.
+* síntese por desidratação.
+  > Unir dois aminoácidos libera uma molécula de água; por isso se chama desidratação (ou condensação).
+- oxidação do grupo amina pelo oxigênio do ar.
+  > O que sai na reação é água, não há oxidação da amina.
+- fermentação.
+  > Fermentação é um processo de obtenção de energia, não de união de aminoácidos.
+
+## prot-055 | 3 | Ligação peptídica (esquema)
+IMG: aminoacido
+Q: Seguindo o painel B, quando **três** aminoácidos se unem em cadeia, quantas ligações do tipo 6 se formam e quantas moléculas do tipo 7 são liberadas?
+- 3 ligações e 3 moléculas de água.
+  > Em cadeia aberta, três aminoácidos têm só duas junções entre eles.
+* 2 e 2.
+  > Cada junção forma uma ligação peptídica e libera uma água: 3 aminoácidos, 2 junções.
+- 2 ligações e 3 moléculas de água.
+  > Cada ligação libera exatamente uma água, então os números são iguais.
+- 3 ligações peptídicas e apenas 2 moléculas de água.
+  > São 2 ligações, e cada uma libera uma água.
+- 1 ligação e 1 molécula de água, pois só a primeira libera água.
+  > Toda ligação peptídica libera água, não só a primeira.
+
+## prot-056 | 1 | Gráficos de atividade enzimática
+IMG: graficos-enzima
+Q: No gráfico A, de uma enzima humana, a velocidade da reação é máxima perto de:
+- 0 °C.
+  > No frio a reação é lenta, pois as moléculas se movem pouco.
+- 20 °C.
+  > A curva ainda está subindo nessa temperatura.
+* 37 °C.
+  > O pico fica perto da temperatura do corpo humano, a temperatura ótima.
+- 50 °C.
+  > Nessa temperatura a velocidade já caiu quase a zero.
+- 60 °C, pois quanto mais calor, mais rápida a reação.
+  > O calor acelera até certo ponto; acima disso a enzima se desnatura.
+
+## prot-057 | 2 | Gráficos de atividade enzimática
+IMG: graficos-enzima
+Q: No gráfico A, por que a velocidade cai bruscamente acima de cerca de 40 °C?
+- O substrato acaba, porque foi todo consumido no pico.
+  > A queda acompanha a temperatura, não o consumo do substrato.
+- As moléculas passam a se mover devagar demais.
+  > O calor faz as moléculas se moverem mais, não menos.
+* A enzima se desnatura.
+  > O calor desfaz as ligações que mantêm a forma da enzima, e o sítio ativo deixa de encaixar o substrato.
+- A enzima é digerida por outras enzimas que ficam mais ativas no calor.
+  > A causa é a perda da forma pela própria temperatura.
+- A ligação peptídica entre os aminoácidos da enzima se rompe pelo calor.
+  > A desnaturação mantém as ligações peptídicas; o que se perde é o dobramento.
+
+## prot-058 | 2 | Gráficos de atividade enzimática
+IMG: graficos-enzima
+Q: No gráfico B, as curvas X e Y são de enzimas digestivas humanas. Elas podem ser, respectivamente:
+- tripsina e pepsina.
+  > A ordem está trocada: a tripsina atua em meio alcalino, por volta de pH 8.
+* pepsina e tripsina.
+  > A pepsina atua no estômago, muito ácido (pH perto de 2); a tripsina, no intestino delgado, levemente alcalino.
+- amilase salivar e pepsina.
+  > A amilase salivar atua perto da neutralidade, não em pH 2.
+- pepsina e amilase salivar.
+  > A amilase salivar tem ótimo perto de pH 7, e não de 8; além disso, Y é típica do intestino.
+- lipase e amilase salivar, duas enzimas que só atuam na boca.
+  > A lipase pancreática atua no intestino, e nenhuma das duas tem ótimo em pH 2.
+
+## prot-059 | 3 | Gráficos de atividade enzimática
+IMG: graficos-enzima
+Q: No gráfico C, quando a curva fica quase plana, o que faria a velocidade da reação aumentar?
+- Acrescentar mais substrato.
+  > Nesse trecho os sítios ativos já estão todos ocupados; mais substrato não acelera.
+- Aquecer o meio até 80 °C.
+  > A enzima se desnaturaria e a velocidade cairia.
+* Acrescentar mais enzima.
+  > Com mais enzimas, há mais sítios ativos livres para trabalhar ao mesmo tempo.
+- Retirar parte do produto formado, para liberar espaço no meio.
+  > O limite está na quantidade de enzima, não no espaço do meio.
+- Nada, pois a enzima já foi consumida pela reação até ali.
+  > A enzima não é consumida; ela está saturada de substrato.
+
+## prot-060 | 3 | Gráficos de atividade enzimática
+IMG: graficos-enzima
+Q: No gráfico A, a velocidade é baixa tanto a 10 °C quanto a 50 °C. Qual é a diferença entre as duas situações?
+- Nenhuma: nas duas a enzima está desnaturada.
+  > O frio deixa a enzima lenta, mas não a desnatura.
+- A 10 °C a enzima está desnaturada e a 50 °C está apenas lenta.
+  > É o contrário.
+- Nas duas, basta voltar a 37 °C para a enzima recuperar toda a atividade.
+  > Isso vale para o frio; depois da desnaturação pelo calor, em geral não há volta.
+* A 10 °C ela está lenta, a 50 °C está desnaturada.
+  > No frio a enzima mantém a forma e volta a funcionar ao aquecer; no calor excessivo ela perde a forma.
+- A 10 °C falta substrato e a 50 °C sobra.
+  > A diferença está no estado da enzima, não na quantidade de substrato.
+
+## prot-061 | 1 | Energia de ativação
+IMG: energia-ativacao
+Q: No gráfico, qual curva representa a reação **com** a enzima?
+- A curva 1, porque a enzima fornece mais energia à reação.
+  > A enzima não fornece energia; ela diminui a barreira.
+* A curva 2.
+  > Com a enzima, a energia de ativação é menor, por isso o "morro" é mais baixo.
+- As duas, porque a enzima não muda a energia.
+  > A enzima muda a energia de ativação, como mostra a diferença de altura.
+- A curva 1, porque os produtos ficam com menos energia.
+  > As duas curvas terminam no mesmo nível de produtos.
+- Nenhuma, pois reações com enzima não têm energia de ativação.
+  > A energia de ativação diminui, mas não desaparece.
+
+## prot-062 | 2 | Energia de ativação
+IMG: energia-ativacao
+Q: Qual seta representa a **energia de ativação da reação catalisada** pela enzima?
+- a
+  > A seta a é a energia de ativação sem enzima, até o topo da curva 1.
+* b
+  > A seta b vai dos reagentes até o topo da curva 2, a reação com enzima.
+- c
+  > A seta c é a diferença de energia entre reagentes e produtos.
+- a + b
+  > A energia de ativação é uma só para cada caminho.
+- a − b
+  > Essa diferença é quanto a enzima reduziu, não a energia de ativação dela.
+
+## prot-063 | 3 | Energia de ativação
+IMG: energia-ativacao
+Q: Comparando as duas curvas, o que a enzima altera na reação?
+- Diminui a e também diminui c.
+  > As curvas começam e terminam nos mesmos níveis, então c não muda.
+- Aumenta c, liberando mais energia nos produtos.
+  > O nível dos produtos é o mesmo nas duas curvas.
+* Reduz a ativação (de a para b), e c fica igual.
+  > A enzima abaixa a barreira, mas não muda a energia de reagentes e produtos.
+- Não altera nada; só muda o tempo, sem relação com o gráfico.
+  > A reação fica mais rápida justamente porque a barreira diminui.
+- Inverte o sentido da reação, transformando produtos em reagentes.
+  > A enzima acelera a reação, sem inverter seu sentido.
+
+## prot-064 | 1 | Inibição enzimática
+IMG: inibicao
+Q: Qual painel mostra uma **inibição competitiva**?
+- A
+  > Em A não há inibidor: o substrato está encaixado no sítio ativo.
+* B
+  > O inibidor, parecido com o substrato, ocupa o sítio ativo e o substrato fica de fora.
+- C
+  > Em C o inibidor se liga fora do sítio ativo, o que caracteriza a inibição não competitiva.
+- B e C, porque nos dois o inibidor compete com o substrato.
+  > Só em B o inibidor disputa o sítio ativo.
+- Nenhum, pois inibidores sempre destroem a enzima.
+  > Os inibidores dos painéis bloqueiam a enzima sem destruí-la.
+
+## prot-065 | 2 | Inibição enzimática
+IMG: inibicao
+Q: Em qual painel **aumentar muito a concentração do substrato** pode reverter a inibição?
+- No A, porque a enzima ainda não tem inibidor.
+  > Em A não há inibição para reverter.
+* No B.
+  > Com muito mais substrato que inibidor, o substrato ganha a disputa pelo sítio ativo na maior parte das vezes.
+- No C, porque o substrato empurra o inibidor para fora da enzima.
+  > Em C o inibidor está em outro local; mais substrato não o desloca nem desfaz a deformação.
+- No B e no C igualmente.
+  > Só a inibição competitiva é superada com mais substrato.
+- Em nenhum, pois o inibidor sempre vence a disputa.
+  > Na competitiva, a disputa depende da proporção entre substrato e inibidor.
+
+## prot-066 | 3 | Inibição enzimática
+IMG: inibicao
+Q: No painel C, por que o substrato não consegue se encaixar na enzima?
+- Porque o inibidor ocupa o sítio ativo.
+  > Isso acontece no painel B; em C o inibidor está em outro ponto da enzima.
+- Porque o substrato foi desnaturado pelo inibidor.
+  > O substrato não muda; quem muda é a enzima.
+- Porque a enzima foi quebrada em aminoácidos pelo inibidor.
+  > A enzima continua inteira, só com outra forma.
+* O sítio ativo mudou de forma.
+  > O inibidor se liga em outro local e deforma a enzima, e o sítio ativo deixa de ser complementar ao substrato.
+- Porque falta energia de ativação suficiente para o encaixe.
+  > O problema é de forma (encaixe), não de energia.

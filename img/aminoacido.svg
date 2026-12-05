@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" class="fig fig-aminoacido" role="img">
+  <style>
+    .fig .at { fill: var(--fig-linha, #1C1838); font: 700 17px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .lig { stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; }
+    .fig .gA { fill: var(--fig-ven, #CFE0FA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 1.6; }
+    .fig .gC { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 1.6; }
+    .fig .gR { fill: var(--fig-cloro, #A9D98F); stroke: var(--fig-cloro-borda, #3E7A2E); stroke-width: 1.6; }
+    .fig .pep { stroke: var(--fig-eosina, #D9468F); stroke-width: 5; stroke-linecap: round; }
+    .fig .agua { fill: var(--fig-vac, #DCEBFA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 1.6; }
+    .fig .sep { stroke: var(--fig-seta, #6B6788); stroke-width: 1.4; stroke-dasharray: 5 5; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .guia { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+  </style>
+
+  <!-- A: estrutura de um aminoácido -->
+  <g class="letra"><circle cx="20" cy="22" r="14"/><text x="20" y="22">A</text></g>
+  <rect class="gA" x="20" y="112" width="52" height="36" rx="10"/>
+  <rect class="gC" x="138" y="112" width="64" height="36" rx="10"/>
+  <rect class="gR" x="88" y="176" width="40" height="36" rx="10"/>
+  <line class="lig" x1="108" y1="76" x2="108" y2="116"/>
+  <line class="lig" x1="72" y1="130" x2="96" y2="130"/>
+  <line class="lig" x1="120" y1="130" x2="138" y2="130"/>
+  <line class="lig" x1="108" y1="144" x2="108" y2="176"/>
+  <text class="at" x="108" y="64">H</text>
+  <text class="at" x="108" y="130">C</text>
+  <text class="at" x="46" y="130">H<tspan dy="5" font-size="12">2</tspan><tspan dy="-5">N</tspan></text>
+  <text class="at" x="170" y="130">COOH</text>
+  <text class="at" x="108" y="194">R</text>
+  <g class="num"><circle cx="46" cy="94" r="12"/><text x="46" y="94">1</text></g>
+  <line class="guia" x1="124" y1="114" x2="134" y2="98"/>
+  <g class="num"><circle cx="140" cy="88" r="12"/><text x="140" y="88">2</text></g>
+  <line class="guia" x1="186" y1="148" x2="186" y2="160"/>
+  <g class="num"><circle cx="186" cy="172" r="12"/><text x="186" y="172">3</text></g>
+  <line class="guia" x1="96" y1="62" x2="80" y2="54"/>
+  <g class="num"><circle cx="70" cy="50" r="12"/><text x="70" y="50">4</text></g>
+  <g class="num"><circle cx="66" cy="194" r="12"/><text x="66" y="194">5</text></g>
+
+  <line class="sep" x1="224" y1="20" x2="224" y2="240"/>
+
+  <!-- B: dois aminoácidos unidos (dipeptídeo) -->
+  <g class="letra"><circle cx="246" cy="22" r="14"/><text x="246" y="22">B</text></g>
+  <text class="at" x="262" y="130">H<tspan dy="5" font-size="12">2</tspan><tspan dy="-5">N</tspan></text>
+  <line class="lig" x1="284" y1="130" x2="302" y2="130"/>
+  <text class="at" x="312" y="130">C</text>
+  <line class="lig" x1="312" y1="114" x2="312" y2="96"/><text class="at" x="312" y="84">H</text>
+  <line class="lig" x1="312" y1="144" x2="312" y2="166"/><text class="at" x="312" y="182">R<tspan dy="5" font-size="12">1</tspan></text>
+  <line class="lig" x1="322" y1="130" x2="346" y2="130"/>
+  <text class="at" x="356" y="130">C</text>
+  <line class="lig" x1="352" y1="114" x2="352" y2="96"/><line class="lig" x1="360" y1="114" x2="360" y2="96"/><text class="at" x="356" y="84">O</text>
+  <line class="pep" x1="368" y1="130" x2="390" y2="130"/>
+  <text class="at" x="400" y="130">N</text>
+  <line class="lig" x1="400" y1="144" x2="400" y2="166"/><text class="at" x="400" y="182">H</text>
+  <line class="lig" x1="410" y1="130" x2="432" y2="130"/>
+  <text class="at" x="442" y="130">C</text>
+  <line class="lig" x1="442" y1="114" x2="442" y2="96"/><text class="at" x="442" y="84">H</text>
+  <line class="lig" x1="442" y1="144" x2="442" y2="166"/><text class="at" x="442" y="182">R<tspan dy="5" font-size="12">2</tspan></text>
+  <line class="lig" x1="452" y1="130" x2="472" y2="130"/>
+  <text class="at" x="502" y="130">COOH</text>
+  <line class="guia" x1="379" y1="124" x2="379" y2="66"/>
+  <g class="num"><circle cx="379" cy="54" r="12"/><text x="379" y="54">6</text></g>
+
+  <!-- água liberada -->
+  <rect class="agua" x="418" y="208" width="92" height="34" rx="12"/>
+  <text class="at" x="464" y="225">+ H<tspan dy="5" font-size="12">2</tspan><tspan dy="-5">O</tspan></text>
+  <g class="num"><circle cx="522" cy="225" r="12"/><text x="522" y="225">7</text></g>
+</svg>

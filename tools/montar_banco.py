@@ -21,6 +21,7 @@ ASSUNTOS = [
     {"id": "resp", "nome": "Sistema respiratório", "arquivo": "resp.txt"},
     {"id": "cardio", "nome": "Sistema cardiovascular", "arquivo": "cardio.txt"},
     {"id": "org", "nome": "Organelas citoplasmáticas", "arquivo": "org.txt"},
+    {"id": "prot", "nome": "Proteínas e enzimas", "arquivo": "prot.txt"},
 ]
 # Figuras (img/<nome>.svg) com o texto alternativo lido por leitores de tela.
 FIGURAS = {
@@ -35,6 +36,10 @@ FIGURAS = {
     "celula-vegetal": "Esquema de célula vegetal com estruturas numeradas: 1 camada externa espessa, 2 grande bolsa central, 3 organelas verdes com pilhas internas, 4 organela alongada com dobras, 5 núcleo junto à borda, 6 membrana logo abaixo da camada externa.",
     "mito-cloro": "Duas organelas. A: duas membranas, com a interna formando dobras (2) e o espaço interno (3), além de um anel de DNA. B: duas membranas (4), pilhas de bolsas achatadas (5), fluido interno (6) e um anel de DNA.",
     "circulacao": "Esquema da circulação dupla: coração com quatro cavidades numeradas de 1 a 4, pulmões, tecidos do corpo e quatro vasos numerados de 5 a 8, com setas indicando o sentido do sangue.",
+    "aminoacido": "Dois painéis. A: um aminoácido com o carbono central (2) ligado a H2N (1), COOH (3), um H (4) e um R (5). B: dois aminoácidos unidos; a ligação entre o C de um e o N do outro está destacada (6) e uma molécula de H2O (7) aparece liberada.",
+    "graficos-enzima": "Três gráficos de velocidade de reação. A: velocidade por temperatura, subindo até um pico perto de 37 °C e caindo bruscamente até zero perto de 50 °C. B: velocidade por pH, com a curva X com pico em pH 2 e a curva Y com pico em pH 8. C: velocidade por concentração de substrato, subindo rápido no início e depois ficando quase plana, perto de uma linha tracejada de máximo.",
+    "energia-ativacao": "Gráfico de energia ao longo de uma reação. Duas curvas partem do mesmo nível de reagentes e terminam no mesmo nível de produtos, mais baixo. A curva 1 tem um pico alto e a curva 2, um pico mais baixo. A seta a vai dos reagentes ao topo da curva 1, a seta b vai dos reagentes ao topo da curva 2 e a seta c mostra a diferença entre reagentes e produtos.",
+    "inibicao": "Três painéis com uma enzima E e um substrato S. A: o substrato encaixado no sítio ativo. B: uma molécula I, parecida com o substrato, ocupa o sítio ativo, e o substrato fica de fora. C: a molécula I está presa na lateral da enzima, o sítio ativo está deformado e o substrato fica de fora.",
 }
 
 

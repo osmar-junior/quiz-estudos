@@ -1,5 +1,5 @@
 // Service worker do Lâmina: app disponível offline.
-const VERSAO = "lamina-v4";
+const VERSAO = "lamina-v5";
 const ARQUIVOS = [
   "./", "index.html", "css/app.css",
   "js/app.js", "js/engine.js", "js/store.js", "js/firebase-config.js",
@@ -9,6 +9,7 @@ const ARQUIVOS = [
   "img/coracao.svg", "img/circulacao.svg", "img/vias-aereas.svg", "img/alveolo.svg", "img/ventilacao.svg",
   "img/ciclo-ascaris.svg", "img/ciclo-schistosoma.svg", "img/ciclo-tenia.svg",
   "img/celula-animal.svg", "img/celula-vegetal.svg", "img/mito-cloro.svg",
+  "img/aminoacido.svg", "img/graficos-enzima.svg", "img/energia-ativacao.svg", "img/inibicao.svg",
 ];
 
 self.addEventListener("install", (e) => {

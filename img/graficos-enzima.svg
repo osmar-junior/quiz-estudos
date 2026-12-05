@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" class="fig fig-graficos" role="img">
+  <style>
+    .fig .eixo { stroke: var(--fig-linha, #1C1838); stroke-width: 2; fill: none; }
+    .fig .marca { stroke: var(--fig-linha, #1C1838); stroke-width: 1.4; }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .rotv { fill: var(--fig-linha, #1C1838); font: 500 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .tick { fill: var(--fig-seta, #6B6788); font: 500 11px system-ui, sans-serif; text-anchor: middle; }
+    .fig .curva1 { fill: none; stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; stroke-linecap: round; }
+    .fig .curva2 { fill: none; stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; stroke-linecap: round; }
+    .fig .curva3 { fill: none; stroke: var(--fig-cloro-borda, #3E7A2E); stroke-width: 3; stroke-linecap: round; }
+    .fig .limite { stroke: var(--fig-seta, #6B6788); stroke-width: 1.4; stroke-dasharray: 5 4; }
+    .fig .nome { font: 700 14px system-ui, sans-serif; text-anchor: middle; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- A: temperatura -->
+  <g class="letra"><circle cx="16" cy="18" r="13"/><text x="16" y="18">A</text></g>
+  <path class="eixo" d="M40 30 L40 190 L186 190"/>
+  <text class="rotv" transform="translate(26 112) rotate(-90)">Velocidade</text>
+  <line class="marca" x1="40" y1="190" x2="40" y2="195"/><text class="tick" x="40" y="207">0</text>
+  <line class="marca" x1="88" y1="190" x2="88" y2="195"/><text class="tick" x="88" y="207">20</text>
+  <line class="marca" x1="136" y1="190" x2="136" y2="195"/><text class="tick" x="136" y="207">40</text>
+  <line class="marca" x1="184" y1="190" x2="184" y2="195"/><text class="tick" x="184" y="207">60</text>
+  <text class="rot" x="112" y="232">Temperatura (°C)</text>
+  <path class="curva1" d="M40 182 C72 172 104 110 126 50 C132 36 138 44 144 90 C148 130 152 170 158 186"/>
+
+  <!-- B: pH, duas enzimas -->
+  <g class="letra"><circle cx="216" cy="18" r="13"/><text x="216" y="18">B</text></g>
+  <path class="eixo" d="M240 30 L240 190 L392 190"/>
+  <text class="rotv" transform="translate(226 112) rotate(-90)">Velocidade</text>
+  <line class="marca" x1="240" y1="190" x2="240" y2="195"/><text class="tick" x="240" y="207">0</text>
+  <line class="marca" x1="261" y1="190" x2="261" y2="195"/><text class="tick" x="261" y="207">2</text>
+  <line class="marca" x1="304" y1="190" x2="304" y2="195"/><text class="tick" x="304" y="207">6</text>
+  <line class="marca" x1="325" y1="190" x2="325" y2="195"/><text class="tick" x="325" y="207">8</text>
+  <line class="marca" x1="390" y1="190" x2="390" y2="195"/><text class="tick" x="390" y="207">14</text>
+  <text class="rot" x="316" y="232">pH</text>
+  <path class="curva1" d="M241 186 C250 120 255 58 261 58 C267 58 272 120 284 186"/>
+  <path class="curva2" d="M298 186 C310 120 318 62 325 62 C332 62 340 120 352 186"/>
+  <text class="nome" x="261" y="46" style="fill: var(--fig-art-borda, #C23B3B)">X</text>
+  <text class="nome" x="325" y="50" style="fill: var(--fig-ven-borda, #2C68C9)">Y</text>
+
+  <!-- C: concentração de substrato -->
+  <g class="letra"><circle cx="422" cy="18" r="13"/><text x="422" y="18">C</text></g>
+  <path class="eixo" d="M446 30 L446 190 L592 190"/>
+  <text class="rotv" transform="translate(432 112) rotate(-90)">Velocidade</text>
+  <line class="limite" x1="446" y1="50" x2="590" y2="50"/>
+  <path class="curva3" d="M446 188.0 L448 165.0 L450 148.6 L452 136.2 L454 126.7 L456 119.0 L458 112.7 L460 107.5 L462 103.1 L464 99.3 L466 96.0 L468 93.1 L470 90.6 L472 88.3 L474 86.3 L476 84.5 L478 82.9 L480 81.4 L482 80.0 L484 78.8 L486 77.6 L488 76.5 L490 75.6 L492 74.6 L494 73.8 L496 73.0 L498 72.3 L500 71.6 L502 70.9 L504 70.3 L506 69.7 L508 69.2 L510 68.6 L512 68.2 L514 67.7 L516 67.2 L518 66.8 L520 66.4 L522 66.0 L524 65.7 L526 65.3 L528 65.0 L530 64.7 L532 64.4 L534 64.1 L536 63.8 L538 63.5 L540 63.3 L542 63.0 L544 62.8 L546 62.5 L548 62.3 L550 62.1 L552 61.9 L554 61.7 L556 61.5 L558 61.3 L560 61.1 L562 61.0 L564 60.8 L566 60.6 L568 60.5 L570 60.3 L572 60.1 L574 60.0 L576 59.9 L578 59.7 L580 59.6 L582 59.5 L584 59.3 L586 59.2 L588 59.1 L590 59.0"/>
+  <text class="rot" x="520" y="222">Concentração</text>
+  <text class="rot" x="520" y="238">de substrato</text>
+</svg>

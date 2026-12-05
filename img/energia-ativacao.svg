@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" class="fig fig-energia" role="img">
+  <style>
+    .fig .eixo { stroke: var(--fig-linha, #1C1838); stroke-width: 2; fill: none; }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .nivel { fill: var(--fig-seta, #6B6788); font: 600 12px system-ui, sans-serif; }
+    .fig .curva1 { fill: none; stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; }
+    .fig .curva2 { fill: none; stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; }
+    .fig .tracejado { stroke: var(--fig-seta, #6B6788); stroke-width: 1.4; stroke-dasharray: 5 4; }
+    .fig .seta { stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke-width: 2.4; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <path class="eixo" d="M50 20 L50 240 L440 240"/>
+  <text class="rot" transform="translate(30 130) rotate(-90)">Energia</text>
+  <text class="rot" x="245" y="268">Andamento da reação</text>
+
+  <!-- níveis de reagentes e produtos -->
+  <line class="tracejado" x1="50" y1="170" x2="420" y2="170"/>
+  <line class="tracejado" x1="250" y1="206" x2="420" y2="206"/>
+  <text class="nivel" x="58" y="162">Reagentes</text>
+  <text class="nivel" x="356" y="224">Produtos</text>
+
+  <!-- curva 1 (barreira alta) e curva 2 (barreira baixa) -->
+  <path class="curva1" d="M60 170 L110 170 C150 170 170 40 200 40 C232 40 250 206 290 206 L410 206"/>
+  <path class="curva2" d="M60 170 L110 170 C150 170 172 118 200 118 C230 118 250 206 290 206 L410 206"/>
+  <g class="num"><circle cx="200" cy="40" r="13" style="stroke: var(--fig-art-borda, #C23B3B)"/><text x="200" y="40">1</text></g>
+  <g class="num"><circle cx="200" cy="118" r="13" style="stroke: var(--fig-ven-borda, #2C68C9)"/><text x="200" y="118">2</text></g>
+
+  <!-- setas a, b e c -->
+  <line class="tracejado" x1="186" y1="40" x2="126" y2="40"/>
+  <line class="seta" x1="136" y1="166" x2="136" y2="50"/><path class="ponta" d="M136 40 L130 52 L142 52 Z"/>
+  <g class="letra"><circle cx="118" cy="100" r="12"/><text x="118" y="100">a</text></g>
+  <line class="seta" x1="236" y1="166" x2="236" y2="128"/><path class="ponta" d="M236 118 L230 130 L242 130 Z"/>
+  <line class="tracejado" x1="214" y1="118" x2="236" y2="118"/>
+  <g class="letra"><circle cx="216" cy="152" r="12"/><text x="216" y="152">b</text></g>
+  <line class="seta" x1="400" y1="174" x2="400" y2="196"/><path class="ponta" d="M400 206 L394 194 L406 194 Z"/>
+  <g class="letra"><circle cx="424" cy="186" r="12"/><text x="424" y="186">c</text></g>
+</svg>

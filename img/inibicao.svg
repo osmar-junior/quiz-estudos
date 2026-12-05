@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" class="fig fig-inibicao" role="img">
+  <style>
+    .fig .enz { fill: var(--fig-nucleo, #E3DDF6); stroke: var(--fig-ret-borda, #6E5BA8); stroke-width: 2.4; stroke-linejoin: round; }
+    .fig .sub { fill: var(--fig-golgi, #F2C47F); stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 2; stroke-linejoin: round; }
+    .fig .ini { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 2; stroke-linejoin: round; }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .sep { stroke: var(--fig-seta, #6B6788); stroke-width: 1.4; stroke-dasharray: 5 5; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- A: enzima com substrato encaixado no sítio ativo -->
+  <g class="letra"><circle cx="18" cy="18" r="13"/><text x="18" y="18">A</text></g>
+  <path class="enz" d="M28 110 Q28 82 58 82 L76 82 L94 112 L112 82 L130 82 Q160 82 160 110 L160 168 Q160 196 130 196 L58 196 Q28 196 28 168 Z"/>
+  <path class="sub" d="M76 82 L94 112 L112 82 L112 60 L76 60 Z"/>
+  <text class="rot" x="94" y="72">S</text>
+  <text class="rot" x="94" y="156">E</text>
+
+  <line class="sep" x1="186" y1="20" x2="186" y2="206"/>
+
+  <!-- B: inibidor parecido com o substrato ocupa o sítio ativo -->
+  <g class="letra"><circle cx="204" cy="18" r="13"/><text x="204" y="18">B</text></g>
+  <path class="enz" d="M214 110 Q214 82 244 82 L262 82 L280 112 L298 82 L316 82 Q346 82 346 110 L346 168 Q346 196 316 196 L244 196 Q214 196 214 168 Z"/>
+  <path class="ini" d="M262 82 L280 112 L298 82 L298 60 L262 60 Z"/>
+  <text class="rot" x="280" y="72">I</text>
+  <path class="sub" d="M318 34 L336 64 L354 34 L354 12 L318 12 Z"/>
+  <text class="rot" x="336" y="24">S</text>
+  <text class="rot" x="280" y="156">E</text>
+
+  <line class="sep" x1="372" y1="20" x2="372" y2="206"/>
+
+  <!-- C: inibidor liga-se fora do sítio ativo e deforma a enzima -->
+  <g class="letra"><circle cx="390" cy="18" r="13"/><text x="390" y="18">C</text></g>
+  <path class="enz" d="M400 110 Q400 82 430 82 L452 82 L466 102 L480 82 L502 82 Q532 82 532 110 L532 168 Q532 196 502 196 L430 196 Q400 196 400 168 Z"/>
+  <circle class="ini" cx="532" cy="150" r="20"/>
+  <text class="rot" x="532" y="150">I</text>
+  <path class="sub" d="M448 34 L466 64 L484 34 L484 12 L448 12 Z"/>
+  <text class="rot" x="466" y="24">S</text>
+  <text class="rot" x="466" y="156">E</text>
+</svg>
