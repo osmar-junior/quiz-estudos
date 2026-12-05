@@ -16,12 +16,14 @@ import json, re, sys, pathlib
 from collections import Counter
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
+MATERIAS = [{"id": "bio", "nome": "Biologia"}, {"id": "fis", "nome": "Física"}]
 ASSUNTOS = [
-    {"id": "vermes", "nome": "Doenças causadas por vermes", "arquivo": "vermes.txt"},
-    {"id": "resp", "nome": "Sistema respiratório", "arquivo": "resp.txt"},
-    {"id": "cardio", "nome": "Sistema cardiovascular", "arquivo": "cardio.txt"},
-    {"id": "org", "nome": "Organelas citoplasmáticas", "arquivo": "org.txt"},
-    {"id": "prot", "nome": "Proteínas e enzimas", "arquivo": "prot.txt"},
+    {"id": "vermes", "materia": "bio", "nome": "Doenças causadas por vermes", "arquivo": "vermes.txt"},
+    {"id": "resp", "materia": "bio", "nome": "Sistema respiratório", "arquivo": "resp.txt"},
+    {"id": "cardio", "materia": "bio", "nome": "Sistema cardiovascular", "arquivo": "cardio.txt"},
+    {"id": "org", "materia": "bio", "nome": "Organelas citoplasmáticas", "arquivo": "org.txt"},
+    {"id": "prot", "materia": "bio", "nome": "Proteínas e enzimas", "arquivo": "prot.txt"},
+    {"id": "ondas", "materia": "fis", "nome": "Fenômenos ondulatórios", "arquivo": "ondas.txt"},
 ]
 # Figuras (img/<nome>.svg) com o texto alternativo lido por leitores de tela.
 FIGURAS = {
@@ -40,6 +42,15 @@ FIGURAS = {
     "graficos-enzima": "Três gráficos de velocidade de reação. A: velocidade por temperatura, subindo até um pico perto de 37 °C e caindo bruscamente até zero perto de 50 °C. B: velocidade por pH, com a curva X com pico em pH 2 e a curva Y com pico em pH 8. C: velocidade por concentração de substrato, subindo rápido no início e depois ficando quase plana, perto de uma linha tracejada de máximo.",
     "energia-ativacao": "Gráfico de energia ao longo de uma reação. Duas curvas partem do mesmo nível de reagentes e terminam no mesmo nível de produtos, mais baixo. A curva 1 tem um pico alto e a curva 2, um pico mais baixo. A seta a vai dos reagentes ao topo da curva 1, a seta b vai dos reagentes ao topo da curva 2 e a seta c mostra a diferença entre reagentes e produtos.",
     "inibicao": "Três painéis com uma enzima E e um substrato S. A: o substrato encaixado no sítio ativo. B: uma molécula I, parecida com o substrato, ocupa o sítio ativo, e o substrato fica de fora. C: a molécula I está presa na lateral da enzima, o sítio ativo está deformado e o substrato fica de fora.",
+    "pulso-reflexao": "Dois painéis com um pulso em forma de crista andando para a direita numa corda. A: a corda termina presa a uma parede. B: a corda termina num anel solto que desliza numa haste vertical.",
+    "cordas-juncao": "Uma corda fina ligada a uma corda grossa. Antes: uma crista anda na corda fina em direção à junção. Depois: na corda grossa segue para a direita uma crista menor e mais estreita (1); na corda fina volta para a esquerda um vale (2).",
+    "doppler-frentes": "Frentes de onda circulares emitidas por uma fonte F que anda para a direita. À direita da fonte as frentes estão mais juntas e à esquerda, mais espaçadas. O observador A está à direita e o B, à esquerda.",
+    "refracao-luz": "Dois painéis. A: um raio de luz (1) chega do ar à superfície da água; o raio 2 volta para o ar com o mesmo ângulo e o raio 3 entra na água, mais próximo da normal tracejada. B: um peixe na água na posição 4 e uma imagem tracejada do peixe mais acima, na posição 5; a luz sai do peixe, desvia na superfície e chega ao olho do observador.",
+    "onda-medidas": "Uma onda desenhada em papel quadriculado. Da linha do meio até a crista há 3 quadrados, e entre duas cristas seguidas há 8 quadrados. O trecho desenhado tem três ondas completas.",
+    "pulsos-superposicao": "Dois painéis em papel quadriculado, cada um com dois pulsos que andam um em direção ao outro. A: à esquerda, uma crista de 2 quadrados indo para a direita; à direita, uma crista de 1 quadrado indo para a esquerda. B: à esquerda, uma crista de 2 quadrados indo para a direita; à direita, um vale de 2 quadrados indo para a esquerda.",
+    "difracao-fendas": "Vista de cima de ondas na água chegando pela esquerda, em frentes retas, a uma barreira. A: a abertura na barreira é larga e as frentes seguem quase retas, só curvando nas bordas. B: a abertura é estreita, do tamanho da distância entre as frentes, e depois dela as frentes ficam semicirculares.",
+    "ressonancia-curva": "Gráfico da amplitude de oscilação de uma estrutura em função da frequência da força aplicada, de 0 a 10 Hz. A amplitude é baixa no começo, tem um pico estreito em 4 Hz e depois cai, ficando bem baixa em 8 e 10 Hz.",
+    "onda-estacionaria": "Uma corda de 1,2 m presa nas duas pontas vibrando em três fusos. Os pontos 1, 3 e 5 ficam no meio dos fusos, onde a corda mais se afasta da posição de equilíbrio; os pontos 2 e 4 ficam onde as linhas se cruzam.",
 }
 
 
@@ -134,8 +145,8 @@ def main():
         sys.exit(1)
     for q in todas:
         q.pop("_linha", None)
-    banco = {"versao": 1, "materia": "Biologia",
-             "assuntos": [{"id": a["id"], "nome": a["nome"]} for a in ASSUNTOS],
+    banco = {"versao": 2, "materias": MATERIAS,
+             "assuntos": [{"id": a["id"], "materia": a["materia"], "nome": a["nome"]} for a in ASSUNTOS],
              "figuras": FIGURAS,
              "questoes": todas}
     (RAIZ / "data" / "banco.json").write_text(json.dumps(banco, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

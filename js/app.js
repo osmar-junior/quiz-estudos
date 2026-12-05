@@ -6,7 +6,7 @@ import {
 
 const $app = document.getElementById("app");
 const store = criarStore();
-const S = { user: null, dados: null, banco: [], assuntos: [], porId: new Map(), figuras: {}, view: "carregando", teste: null, ultimo: null, outros: [], menu: false };
+const S = { user: null, dados: null, banco: [], assuntos: [], materias: [], materia: null, porId: new Map(), figuras: {}, view: "carregando", teste: null, ultimo: null, outros: [], menu: false };
 
 // ------------------------------------------------------------ utilitários
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -19,7 +19,21 @@ const fmt = (s) => esc(s)
   .replace(/\n/g, "<br>");
 const LETRAS = ["A", "B", "C", "D", "E"];
 const assunto = (id) => S.assuntos.find((a) => a.id === id);
-const nomeEscopo = (e) => (e === "misto" ? "Teste misturado" : assunto(e)?.nome || "");
+// Matérias: o escopo "misto:<matéria>" sorteia só da matéria; "misto" (antigo) vale para a primeira.
+const ehMisto = (e) => String(e).startsWith("misto");
+const materiaDe = (e) => (ehMisto(e) ? String(e).split(":")[1] || S.materias[0]?.id : assunto(e)?.materia);
+const materia = (id) => S.materias.find((m) => m.id === id);
+const assuntosDa = (m) => S.assuntos.filter((a) => a.materia === m);
+const bancoDa = (m) => S.banco.filter((q) => assunto(q.assunto)?.materia === m);
+const varias = () => S.materias.length > 1;
+const nomeEscopo = (e) => (ehMisto(e)
+  ? `Teste misturado${varias() ? ` de ${materia(materiaDe(e))?.nome || ""}` : ""}`
+  : assunto(e)?.nome || "");
+function lerMateria() {
+  let m = null;
+  try { m = localStorage.getItem("lamina-materia"); } catch {}
+  return materia(m) ? m : S.materias[0]?.id;
+}
 
 const LOGO = `<svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="12" r="3.2" fill="var(--resp)"/><circle cx="19" cy="13.5" r="3.2" fill="var(--cardio)"/><circle cx="13.5" cy="19.5" r="3.2" fill="var(--vermes)"/></svg>`;
 const ICON = {
@@ -137,13 +151,15 @@ function saudacao() {
 function renderInicio() {
   S.view = "inicio";
   const prog = S.dados.prog;
-  const geral = contar(S.banco, prog);
+  const m = S.materia || (S.materia = lerMateria());
+  const banco = bancoDa(m), assuntos = assuntosDa(m);
+  const geral = contar(banco, prog);
   const vistas = geral.total - geral.nova;
   const sub = geral.dom > 0
     ? `Você já domina ${geral.dom} de ${geral.total} questões.`
     : vistas > 0 ? "As questões que você erra voltam primeiro nos próximos testes." : "Escolha um assunto para fazer o primeiro teste.";
 
-  const cards = S.assuntos.map((a) => {
+  const cards = assuntos.map((a) => {
     const c = contar(S.banco, prog, a.id);
     return `<article class="assunto ${a.id}">
       ${placa(c, a.nome)}
@@ -168,7 +184,7 @@ function renderInicio() {
     ? `<ul>${hist.map((h) => `<li><span>${esc(nomeEscopo(h.escopo))}</span><b>${h.acertos}<em>/${h.total}</em></b><small>${quando(h.fim)}</small></li>`).join("")}</ul>`
     : `<p class="vazio">Os resultados aparecem aqui depois do primeiro teste.</p>`}</div>`;
 
-  const dif = desempenhoPorDificuldade(S.banco, prog);
+  const dif = desempenhoPorDificuldade(banco, prog);
   const temDif = dif[1].n + dif[2].n + dif[3].n > 0;
   const desempenho = temDif ? `<div class="historico"><h3>Acertos por dificuldade</h3><div class="dif-barras">${[1, 2, 3].map((d) => {
     const p = dif[d].n ? Math.round((100 * dif[d].ok) / dif[d].n) : null;
@@ -182,15 +198,16 @@ function renderInicio() {
   }).join("")}</ul></div>` : "";
 
   const erros = geral.erro;
+  const abas = varias() ? `<nav class="materias" role="tablist" aria-label="Matérias">${S.materias.map((x) => `<button role="tab" aria-selected="${x.id === m}" data-acao="materia" data-m="${x.id}">${esc(x.nome)}</button>`).join("")}</nav>` : "";
   $app.innerHTML = `${topbar()}
   <main class="inicio">
-    <section class="saudacao"><div><h1>${saudacao()}</h1><p>${sub}</p></div></section>
+    <section class="saudacao"><div><h1>${saudacao()}</h1><p>${sub}</p>${abas}</div></section>
     <section class="assuntos" aria-label="Assuntos">${cards}</section>
     <aside class="lateral">
       <div class="barra-misto">
-        <button class="misto" data-acao="novo-teste" data-escopo="misto">
-          <span class="trio" aria-hidden="true">${S.assuntos.map((a) => `<i style="background:var(--${a.id})"></i>`).join("")}</span>
-          <span><strong>Teste misturado</strong><small>${TAMANHO_TESTE} questões de todos os assuntos${erros ? `, começando pelos seus ${erros} erro${erros === 1 ? "" : "s"}` : ""}</small></span>
+        <button class="misto" data-acao="novo-teste" data-escopo="misto:${m}">
+          <span class="trio" aria-hidden="true">${assuntos.map((a) => `<i style="background:var(--${a.id})"></i>`).join("")}</span>
+          <span><strong>Teste misturado</strong><small>${TAMANHO_TESTE} questões de ${assuntos.length > 1 ? "todos os assuntos" : "revisão"}${varias() ? ` de ${esc(materia(m).nome)}` : ""}${erros ? `, começando pelos seus ${erros} erro${erros === 1 ? "" : "s"}` : ""}</small></span>
           <span class="seta"><span class="so-desk">Começar teste</span>${ICON.seta}</span>
         </button>
       </div>
@@ -219,9 +236,13 @@ function lerSessao() {
 function limparSessao() { try { localStorage.removeItem(chaveSessao()); } catch {} }
 
 async function novoTeste(escopo) {
+  S.materia = materiaDe(escopo) || S.materia;
+  try { localStorage.setItem("lamina-materia", S.materia); } catch {}
   const num = await store.iniciarTeste(S.dados.testes);
   S.dados.testes = num;
-  const qs = montarTeste(S.banco, S.dados.prog, escopo, num);
+  const qs = ehMisto(escopo)
+    ? montarTeste(bancoDa(materiaDe(escopo)), S.dados.prog, "misto", num)
+    : montarTeste(S.banco, S.dados.prog, escopo, num);
   S.teste = {
     escopo, num, inicio: Date.now(), i: 0,
     itens: qs.map((q) => ({ q, ordem: embaralhar([0, 1, 2, 3, 4]), escolha: null, nivel: null, revisao: !!S.dados.prog[q.id] })),
@@ -384,16 +405,16 @@ function renderResultado() {
 
   let evolucao;
   const titulo = dominou ? `+${dominou} dominada${dominou === 1 ? "" : "s"}` : "Seu progresso";
-  if (t.escopo === "misto") {
-    evolucao = `<div class="evolucao misto-ev"><p><strong>${titulo}</strong>Situação de cada assunto depois deste teste.</p><div class="placas">${S.assuntos.map((a) => `<span class="${a.id}">${placa(contar(S.banco, S.dados.prog, a.id), a.nome)}</span>`).join("")}</div></div>`;
+  if (ehMisto(t.escopo)) {
+    evolucao = `<div class="evolucao misto-ev"><p><strong>${titulo}</strong>Situação de cada assunto depois deste teste.</p><div class="placas">${assuntosDa(materiaDe(t.escopo)).map((a) => `<span class="${a.id}">${placa(contar(S.banco, S.dados.prog, a.id), a.nome)}</span>`).join("")}</div></div>`;
   } else {
     const c = contar(S.banco, S.dados.prog, t.escopo);
     evolucao = `<div class="evolucao ${t.escopo}">${placa(c)}<p><strong>${titulo}</strong>${esc(assunto(t.escopo).nome)} agora tem ${c.dom} dominada${c.dom === 1 ? "" : "s"}, ${c.rev} em revisão e ${c.nova} nova${c.nova === 1 ? "" : "s"}.</p></div>`;
   }
 
-  const rotulo = t.escopo === "misto" ? "Teste misturado concluído" : `Teste de ${assunto(t.escopo).nome} concluído`;
+  const rotulo = ehMisto(t.escopo) ? `${nomeEscopo(t.escopo)} concluído` : `Teste de ${assunto(t.escopo).nome} concluído`;
   $app.innerHTML = `${topbar()}
-  <main class="resultado ${t.escopo === "misto" ? "" : t.escopo}">
+  <main class="resultado ${ehMisto(t.escopo) ? "" : t.escopo}">
     <p class="rotulo">${esc(rotulo)}</p>
     <p class="placar">${acertos}<span>/${itens.length}</span></p>
     <div class="fita" aria-label="Resultado questão a questão">${fita}</div>
@@ -449,6 +470,10 @@ document.addEventListener("click", async (ev) => {
       case "inicio": if (S.view !== "questao") renderInicio(); else pedirSaida(); break;
       case "novo-teste": el.disabled = true; await novoTeste(el.dataset.escopo); break;
       case "continuar": continuarTeste(); break;
+      case "materia":
+        S.materia = el.dataset.m;
+        try { localStorage.setItem("lamina-materia", S.materia); } catch {}
+        renderInicio(); break;
       case "escolher": escolher(Number(el.dataset.pos)); break;
       case "confirmar": confirmar(Number(el.dataset.nivel)); break;
       case "proxima": proxima(); break;
@@ -486,7 +511,8 @@ function mensagemErroLogin(e) {
 async function carregarBanco() {
   const r = await fetch("data/banco.json", { cache: "no-cache" });
   const b = await r.json();
-  S.assuntos = b.assuntos;
+  S.materias = b.materias || [{ id: "bio", nome: b.materia || "Biologia" }];
+  S.assuntos = b.assuntos.map((a) => ({ materia: S.materias[0].id, ...a }));
   S.banco = b.questoes;
   S.porId = new Map(b.questoes.map((q) => [q.id, q]));
   const nomes = [...new Set(b.questoes.map((q) => q.imagem).filter(Boolean))];

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 244" class="fig fig-difracao-fendas" role="img">
+  <style>
+    .fig .lin { stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .fina { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; fill: none; }
+    .fig .grossa { stroke: var(--fig-linha, #1C1838); stroke-width: 6; fill: none; stroke-linecap: round; }
+    .fig .onda { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .onda2 { stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .frente { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; fill: none; }
+    .fig .trac { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    .fig .grade { stroke: var(--fig-grade, #E2DFEE); stroke-width: 1; }
+    .fig .agua { fill: var(--fig-vac, #DCEBFA); }
+    .fig .muro { fill: var(--fig-muro, #C9C3DD); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .rotp { fill: var(--fig-seta, #6B6788); font: 600 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <g class="letra"><circle cx="18" cy="18" r="13"/><text x="18" y="18">A</text></g>
+  <g class="letra"><circle cx="298" cy="18" r="13"/><text x="298" y="18">B</text></g>
+  <rect class="agua" x="20" y="34" width="250" height="196" rx="8"/>
+  <line class="frente" x1="40" y1="42" x2="40" y2="222"/>
+  <line class="frente" x1="60" y1="42" x2="60" y2="222"/>
+  <line class="frente" x1="80" y1="42" x2="80" y2="222"/>
+  <line class="frente" x1="100" y1="42" x2="100" y2="222"/>
+  <rect class="muro" x="112" y="34" width="10" height="26"/>
+  <rect class="muro" x="112" y="180" width="10" height="50"/>
+
+  <rect class="agua" x="300" y="34" width="250" height="196" rx="8"/>
+  <line class="frente" x1="320" y1="42" x2="320" y2="222"/>
+  <line class="frente" x1="340" y1="42" x2="340" y2="222"/>
+  <line class="frente" x1="360" y1="42" x2="360" y2="222"/>
+  <line class="frente" x1="380" y1="42" x2="380" y2="222"/>
+  <rect class="muro" x="392" y="34" width="10" height="76"/>
+  <rect class="muro" x="392" y="130" width="10" height="100"/>
+
+  <defs><clipPath id="clip-dif-a"><rect x="122" y="34" width="148" height="196"/></clipPath><clipPath id="clip-dif-b"><rect x="402" y="34" width="148" height="196"/></clipPath></defs>
+  <path class="frente" clip-path="url(#clip-dif-a)" d="M130 40 Q142 60 142 72 L142 168 Q142 180 130 200"/>
+  <path class="frente" clip-path="url(#clip-dif-a)" d="M150 40 Q162 60 162 72 L162 168 Q162 180 150 200"/>
+  <path class="frente" clip-path="url(#clip-dif-a)" d="M170 40 Q182 60 182 72 L182 168 Q182 180 170 200"/>
+  <path class="frente" clip-path="url(#clip-dif-a)" d="M190 40 Q202 60 202 72 L202 168 Q202 180 190 200"/>
+  <path class="frente" clip-path="url(#clip-dif-a)" d="M210 40 Q222 60 222 72 L222 168 Q222 180 210 200"/>
+  <path class="frente" clip-path="url(#clip-dif-a)" d="M230 40 Q242 60 242 72 L242 168 Q242 180 230 200"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 100 A20 20 0 0 1 402 140"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 80 A40 40 0 0 1 402 160"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 60 A60 60 0 0 1 402 180"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 40 A80 80 0 0 1 402 200"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 20 A100 100 0 0 1 402 220"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 0 A120 120 0 0 1 402 240"/>
+  <path class="frente" clip-path="url(#clip-dif-b)" d="M402 -20 A140 140 0 0 1 402 260"/>
+</svg>

@@ -1,0 +1,1006 @@
+#! Física: Fenômenos ondulatórios. Fonte: dossiê NotebookLM, conferido e corrigido.
+
+## ond-001 | 1 | Reflexão
+Q: Uma onda atinge uma superfície e **volta para o mesmo meio** em que estava. Esse fenômeno é a:
+- refração.
+  > Na refração a onda passa para outro meio; aqui ela volta ao meio de origem.
+* reflexão.
+  > A onda bate na superfície e retorna ao meio de onde veio.
+- difração.
+  > Difração é contornar obstáculos ou se espalhar ao passar por fendas.
+- interferência.
+  > Interferência é a superposição de ondas; o retorno ao meio é a reflexão.
+- ressonância.
+  > Ressonância exige frequências iguais e aumenta a amplitude de um corpo.
+
+## ond-002 | 1 | Reflexão
+Q: Na reflexão, o que acontece com a velocidade, a frequência e o comprimento de onda?
+- Os três aumentam.
+  > A superfície não fornece energia à onda.
+- A velocidade diminui e a frequência aumenta.
+  > Como a onda continua no mesmo meio, a velocidade não muda.
+* Não mudam, porque o meio é o mesmo.
+  > A onda continua no mesmo meio, então velocidade, frequência e comprimento de onda ficam iguais.
+- Só a frequência muda.
+  > A frequência é dada pela fonte e não muda na reflexão.
+- Os três caem pela metade.
+  > Não há essa redução; o que pode diminuir é a amplitude, se parte da energia for absorvida.
+
+## ond-003 | 1 | Reflexão
+Q: Um raio de luz atinge um espelho plano formando 35° com a reta normal. Qual é o ângulo de reflexão?
+- 55°
+  > Os ângulos são medidos a partir da normal; 55° seria o ângulo com o espelho.
+- 70°
+  > 70° é o ângulo entre o raio incidente e o refletido, não o de reflexão.
+* 35°
+  > Na reflexão, o ângulo de reflexão é igual ao de incidência, ambos medidos a partir da normal.
+- 90°
+  > Só sai perpendicular o raio que chega perpendicular.
+- 145°
+  > Não há essa relação; os dois ângulos são iguais.
+
+## ond-004 | 2 | Reflexão
+Q: Um pulso em forma de crista percorre uma corda e chega a uma extremidade **presa** na parede. Como ele volta?
+- Como crista, do mesmo lado da corda.
+  > Isso ocorre quando a extremidade é livre.
+* Como vale, invertido em relação ao pulso que chegou.
+  > Na extremidade fixa a reflexão inverte a fase: crista volta como vale.
+- Não volta: a parede absorve o pulso.
+  > A maior parte da energia é refletida e o pulso volta pela corda.
+- Como crista, com o dobro da velocidade.
+  > A velocidade depende da corda, que é a mesma; não dobra.
+- Como vários pulsos seguidos.
+  > Um único pulso refletido continua sendo um único pulso.
+
+## ond-005 | 2 | Reflexão
+Q: Uma corda tem a extremidade presa a um anel que desliza sem atrito numa haste (extremidade **livre**). Um pulso em crista chega ao anel. Ele volta:
+* como crista, sem inversão.
+  > Na extremidade livre a reflexão ocorre sem inversão de fase.
+- como vale.
+  > A inversão é típica da extremidade fixa.
+- como vale, com metade da amplitude.
+  > Não há inversão na extremidade livre.
+- não volta: o anel absorve o pulso.
+  > O anel livre reflete o pulso de volta pela corda.
+- como crista, com o dobro do tamanho.
+  > A corda é a mesma, então velocidade e comprimento do pulso se mantêm.
+
+## ond-006 | 1 | Eco e reverberação
+Q: Uma pessoa grita diante de um paredão de pedra a 60 m e ouve sua voz voltar, separada e nítida. Esse fenômeno é chamado de:
+- reverberação.
+  > Na reverberação o som refletido se mistura ao som emitido, dando sensação de prolongamento.
+* eco.
+  > O som refletido chega com atraso suficiente para ser percebido como um som separado.
+- ressonância.
+  > O paredão apenas reflete o som.
+- difração.
+  > O som volta porque é refletido, não porque contorna.
+- efeito Doppler.
+  > Não há movimento entre a pessoa e o paredão; a altura da voz não muda.
+
+## ond-007 | 2 | Eco e reverberação
+Q: Ao falar numa sala de aula vazia, a voz parece "se arrastar", sem que se ouça uma repetição separada. Isso é a:
+- difração.
+  > A sensação vem do som refletido nas paredes.
+- refração.
+  > O som que importa aqui volta ao ar; isso é reflexão.
+* reverberação.
+  > A parede está tão perto que o som refletido chega quase junto com o direto e os dois se fundem.
+- interferência destrutiva.
+  > O efeito percebido é de prolongamento, não de cancelamento.
+- eco.
+  > Eco exige que o som refletido seja percebido separado do emitido.
+
+## ond-008 | 3 | Eco e reverberação
+Q: O ouvido humano só distingue dois sons se eles chegarem com pelo menos 0,1 s de diferença. Com o som a 340 m/s, qual é a distância mínima até o anteparo para haver eco?
+- 34 m
+  > Esses 34 m são ida e volta; o anteparo fica na metade.
+* 17 m
+  > Em 0,1 s o som percorre 34 m, ida e volta. A distância até o anteparo é a metade: 17 m.
+- 3,4 m
+  > O cálculo correto é 340 × 0,1 = 34 m, dividido por 2.
+- 170 m
+  > O som vai e volta uma vez só.
+- 68 m
+  > Não se dobra; divide-se o caminho de ida e volta por 2.
+
+## ond-009 | 2 | Eco e reverberação
+Q: Um navio emite um pulso de ultrassom para o fundo do mar e recebe o eco 2 s depois. Com o som a 1.500 m/s na água, qual é a profundidade?
+- 3.000 m
+  > 3.000 m é o caminho de ida e volta.
+* 1.500 m
+  > Em 2 s o som percorre 3.000 m (ida e volta); a profundidade é a metade.
+- 750 m
+  > Cada trecho leva 1 s, e não meio.
+- 6.000 m
+  > O tempo medido já inclui ida e volta; não se soma nada.
+- 340 m
+  > Na água o som é muito mais rápido que no ar.
+
+## ond-010 | 2 | Reflexão
+Q: Morcegos emitem ultrassons e localizam obstáculos e presas pelo som que volta. Qual fenômeno é a base da ecolocalização?
+- Refração do ultrassom na presa.
+  > O morcego capta o som que volta para ele.
+- Ressonância com as asas do inseto.
+  > O que importa é o tempo e a direção do som refletido.
+* Reflexão do ultrassom nos obstáculos.
+  > O ultrassom bate no obstáculo e volta; pelo atraso, o morcego estima a distância.
+- Polarização do ultrassom no ar.
+  > Som no ar não se polariza.
+- Difração do ultrassom em volta da presa.
+  > O retorno vem da reflexão no corpo da presa.
+
+## ond-011 | 1 | Refração
+Q: Refração é o fenômeno em que a onda:
+- volta para o meio de onde veio.
+  > Isso é reflexão.
+* passa para outro meio, mudando de velocidade.
+  > Passar de um meio para outro sempre muda a velocidade da onda.
+- contorna obstáculos e fendas.
+  > Isso é difração.
+- se soma com outra onda.
+  > Isso é interferência.
+- cresce ao ser excitada na frequência natural.
+  > Isso é ressonância.
+
+## ond-012 | 2 | Refração
+Q: Na refração, qual grandeza **não** muda?
+- A velocidade.
+  > A velocidade é justamente o que muda, porque depende do meio.
+- O comprimento de onda.
+  > O comprimento de onda muda junto com a velocidade.
+* A frequência, imposta pela fonte.
+  > A frequência é imposta pela fonte; ao mudar de meio, mudam a velocidade e o comprimento de onda.
+- A direção de propagação.
+  > A direção pode mudar quando a incidência é oblíqua.
+- Todas mudam.
+  > A frequência é a exceção: não muda.
+
+## ond-013 | 3 | Refração
+Q: Uma onda passa para um meio onde sua velocidade cai pela metade. O que acontece com o comprimento de onda?
+- Dobra.
+  > Como f é constante e v = λ·f, λ acompanha v.
+- Não muda.
+  > Se v muda e f não, λ precisa mudar.
+* Cai pela metade, como a velocidade.
+  > Com a frequência constante, λ = v/f: se v cai pela metade, λ também.
+- Cai para um quarto.
+  > A relação é direta, não quadrática.
+- Fica igual, e a frequência cai pela metade.
+  > Na refração a frequência não muda.
+
+## ond-014 | 2 | Refração
+Q: Quando a luz passa do ar para a água, sua velocidade:
+* diminui.
+  > A luz é mais lenta na água do que no ar.
+- aumenta.
+  > Para a luz é o contrário: o meio mais refringente a deixa mais lenta.
+- continua igual.
+  > Esse valor vale no vácuo; em outros meios a luz é mais lenta.
+- vai a zero na superfície.
+  > A velocidade muda de uma vez ao trocar de meio, sem parar.
+- só muda com raio inclinado.
+  > A velocidade muda sempre; só o desvio depende da inclinação.
+
+## ond-015 | 3 | Refração
+Q: Ao passar do ar para a água, o som tem velocidade cerca de 4 vezes maior. Mantendo a frequência, o comprimento de onda do som na água fica:
+- 4 vezes menor.
+  > Para o som, a água é um meio mais rápido; λ cresce junto com v.
+* cerca de 4 vezes maior.
+  > Com f constante, λ = v/f acompanha a velocidade.
+- igual ao do ar.
+  > Se f é constante e v aumenta, λ aumenta.
+- 16 vezes maior.
+  > A relação é direta.
+- nulo: o som não entra na água.
+  > O som se propaga na água, e até mais rápido.
+
+## ond-016 | 1 | Refração
+Q: Quem olha uma piscina de fora tem a impressão de que ela é **mais rasa** do que é. Isso acontece por causa da:
+- reflexão da luz.
+  > A ilusão vem do desvio da luz ao sair da água.
+- difração da luz.
+  > O desvio na troca de meio é refração.
+* refração da luz.
+  > A luz que vem do fundo desvia ao passar da água para o ar, e o fundo parece mais alto.
+- interferência da luz.
+  > Não é superposição de ondas que explica a profundidade aparente.
+- ressonância.
+  > Não é ressonância.
+
+## ond-017 | 2 | Refração
+Q: Um raio de luz atinge a superfície da água **perpendicularmente** (sobre a normal). O que acontece com ele ao entrar na água?
+- Desvia, aproximando-se da superfície.
+  > Sem inclinação, não há desvio.
+* Muda de velocidade, mas segue sem desviar.
+  > Mesmo sem desvio, há refração: a velocidade e o comprimento de onda mudam.
+- Não sofre refração.
+  > Refração é a mudança de meio e de velocidade; o desvio é só uma consequência possível.
+- Volta inteiro para o ar.
+  > A maior parte da luz entra na água.
+- Acelera, sem desviar.
+  > A luz fica mais lenta na água.
+
+## ond-018 | 2 | Refração e reflexão
+Q: À beira de um rio, uma pessoa vê ao mesmo tempo o próprio rosto na superfície e os peixes no fundo. Esses fatos se explicam, respectivamente, por:
+- refração e reflexão.
+  > A ordem está trocada: o rosto é reflexão.
+- reflexão nos dois casos.
+  > A luz que vem dos peixes atravessa a superfície, então há refração.
+* reflexão e refração.
+  > O rosto é luz que bate na superfície e volta; a luz dos peixes passa da água para o ar.
+- difração e interferência.
+  > Nenhuma das duas explica essas imagens.
+- refração nos dois casos.
+  > A imagem do rosto vem de luz que não entrou na água.
+
+## ond-019 | 3 | Refração
+Q: Sobre uma onda que passa de um meio para outro, assinale a afirmação **falsa**.
+- A velocidade da onda muda.
+  > Verdadeira: a mudança de velocidade define a refração.
+- A frequência é a mesma nos dois meios.
+  > Verdadeira: a frequência depende da fonte.
+- Pode haver refração sem mudança de direção.
+  > Verdadeira: na incidência perpendicular não há desvio.
+* Se a velocidade aumenta, λ diminui.
+  > Falsa: com f constante, λ = v/f aumenta junto com a velocidade.
+- Parte da onda pode ser refletida na fronteira.
+  > Verdadeira: refração e reflexão costumam ocorrer juntas.
+
+## ond-020 | 1 | Difração
+Q: Uma pessoa no corredor ouve a conversa dentro de uma sala pela porta aberta, mesmo sem ver quem fala. O fenômeno que permite ao som **contornar** a borda da porta é a:
+- reflexão.
+  > A reflexão faz o som voltar; o contorno é a difração.
+- refração.
+  > O som continua no ar, sem mudar de meio.
+- polarização.
+  > Som no ar nem pode ser polarizado.
+* difração.
+  > A onda contorna obstáculos e se espalha ao passar por aberturas.
+- ressonância.
+  > Não se trata de frequência natural.
+
+## ond-021 | 2 | Difração
+Q: A difração é mais acentuada quando a abertura ou o obstáculo tem tamanho:
+- muito maior que o comprimento de onda.
+  > Nesse caso a onda passa quase em linha reta e forma "sombra".
+* parecido com o comprimento de onda.
+  > Quando o tamanho é da ordem de λ, a onda se espalha bastante.
+- igual a zero, sem abertura alguma.
+  > Sem abertura, a onda não passa.
+- muito menor que a amplitude da onda.
+  > A comparação que importa é com o comprimento de onda, não com a amplitude.
+- igual à distância entre a fonte e o observador.
+  > Essa distância não define a difração.
+
+## ond-022 | 3 | Difração
+Q: Ouvimos alguém que fala atrás de um muro, mas não o vemos. Por que o som contorna o muro e a luz, na prática, não?
+- A luz não sofre difração.
+  > A luz também sofre difração, mas só em aberturas muito pequenas.
+- O som é mais rápido que a luz.
+  > A luz é muito mais rápida; a velocidade não explica o contorno.
+* O comprimento de onda do som é bem maior.
+  > O som tem λ de centímetros a metros, próximo do tamanho de muros e portas; a luz tem λ de milésimos de milímetro.
+- O muro absorve o som e reflete a luz.
+  > Se absorvesse o som, não ouviríamos nada.
+- O som no ar é uma onda transversal.
+  > No ar o som é longitudinal; o que conta é o comprimento de onda.
+
+## ond-023 | 2 | Difração
+Q: Na difração, o que acontece com a velocidade, a frequência e o comprimento de onda?
+* Ficam iguais, pois o meio é o mesmo.
+  > A onda continua no mesmo meio; o que muda é a forma e a direção de espalhamento das frentes.
+- Os três diminuem.
+  > A amplitude pode diminuir ao se espalhar, mas v, f e λ não mudam.
+- Só a velocidade muda.
+  > Sem troca de meio, a velocidade não muda.
+- O comprimento de onda aumenta.
+  > A onda não se ajusta à abertura; λ continua o mesmo.
+- A frequência aumenta.
+  > Cada ponto da fenda reemite com a mesma frequência.
+
+## ond-024 | 1 | Interferência
+Q: Interferência é o fenômeno em que:
+- uma onda muda de meio e de velocidade.
+  > Isso é refração.
+- uma onda contorna um obstáculo e se espalha.
+  > Isso é difração.
+* ondas se superpõem num mesmo ponto.
+  > No encontro, os efeitos das ondas se somam, reforçando ou enfraquecendo.
+- um corpo vibra forte na sua frequência natural.
+  > Isso é ressonância.
+- a frequência percebida muda porque a fonte se move.
+  > Isso é efeito Doppler.
+
+## ond-025 | 2 | Interferência
+Q: Para que ocorra interferência entre duas ondas, é necessário que elas:
+- viajem em sentidos contrários na mesma corda.
+  > Sentidos contrários é um caso comum, mas não obrigatório: na experiência de duas fendas as ondas vão no mesmo sentido.
+- tenham exatamente a mesma amplitude.
+  > Amplitudes diferentes também interferem; só a anulação total exige amplitudes iguais.
+- estejam em meios diferentes, separados por uma fronteira.
+  > Elas precisam se encontrar no mesmo ponto do meio.
+* se encontrem no mesmo ponto.
+  > Basta a superposição no mesmo lugar e ao mesmo tempo.
+- sejam sempre ondas sonoras.
+  > Luz, ondas na água e ondas em cordas também interferem.
+
+## ond-026 | 1 | Interferência
+Q: Duas cristas, de amplitudes 3 cm e 2 cm, se encontram num ponto de uma corda. No instante do encontro, a amplitude ali é:
+- 1 cm
+  > Subtrai-se quando uma crista encontra um vale.
+* 5 cm
+  > Crista com crista é interferência construtiva: as amplitudes se somam.
+- 6 cm
+  > Na superposição as amplitudes se somam, não se multiplicam.
+- 3 cm
+  > Nenhuma prevalece: os efeitos se somam.
+- zero
+  > A anulação só ocorre entre crista e vale de mesma amplitude.
+
+## ond-027 | 2 | Interferência
+Q: Uma crista de 4 cm encontra um vale de 4 cm num ponto de uma corda. O que se observa no instante do encontro e logo depois?
+- A corda fica reta e os dois pulsos desaparecem para sempre.
+  > A anulação é só no instante do encontro; depois os pulsos seguem.
+- Forma-se um pulso de 8 cm, que segue pela corda.
+  > 8 cm seria o caso de duas cristas.
+* A corda fica reta e depois os pulsos seguem intactos.
+  > Crista e vale iguais se anulam no encontro, mas cada pulso continua com sua forma original.
+- Os pulsos voltam pelo caminho de onde vieram, como numa reflexão.
+  > Eles se atravessam e seguem em frente.
+- Os dois pulsos se fundem num só, de 4 cm, que fica parado.
+  > Os pulsos não se fundem nem param.
+
+## ond-028 | 3 | Interferência
+Q: Fones com cancelamento de ruído captam o barulho de fora e emitem um som que o anula. Como deve ser esse som?
+- Igual ao ruído e em fase com ele, para reforçá-lo.
+  > Em fase haveria interferência construtiva, e o barulho aumentaria.
+- De frequência muito mais alta, para encobrir o ruído.
+  > Encobrir não é anular; o cancelamento depende da fase.
+* Igual ao ruído, mas em fase oposta.
+  > Onde o ruído tem crista, o fone emite vale: interferência destrutiva.
+- Mais lento que o ruído, para chegar depois ao ouvido.
+  > No mesmo meio, os dois sons têm a mesma velocidade.
+- Polarizado, para bloquear o ruído como um filtro.
+  > Som no ar não se polariza.
+
+## ond-029 | 2 | Interferência
+Q: As cores que aparecem numa bolha de sabão ou numa mancha de óleo no asfalto molhado são explicadas pela:
+* interferência da luz na película fina.
+  > A luz refletida nas duas faces da película fina se superpõe; algumas cores se reforçam e outras se anulam.
+- polarização da luz.
+  > A polarização não separa as cores assim.
+- ressonância das moléculas de sabão.
+  > O efeito depende da espessura da película, típico da interferência.
+- difração da luz em volta da bolha.
+  > A bolha é muito maior que o comprimento de onda da luz.
+- efeito Doppler da bolha em movimento.
+  > As cores aparecem mesmo com a bolha parada.
+
+## ond-030 | 3 | Ondas estacionárias
+Q: Numa corda de violão vibrando, alguns pontos ficam parados e outros oscilam com amplitude máxima. Essa onda estacionária resulta da:
+- difração da onda nas pontas presas da corda.
+  > As pontas refletem a onda; não há contorno de obstáculo.
+- ressonância entre a corda e o ar ao redor.
+  > O padrão de pontos parados vem da superposição de ondas na própria corda.
+* interferência de ondas iguais em sentidos opostos.
+  > A onda e sua reflexão se superpõem: nos nós a interferência é destrutiva, nos ventres é construtiva.
+- refração da onda ao passar da corda para o tampo do violão.
+  > O padrão se forma na corda, sem troca de meio.
+- polarização da corda, que vibra em um só plano.
+  > Vibrar num plano não cria pontos parados.
+
+## ond-031 | 1 | Ressonância
+Q: Ressonância acontece quando:
+- duas ondas de mesma amplitude se anulam num ponto.
+  > Isso é interferência destrutiva.
+- uma onda muda de meio e de velocidade.
+  > Isso é refração.
+* a excitação tem a frequência natural do corpo.
+  > Com as frequências iguais, o corpo absorve energia de forma eficiente e a amplitude cresce muito.
+- a fonte se aproxima do observador e o som fica mais agudo.
+  > Isso é efeito Doppler.
+- o som volta depois de bater numa parede distante.
+  > Isso é eco.
+
+## ond-032 | 1 | Ressonância
+Q: Para fazer um balanço subir cada vez mais, a criança deve ser empurrada:
+- com força máxima, a qualquer momento.
+  > Fora do ritmo, parte dos empurrões freia o balanço.
+- várias vezes em cada ida.
+  > Empurrar fora do ritmo do balanço desperdiça energia.
+* no mesmo ritmo do vaivém do balanço.
+  > Empurrar com a frequência natural do balanço é ressonância: a amplitude aumenta a cada ciclo.
+- só com o balanço parado.
+  > O balanço precisa receber impulsos repetidos no seu ritmo.
+- em ritmo cada vez mais lento.
+  > O que importa é coincidir com a frequência natural.
+
+## ond-033 | 2 | Ressonância
+Q: Um cantor consegue trincar uma taça de cristal com a voz. Para isso, a nota emitida precisa:
+- ser a mais grave possível.
+  > O que importa é a frequência coincidir com a da taça, não ser grave.
+* ter a mesma frequência natural da taça.
+  > Em ressonância, a taça absorve energia a cada ciclo e a vibração cresce até o vidro trincar.
+- ser emitida de longe.
+  > A distância não aumenta a velocidade do som.
+- mudar de frequência o tempo todo.
+  > Mudando de frequência, o cantor sai da ressonância.
+- produzir eco dentro da taça.
+  > O eco não é necessário; a ressonância é que acumula energia.
+
+## ond-034 | 3 | Ressonância
+Q: Em 1940, a ponte de Tacoma (EUA) oscilou com o vento até desabar. Os livros didáticos usam o caso como exemplo de ressonância. Que ideia o caso ilustra?
+- Ventos muito fortes derrubam qualquer ponte, mesmo sem oscilação.
+  > No dia o vento era moderado; o que impressiona é a oscilação crescente.
+* Excitação no ritmo certo faz a amplitude crescer muito.
+  > A ponte recebia energia em sintonia com seu modo de vibrar. Estudos atuais detalham o mecanismo como um efeito aerodinâmico (flutter), mas a ideia de energia acumulada se mantém.
+- O vento mudou de meio e refratou ao passar pela ponte.
+  > Não houve refração envolvida.
+- O som do vento interferiu destrutivamente com a estrutura.
+  > A ponte não caiu por interferência sonora.
+- Pontes de metal sempre vibram em frequência mais alta que o vento.
+  > Não existe essa regra; o problema foi a sintonia entre a excitação e a ponte.
+
+## ond-035 | 2 | Ressonância
+Q: Ao girar o botão de sintonia de um rádio, o aparelho passa a captar uma estação. O fenômeno envolvido é:
+- a difração na antena.
+  > A sintonia escolhe uma frequência; isso é ressonância.
+- a interferência entre as estações.
+  > As outras estações não são anuladas por interferência; o circuito simplesmente não responde a elas.
+* a ressonância do circuito com a estação.
+  > O botão ajusta a frequência natural do circuito; ele passa a responder forte só à estação com essa frequência.
+- o efeito Doppler da emissora.
+  > A emissora não se move.
+- a reflexão das ondas na antena.
+  > A antena capta todas; o circuito é que seleciona.
+
+## ond-036 | 2 | Ressonância
+Q: Tropas costumam quebrar o passo ao atravessar pontes. O motivo é evitar que:
+- o barulho dos passos produza eco embaixo da ponte.
+  > O risco é mecânico, não sonoro.
+* a marcha entre em ressonância com a ponte.
+  > Passos sincronizados são uma força periódica; se coincidirem com a frequência natural da ponte, a oscilação cresce.
+- o peso total dos soldados ultrapasse o limite da ponte.
+  > O peso é o mesmo marchando ou não.
+- a ponte sofra efeito Doppler com o movimento da tropa.
+  > Doppler é mudança de frequência percebida, não um risco à ponte.
+- o som da marcha seja refratado e assuste a população.
+  > Não tem relação com refração.
+
+## ond-037 | 1 | Efeito Doppler
+Q: Uma ambulância com a sirene ligada passa por um pedestre parado. Ele percebe que o som:
+- é mais grave na aproximação e mais agudo no afastamento.
+  > É o contrário.
+* fica mais agudo na aproximação e mais grave depois.
+  > Na aproximação a frequência percebida é maior; no afastamento, menor.
+- é igual o tempo todo, porque a sirene emite uma só frequência.
+  > A sirene emite uma frequência, mas a percebida muda com o movimento.
+- só fica mais alto (forte) na aproximação, sem mudar de tom.
+  > O tom também muda: isso é o efeito Doppler.
+- fica mais agudo nos dois casos, porque a ambulância está rápida.
+  > No afastamento a frequência percebida diminui.
+
+## ond-038 | 2 | Efeito Doppler
+Q: No efeito Doppler, quando a ambulância se aproxima, o que muda na **própria sirene**?
+- A frequência emitida aumenta.
+  > A sirene emite sempre a mesma frequência.
+- O som sai mais rápido para a frente.
+  > A velocidade do som depende do ar, não do movimento da fonte.
+- A amplitude emitida aumenta.
+  > Amplitude ligada a volume; tom ligado a frequência.
+* Nada: ela emite a mesma frequência.
+  > A frequência emitida é constante; o que muda é a frequência que o observador recebe.
+- O comprimento de onda dobra.
+  > Não há essa variação; as frentes só ficam mais juntas à frente da fonte.
+
+## ond-039 | 2 | Efeito Doppler
+Q: Uma ambulância a 100 km/h se aproxima de você. Comparando com a ambulância parada, a velocidade do som da sirene no ar:
+* não muda.
+  > A velocidade do som depende do meio (o ar), não do movimento da fonte.
+- aumenta 100 km/h.
+  > Essa é a pegadinha clássica; o som não "herda" a velocidade da fonte.
+- diminui.
+  > A velocidade do som no ar não depende da fonte.
+- dobra.
+  > O som fica agudo porque as frentes chegam mais juntas, não por ser mais rápido.
+- vai a zero quando ela passa.
+  > O som continua se propagando normalmente.
+
+## ond-040 | 2 | Efeito Doppler
+Q: Na física do som, dizer que um som é "mais alto" significa que ele é:
+- mais forte.
+  > Volume (intensidade) está ligado à amplitude, não à altura.
+* mais agudo.
+  > Altura é a qualidade ligada à frequência: som alto é agudo e som baixo é grave.
+- mais rápido.
+  > No mesmo meio, sons graves e agudos têm a mesma velocidade.
+- mais longo.
+  > Duração não define a altura.
+- de maior λ.
+  > Maior λ corresponde a frequência menor, ou seja, som mais baixo (grave).
+
+## ond-041 | 3 | Efeito Doppler
+Q: A sirene está **parada** e um carro anda em direção a ela. Para o motorista, o que acontece?
+- O comprimento de onda diminui e a frequência percebida também diminui.
+  > Na aproximação a frequência percebida aumenta.
+- Nada muda, porque o efeito Doppler só ocorre quando a fonte se move.
+  > Basta haver movimento relativo; o observador também pode se mover.
+* A frequência percebida aumenta e o λ no ar não muda.
+  > Com a fonte parada, as frentes no ar ficam igualmente espaçadas; o motorista é que as encontra mais vezes por segundo.
+- O comprimento de onda diminui e a frequência fica igual.
+  > A fonte parada não comprime as frentes; e a frequência percebida muda.
+- A velocidade do som no ar aumenta, porque o carro empurra o ar.
+  > O carro não muda a velocidade do som no ar.
+
+## ond-042 | 1 | Efeito Doppler
+Q: Uma fonte sonora e um observador estão parados, um em frente ao outro. Ocorre efeito Doppler?
+- Sim, sempre que o som viaja pelo ar.
+  > O efeito exige movimento relativo.
+- Sim, se o som for muito agudo.
+  > A frequência da fonte não cria o efeito.
+* Não, porque não há movimento entre eles.
+  > Sem aproximação nem afastamento, a frequência percebida é igual à emitida.
+- Sim, se houver vento soprando.
+  > Vento uniforme não cria aproximação entre fonte e observador.
+- Não, porque o efeito Doppler só existe com a luz.
+  > Ocorre com som e com luz, desde que haja movimento relativo.
+
+## ond-043 | 2 | Efeito Doppler
+Q: Astrônomos observam que as linhas do espectro da luz de uma galáxia estão deslocadas para o **vermelho**. Isso indica que a galáxia:
+* está se afastando da Terra.
+  > No afastamento a frequência percebida diminui; as linhas vão para o lado do vermelho.
+- está se aproximando da Terra.
+  > Na aproximação o desvio é para o azul.
+- é vermelha.
+  > O desvio se mede pela posição das linhas do espectro, não pela cor da galáxia.
+- está parada.
+  > Galáxia parada não produziria esse desvio.
+- está muito perto da Terra.
+  > O desvio para o vermelho é justamente perda de frequência percebida.
+
+## ond-044 | 3 | Efeito Doppler
+Q: Uma estrela se aproxima da Terra. Sobre a luz que recebemos dela, é correto afirmar que:
+- a estrela passa a ser vista com a cor azul.
+  > O que se desloca são as linhas do espectro; a cor visível da estrela não muda de forma perceptível.
+- a velocidade da luz recebida fica maior que 300.000 km/s.
+  > A velocidade da luz não soma com a da estrela.
+* as linhas do espectro se deslocam para o azul.
+  > Na aproximação a frequência percebida aumenta: é o desvio para o azul (blue shift).
+- a frequência emitida pela estrela aumenta por causa do movimento.
+  > A estrela emite o mesmo; muda a frequência que chega até nós.
+- não há efeito Doppler, porque a luz não precisa de meio.
+  > O efeito Doppler também ocorre com ondas eletromagnéticas.
+
+## ond-045 | 2 | Efeito Doppler
+Q: Radares de trânsito que medem a velocidade dos carros funcionam com base:
+- na difração das ondas de rádio em volta do carro.
+  > O radar mede a mudança de frequência, não o contorno.
+- na ressonância entre o radar e o motor do carro.
+  > O radar não depende do motor.
+* no efeito Doppler da onda refletida.
+  > A onda refletida no carro volta com frequência alterada; a diferença revela a velocidade.
+- na refração das ondas no para-brisa.
+  > A refração não mede velocidade.
+- no eco sonoro do carro, medido em decibéis.
+  > O radar usa ondas eletromagnéticas, não som.
+
+## ond-046 | 1 | Ondas: conceitos
+Q: Uma onda tem frequência de 10 Hz e comprimento de onda de 2 m. Qual é sua velocidade?
+- 5 m/s
+  > A relação é v = λ·f, e não f/λ.
+- 0,2 m/s
+  > Dividir λ por f não dá a velocidade; a conta é λ·f.
+* 20 m/s
+  > v = λ·f = 2 m × 10 Hz = 20 m/s.
+- 12 m/s
+  > Grandezas diferentes não se somam; multiplicam-se.
+- 100 m/s
+  > O comprimento de onda é 2 m, não 10 m.
+
+## ond-047 | 2 | Ondas: conceitos
+Q: Um som de 680 Hz se propaga no ar a 340 m/s. Qual é o comprimento de onda?
+- 2 m
+  > Aqui a conta é λ = v/f.
+* 0,5 m
+  > λ = v/f = 340/680 = 0,5 m.
+- 1.020 m
+  > Não se somam grandezas diferentes.
+- 231.200 m
+  > Multiplicar λ por f é que dá a velocidade.
+- 340 m
+  > Só seria se a frequência fosse 1 Hz.
+
+## ond-048 | 2 | Polarização
+Q: A polarização é um fenômeno que ocorre apenas com ondas:
+- sonoras.
+  > O som no ar é longitudinal e por isso não se polariza.
+- longitudinais, como o som no ar.
+  > É o contrário: só as transversais se polarizam.
+* transversais, como a luz.
+  > Polarizar é deixar passar só uma direção de vibração perpendicular à propagação; isso só existe em ondas transversais.
+- que se propagam na água.
+  > Não depende do meio, e sim do tipo de vibração.
+- de baixa frequência.
+  > A frequência não determina se a onda pode ser polarizada.
+
+## ond-049 | 3 | Ondas: conceitos
+Q: Para levar o dobro da energia, uma onda precisa ter a amplitude multiplicada por quanto?
+- 2
+  > A energia é proporcional ao quadrado da amplitude.
+- 4
+  > Com amplitude 4 vezes maior, a energia seria 16 vezes maior.
+* √2 (cerca de 1,4)
+  > Como E ∝ A², dobrar a energia pede amplitude √2 vezes maior.
+- 1/2
+  > Mais energia significa amplitude maior.
+- Não depende da amplitude
+  > A energia depende da amplitude, entre outros fatores.
+
+## ond-050 | 3 | Fenômenos ondulatórios
+Q: Associe cada situação ao fenômeno.
+I. Ouvir alguém atrás de um muro.
+II. Ver o fundo da piscina mais raso.
+III. A taça que trinca com a voz.
+IV. O som da ambulância que muda de tom ao passar.
+A sequência correta é:
+- I reflexão, II difração, III interferência, IV ressonância.
+  > Nenhuma das associações está correta.
+* I difração, II refração, III ressonância, IV Doppler.
+  > Contornar o muro é difração; o desvio na troca de meio é refração; a taça é ressonância; a mudança de tom é Doppler.
+- I difração, II reflexão, III ressonância, IV interferência.
+  > A piscina rasa é refração, e a mudança de tom é Doppler.
+- I refração, II difração, III Doppler, IV ressonância.
+  > Os fenômenos estão trocados.
+- I interferência, II refração, III ressonância, IV reflexão.
+  > Ouvir atrás do muro é difração, e a mudança de tom é Doppler.
+
+## ond-051 | 1 | Reflexão em cordas (esquema)
+IMG: pulso-reflexao
+Q: No painel A, a corda está presa à parede. Depois de bater na parede, o pulso volta:
+- como crista, do mesmo lado da corda.
+  > Isso acontece com a extremidade livre, como no painel B.
+* como vale, invertido.
+  > Na extremidade fixa a reflexão inverte a fase.
+- como crista, com o dobro da altura.
+  > A reflexão não aumenta a amplitude.
+- dividido em dois pulsos menores.
+  > Volta um único pulso.
+- não volta: a parede absorve tudo.
+  > A maior parte da energia volta pela corda.
+
+## ond-052 | 2 | Reflexão em cordas (esquema)
+IMG: pulso-reflexao
+Q: Comparando os dois painéis, depois da reflexão:
+- os dois pulsos voltam invertidos.
+  > No painel B a extremidade é livre e não há inversão.
+- nenhum pulso volta invertido.
+  > No painel A a extremidade é fixa e há inversão.
+* só o pulso de A volta invertido.
+  > Extremidade fixa (A) inverte o pulso; a livre (B) devolve a crista como crista.
+- só o pulso de B volta invertido.
+  > É o contrário: a inversão ocorre na extremidade fixa.
+- o pulso de B volta mais rápido que o de A.
+  > As cordas são iguais; a velocidade é a mesma.
+
+## ond-053 | 2 | Refração em cordas (esquema)
+IMG: cordas-juncao
+Q: Depois que o pulso chega à junção das cordas, aparecem os pulsos 1 e 2. Qual deles é o pulso **refratado**?
+* O 1, que passou para a corda grossa.
+  > Refratado é o pulso que muda de meio: passou da corda fina para a grossa.
+- O 2, que voltou pela corda fina.
+  > O pulso que volta para o mesmo meio é o refletido.
+- Os dois, porque ambos saíram da junção.
+  > Só o que muda de meio é refratado.
+- Nenhum, porque refração só acontece com a luz.
+  > Ondas em cordas também sofrem refração.
+- O 2, porque ele mudou de forma e ficou invertido.
+  > Inverter não é refratar; o 2 continua na corda fina.
+
+## ond-054 | 3 | Refração em cordas (esquema)
+IMG: cordas-juncao
+Q: Por que o pulso 2, que volta pela corda fina, aparece **invertido**?
+- Porque o pulso perdeu energia ao passar pela junção.
+  > Perder energia diminui a amplitude, mas não inverte o pulso.
+- Porque a corda fina é mais rápida e vira o pulso.
+  > A inversão depende do tipo de meio do outro lado.
+- Porque todo pulso refletido volta invertido.
+  > Na extremidade livre, ou ao passar para uma corda mais leve, não há inversão.
+* A corda grossa age como uma extremidade quase presa.
+  > Ao chegar a um meio mais denso, a reflexão se parece com a da extremidade fixa e inverte o pulso.
+- Porque o pulso 1 empurrou o pulso 2 para baixo.
+  > Os pulsos não se empurram; a inversão vem da reflexão na junção.
+
+## ond-055 | 3 | Refração em cordas (esquema)
+IMG: cordas-juncao
+Q: O pulso 1 ficou mais estreito do que o pulso original. Isso indica que, na corda grossa:
+- a frequência do pulso aumentou.
+  > A frequência é mantida na refração.
+* o pulso anda mais devagar.
+  > O pulso leva o mesmo tempo para passar por um ponto; se anda mais devagar, ocupa um trecho menor da corda.
+- a velocidade aumentou, comprimindo o pulso.
+  > Velocidade maior deixaria o pulso mais largo.
+- o pulso foi refletido duas vezes.
+  > O pulso 1 só atravessou a junção.
+- a corda grossa absorveu metade do pulso.
+  > Absorção mudaria a altura, não a largura.
+
+## ond-056 | 1 | Efeito Doppler (esquema)
+IMG: doppler-frentes
+Q: O esquema mostra as frentes de onda do som emitido pela fonte F. Qual observador ouve o som mais **agudo**?
+* A
+  > Do lado de A as frentes chegam mais juntas: comprimento de onda menor e frequência maior.
+- B
+  > Do lado de B as frentes estão mais espaçadas; o som é mais grave.
+- Os dois ouvem igual.
+  > A fonte está em movimento, então eles ouvem frequências diferentes.
+- Nenhum ouve, a fonte está longe.
+  > Os dois recebem o som.
+- Depende só do volume da fonte.
+  > A altura do som depende da frequência percebida.
+
+## ond-057 | 2 | Efeito Doppler (esquema)
+IMG: doppler-frentes
+Q: Pelo desenho das frentes de onda, a fonte F está:
+- parada no centro dos círculos.
+  > Fonte parada daria círculos com o mesmo centro.
+- indo em direção a B.
+  > As frentes estão apertadas do lado de A, não de B.
+* indo em direção a A.
+  > Cada frente sai de um ponto mais à direita; à frente da fonte, as frentes ficam comprimidas.
+- girando em círculo no lugar.
+  > Os centros dos círculos estão alinhados numa reta.
+- se afastando dos dois observadores.
+  > Ela se aproxima de A e se afasta de B.
+
+## ond-058 | 2 | Efeito Doppler (esquema)
+IMG: doppler-frentes
+Q: Para o observador B, comparado com a fonte parada, o comprimento de onda e a frequência do som são:
+- menor e maior.
+  > Isso vale para A, de quem a fonte se aproxima.
+* maior e menor.
+  > A fonte se afasta de B: as frentes chegam espaçadas, e o som fica mais grave.
+- iguais e iguais.
+  > Há movimento relativo, então há efeito Doppler.
+- maior e maior.
+  > Com a mesma velocidade, λ maior implica frequência menor.
+- menor e menor.
+  > Com a mesma velocidade, λ menor implica frequência maior.
+
+## ond-059 | 3 | Efeito Doppler (esquema)
+IMG: doppler-frentes
+Q: A fonte F emite som de frequência *f*. Os observadores A e B percebem as frequências *f*~A~ e *f*~B~. A relação correta é:
+- *f*~A~ = *f*~B~ = *f*
+  > Com a fonte em movimento, os dois percebem frequências diferentes de *f*.
+- *f*~B~ > *f* > *f*~A~
+  > A ordem está invertida: A recebe as frentes comprimidas.
+- *f*~A~ > *f*~B~ > *f*
+  > B percebe frequência menor que a emitida.
+* *f*~A~ > *f* > *f*~B~
+  > A fonte se aproxima de A (frequência maior) e se afasta de B (frequência menor).
+- *f* > *f*~A~ > *f*~B~
+  > A percebe frequência maior que a emitida.
+
+## ond-060 | 1 | Refração da luz (esquema)
+IMG: refracao-luz
+Q: No painel A, a luz chega pelo raio 1. Qual número indica o raio **refratado**?
+- 1
+  > O 1 é o raio incidente.
+- 2
+  > O 2 voltou para o ar: é o refletido.
+* 3
+  > O 3 passou para a água e mudou de direção.
+- 2 e 3
+  > Só o 3 mudou de meio.
+- Não há raio refratado.
+  > O 3 é o refratado.
+
+## ond-061 | 2 | Refração da luz (esquema)
+IMG: refracao-luz
+Q: No painel A, o raio 3 fica mais próximo da linha tracejada (a normal) do que o raio 1. Por quê?
+- Porque a luz fica mais rápida na água.
+  > Na água a luz é mais lenta.
+* Porque a luz fica mais lenta na água.
+  > Ao entrar num meio em que é mais lenta, a luz se aproxima da normal.
+- Porque a frequência da luz aumenta na água.
+  > A frequência não muda na refração.
+- Porque parte da luz foi refletida.
+  > A reflexão (raio 2) não explica o desvio do raio 3.
+- Porque a água atrai a luz para baixo.
+  > A causa do desvio é a mudança de velocidade.
+
+## ond-062 | 2 | Refração da luz (esquema)
+IMG: refracao-luz
+Q: No painel B, o peixe está de verdade na posição 4. Onde o observador o enxerga?
+- Na posição 4, porque a luz vai em linha reta.
+  > A luz desvia ao passar da água para o ar.
+* Na posição 5, mais acima.
+  > O olho prolonga em linha reta o raio que chega desviado, e o peixe parece mais raso.
+- Mais fundo que a posição 4.
+  > A imagem fica acima, não abaixo.
+- Fora da água, sobre a superfície.
+  > A imagem continua dentro da água, só que mais rasa.
+- Em lugar nenhum: a refração esconde o peixe.
+  > O peixe é visto, mas em posição aparente.
+
+## ond-063 | 3 | Refração da luz (esquema)
+IMG: refracao-luz
+Q: No painel A, compare os raios 2 e 3 com o raio 1.
+- Os dois têm a frequência e a velocidade do raio 1.
+  > O raio 3 está na água, onde a velocidade é menor.
+- O raio 2 tem frequência menor, e o 3 tem frequência maior.
+  > A frequência é a mesma nos três raios.
+* Os três têm a mesma frequência; o 3 é mais lento.
+  > O 2 continua no ar; o 3 entrou na água e ficou mais lento, com λ menor.
+- O raio 3 tem velocidade maior e comprimento de onda menor.
+  > A velocidade da luz na água é menor.
+- O raio 2 é mais lento que o raio 1, por ter batido na água.
+  > O 2 continua no ar, com a mesma velocidade.
+
+## ond-064 | 1 | Medidas de uma onda (esquema)
+IMG: onda-medidas
+Q: No esquema, cada quadrado tem 10 cm de lado. Qual é o **comprimento de onda**?
+- 40 cm
+  > 40 cm é a distância entre uma crista e o vale seguinte, meia onda.
+- 30 cm
+  > 30 cm é a amplitude.
+- 60 cm
+  > 60 cm é a distância vertical entre crista e vale.
+* 80 cm
+  > Entre duas cristas seguidas há 8 quadrados: 80 cm.
+- 240 cm
+  > Esse é o comprimento de todo o trecho desenhado, com três ondas.
+
+## ond-065 | 2 | Medidas de uma onda (esquema)
+IMG: onda-medidas
+Q: No mesmo esquema (quadrados de 10 cm), qual é a **amplitude** da onda?
+- 60 cm
+  > 60 cm vai da crista ao vale; a amplitude é a metade.
+* 30 cm
+  > Amplitude é a altura da crista medida a partir da linha de equilíbrio: 3 quadrados.
+- 80 cm
+  > 80 cm é o comprimento de onda.
+- 20 cm
+  > Conte os quadrados entre a linha do meio e a crista.
+- 40 cm
+  > 40 cm é meio comprimento de onda.
+
+## ond-066 | 3 | Medidas de uma onda (esquema)
+IMG: onda-medidas
+Q: A fonte dessa onda (quadrados de 10 cm) faz 5 oscilações por segundo. Qual é a velocidade da onda?
+- 1,5 m/s
+  > Esse resultado usa a amplitude no lugar do comprimento de onda.
+- 16 m/s
+  > 16 vem de dividir 80 por 5; o certo é multiplicar λ, em metros, por f.
+* 4 m/s
+  > λ = 0,8 m e f = 5 Hz, então v = 0,8 × 5 = 4 m/s.
+- 0,16 m/s
+  > Divide-se λ por f nesse cálculo, o que está errado.
+- 400 m/s
+  > Esse valor usa 80 cm sem converter para metros.
+
+## ond-067 | 1 | Superposição de pulsos (esquema)
+IMG: pulsos-superposicao
+Q: No painel A, cada quadrado vale 1 cm na vertical. Quando os dois pulsos estiverem no mesmo ponto, a altura ali será:
+- 1 cm
+  > Seria a diferença; entre duas cristas as alturas se somam.
+- 2 cm
+  > Esse é só o pulso maior.
+* 3 cm
+  > Duas cristas: interferência construtiva, 2 cm + 1 cm.
+- 4 cm
+  > Os pulsos têm 2 cm e 1 cm, não 2 cm cada.
+- 0 cm
+  > Anulação ocorre entre crista e vale iguais.
+
+## ond-068 | 2 | Superposição de pulsos (esquema)
+IMG: pulsos-superposicao
+Q: No painel B, crista e vale têm a mesma altura. No instante em que se superpõem por completo, a corda naquele trecho fica:
+- com uma crista de 4 cm.
+  > Isso exigiria duas cristas.
+- com um vale de 4 cm.
+  > Isso exigiria dois vales.
+* reta, momentaneamente.
+  > Crista e vale iguais se anulam: interferência destrutiva total, só naquele instante.
+- com uma crista de 2 cm.
+  > O vale cancela a crista.
+- rompida, pois a energia acabou.
+  > A energia não some; os pulsos seguem depois.
+
+## ond-069 | 3 | Superposição de pulsos (esquema)
+IMG: pulsos-superposicao
+Q: No painel B, como estará a corda **depois** que os pulsos se cruzarem?
+- Reta, porque os dois pulsos se anularam.
+  > A anulação vale só no instante do encontro.
+- Com os dois pulsos voltando por onde vieram.
+  > Os pulsos se atravessam; não ricocheteiam.
+- Com um só pulso de 2 cm, resultado da soma.
+  > Cada pulso continua existindo separadamente.
+* A crista indo à direita e o vale à esquerda.
+  > Depois do cruzamento, cada pulso segue com sua forma, altura e sentido originais.
+- A crista virou vale e o vale virou crista.
+  > A interferência não troca a forma dos pulsos.
+
+## ond-070 | 2 | Difração (esquema)
+IMG: difracao-fendas
+Q: As ondas na água chegam pela esquerda às aberturas A e B. Em qual painel a difração é mais acentuada, e por quê?
+- A, porque a abertura é maior e deixa passar mais onda.
+  > Passa mais onda, mas ela se espalha pouco.
+* B, porque a abertura tem tamanho próximo de λ.
+  > Quando a abertura é da ordem do comprimento de onda, a onda se espalha em frentes quase circulares.
+- A, porque as frentes ficam retas depois da abertura.
+  > Frentes retas indicam pouca difração.
+- B, porque a abertura reflete mais as ondas.
+  > O espalhamento depois da abertura é difração, não reflexão.
+- Igual nos dois, pois as ondas são as mesmas.
+  > As ondas são iguais, mas as aberturas não.
+
+## ond-071 | 3 | Difração (esquema)
+IMG: difracao-fendas
+Q: No painel B, compare as ondas depois da abertura com as que chegam a ela.
+- O comprimento de onda diminuiu, porque a abertura comprimiu as frentes.
+  > A distância entre as frentes continua a mesma.
+- A velocidade aumentou, porque as ondas passaram por um lugar estreito.
+  > A água é a mesma dos dois lados; a velocidade não muda.
+* λ, f e v são os mesmos; só a forma das frentes mudou.
+  > Na difração não há troca de meio: muda o formato das frentes, de retas para circulares.
+- A frequência caiu pela metade, porque metade da onda foi barrada.
+  > A frequência não depende da abertura.
+- As ondas agora são longitudinais, e antes eram transversais.
+  > A difração não muda o tipo de onda.
+
+## ond-072 | 1 | Ressonância (esquema)
+IMG: ressonancia-curva
+Q: O gráfico mostra a amplitude de oscilação de uma estrutura conforme a frequência da força aplicada. Qual é a frequência natural dela?
+- 0 Hz
+  > Com 0 Hz não há força periódica.
+- 2 Hz
+  > Em 2 Hz a amplitude ainda é baixa.
+* 4 Hz
+  > A amplitude é máxima quando a força tem a frequência natural da estrutura: ressonância.
+- 6 Hz
+  > Em 6 Hz a amplitude já caiu.
+- 10 Hz
+  > Em 10 Hz a amplitude é a menor do gráfico.
+
+## ond-073 | 2 | Ressonância (esquema)
+IMG: ressonancia-curva
+Q: Pela curva, o que acontece se a frequência da força passa de 4 Hz para 8 Hz?
+- A amplitude dobra, porque a frequência dobrou.
+  > A amplitude não é proporcional à frequência; ela é máxima em 4 Hz.
+* A amplitude diminui muito.
+  > Em 8 Hz a força está fora da frequência natural; a estrutura recebe energia de forma pouco eficiente.
+- A amplitude fica igual, porque a estrutura é a mesma.
+  > A curva mostra que a amplitude depende da frequência da força.
+- A estrutura passa a ter frequência natural de 8 Hz.
+  > A frequência natural é da estrutura e não muda com a força.
+- A estrutura entra em ressonância, porque 8 é múltiplo de 4.
+  > No gráfico não há pico em 8 Hz.
+
+## ond-074 | 2 | Ondas estacionárias (esquema)
+IMG: onda-estacionaria
+Q: A figura mostra uma corda vibrando presa nas duas pontas. Quais números indicam **nós** (pontos que ficam parados)?
+- 1, 3 e 5
+  > Esses são os ventres, onde a vibração é máxima.
+* 2 e 4
+  > Nos pontos 2 e 4 as linhas sempre se cruzam: a corda ali não se move.
+- 1 e 5
+  > O 1 e o 5 oscilam com amplitude máxima.
+- Só o 3
+  > O 3 é um ventre.
+- Nenhum, todos se movem
+  > Os pontos 2 e 4 (e as pontas presas) não se movem.
+
+## ond-075 | 3 | Ondas estacionárias (esquema)
+IMG: onda-estacionaria
+Q: A corda da figura tem 1,2 m. Qual é o comprimento de onda das ondas que formam esse padrão?
+- 1,2 m
+  > A corda tem três "fusos", e cada fuso é meio comprimento de onda.
+- 0,4 m
+  > 0,4 m é o tamanho de um fuso, que vale λ/2.
+* 0,8 m
+  > Três fusos de 0,4 m; cada fuso é λ/2, então λ = 0,8 m.
+- 2,4 m
+  > Isso seria se a corda inteira fosse meio comprimento de onda.
+- 3,6 m
+  > Não há relação com multiplicar 1,2 por 3.
