@@ -657,3 +657,145 @@ Q: Onde ocorrem, respectivamente, a transformação de sangue venoso em arterial
   > As trocas não ocorrem nesses vasos.
 - Nos átrios e nos ventrículos.
   > As cavidades cardíacas não fazem trocas gasosas.
+
+#! Questões com figura (card-051 a card-060)
+
+## card-051 | 1 | Coração (esquema)
+IMG: coracao
+Q: O esquema mostra o coração em vista frontal. Qual número indica o **ventrículo esquerdo**?
+- 4
+  > O 4 é o ventrículo direito, de parede mais fina, com sangue pobre em oxigênio.
+- 7
+  > O 7 é o átrio esquerdo, que recebe as veias pulmonares.
+* 9
+  > O 9 é o ventrículo esquerdo: tem a parede mais espessa e dele sai a aorta (10).
+- 2
+  > O 2 é o átrio direito, que recebe as veias cavas.
+- 12
+  > O 12 é o septo, a parede que separa os lados direito e esquerdo.
+
+## card-052 | 2 | Coração (esquema)
+IMG: coracao
+Q: No esquema, qual número indica os vasos que trazem sangue rico em oxigênio dos pulmões para o coração?
+- 5
+  > O 5 é a artéria pulmonar, que leva sangue pobre em oxigênio aos pulmões.
+* 6
+  > O 6 são as veias pulmonares, que chegam ao átrio esquerdo (7) com sangue arterial.
+- 10
+  > O 10 é a aorta, que sai do coração.
+- 1
+  > O 1 é a veia cava superior, com sangue pobre em oxigênio.
+- 11
+  > O 11 é a veia cava inferior, com sangue pobre em oxigênio.
+
+## card-053 | 2 | Coração (esquema)
+IMG: coracao
+Q: A estrutura 3 do esquema impede que o sangue volte:
+* de 4 para 2.
+  > O 3 é a valva tricúspide. Quando o ventrículo direito (4) se contrai, ela se fecha e impede o refluxo para o átrio direito (2).
+- de 9 para 7.
+  > Esse é o papel da valva mitral, indicada pelo número 8.
+- de 5 para 4.
+  > Quem impede o retorno da artéria pulmonar ao ventrículo é a valva pulmonar, que não está numerada.
+- de 2 para 1.
+  > Não há valva cardíaca entre a veia cava e o átrio.
+- de 10 para 9.
+  > Quem impede esse retorno é a valva aórtica, que não está numerada.
+
+## card-054 | 2 | Coração (esquema)
+IMG: coracao
+Q: Quais números do esquema contêm sangue **pobre em oxigênio**?
+- 6, 7, 9 e 10.
+  > Esses contêm sangue rico em oxigênio: veias pulmonares, átrio e ventrículo esquerdos e aorta.
+* 1, 2, 4, 5 e 11.
+  > Veias cavas, átrio direito, ventrículo direito e artéria pulmonar formam o lado do sangue venoso.
+- 1, 2, 4 e 6.
+  > O 6 são as veias pulmonares, com sangue rico em oxigênio.
+- 5, 6, 10 e 11.
+  > O 6 e o 10 contêm sangue rico em oxigênio.
+- 2, 4, 7 e 9.
+  > O 7 e o 9 ficam do lado esquerdo, com sangue arterial.
+
+## card-055 | 3 | Coração (esquema)
+IMG: coracao
+Q: No esquema, a estrutura 9 aparece do lado direito de quem olha a figura. Em qual lado do corpo da pessoa ela está e que tipo de sangue recebe?
+- No lado direito, e recebe sangue pobre em oxigênio das veias cavas.
+  > As veias cavas chegam ao átrio direito (2), do outro lado do esquema.
+* No lado esquerdo, e recebe sangue rico em oxigênio vindo do átrio 7.
+  > Em vista frontal os lados ficam espelhados: o lado direito da figura é o lado esquerdo da pessoa.
+- No lado direito, e recebe sangue rico em oxigênio da aorta.
+  > A aorta (10) sai do ventrículo esquerdo; não leva sangue para ele.
+- No lado esquerdo, e recebe sangue pobre em oxigênio da artéria pulmonar.
+  > A artéria pulmonar (5) sai do ventrículo direito.
+- No centro do corpo, e recebe sangue misturado dos dois átrios.
+  > O septo (12) impede a mistura entre os lados.
+
+## card-056 | 3 | Coração (esquema)
+IMG: coracao
+Q: Um medicamento é injetado numa veia do braço. Usando os números do esquema, qual sequência ele percorre até sair do coração pela aorta?
+- 1, 7, 9, 10.
+  > O sangue do braço chega ao lado direito do coração e precisa passar pelos pulmões antes de chegar ao 7.
+* 1, 2, 4, 5, pulmões, 6, 7, 9, 10.
+  > Veia cava superior, átrio e ventrículo direitos, artéria pulmonar, pulmões, veias pulmonares, átrio e ventrículo esquerdos e aorta.
+- 1, 2, 7, 9, 10.
+  > O 2 não se comunica com o 7: o septo separa os dois lados.
+- 11, 2, 4, 10, pulmões, 6.
+  > A aorta (10) sai do ventrículo esquerdo, não do direito.
+- 1, 2, 4, 6, pulmões, 5, 7, 9, 10.
+  > A ordem dos vasos pulmonares está trocada: o sangue vai pelo 5 e volta pelo 6.
+
+## card-057 | 2 | Circulação (esquema)
+IMG: circulacao
+Q: No esquema da circulação, qual trajeto corresponde à **pequena circulação**?
+* 2, 5, pulmões, 6, 3.
+  > O ventrículo direito (2) envia sangue venoso pela artéria pulmonar (5). Após a hematose, ele volta pelas veias pulmonares (6) ao átrio esquerdo (3).
+- 4, 7, tecidos, 8, 1.
+  > Esse é o trajeto da grande circulação.
+- 1, 5, pulmões, 6, 4.
+  > A artéria pulmonar sai do ventrículo (2), não do átrio, e as veias pulmonares chegam ao átrio (3).
+- 2, 7, tecidos, 8, 3.
+  > O vaso 7 é a aorta, que sai do ventrículo esquerdo.
+- 3, 6, pulmões, 5, 2.
+  > O sentido está invertido: as setas mostram o sangue saindo por 5 e voltando por 6.
+
+## card-058 | 3 | Circulação (esquema)
+IMG: circulacao
+Q: Em que pontos do esquema o sangue passa de pobre para rico em oxigênio e de rico para pobre em oxigênio, respectivamente?
+- Nas cavidades 2 e 4.
+  > As cavidades do coração não fazem trocas gasosas.
+* Nos capilares dos pulmões e nos capilares dos tecidos.
+  > Nos pulmões, o sangue recebe O~2~ (hematose). Nos tecidos, entrega O~2~ e recolhe CO~2~.
+- Nos vasos 5 e 7.
+  > Os vasos 5 e 7 apenas conduzem o sangue.
+- Nas cavidades 1 e 3.
+  > Os átrios recebem o sangue, mas não alteram seus gases.
+- Nos vasos 6 e 8.
+  > Os vasos 6 e 8 apenas conduzem o sangue de volta ao coração.
+
+## card-059 | 2 | Circulação (esquema)
+IMG: circulacao
+Q: Os vasos 5 e 6 do esquema são, respectivamente:
+* artéria pulmonar, com sangue venoso, e veias pulmonares, com sangue arterial.
+  > O 5 sai do coração rumo aos pulmões e o 6 volta deles. O nome segue o sentido do fluxo, não o tipo de sangue.
+- artéria pulmonar, com sangue arterial, e veias pulmonares, com sangue venoso.
+  > Os tipos de sangue estão trocados: o sangue só é oxigenado nos pulmões.
+- aorta, com sangue arterial, e veias cavas, com sangue venoso.
+  > A aorta e as veias cavas são os vasos 7 e 8.
+- veias pulmonares, com sangue venoso, e artéria pulmonar, com sangue arterial.
+  > A ordem dos vasos está invertida, assim como os tipos de sangue.
+- veias cavas, com sangue venoso, e aorta, com sangue arterial.
+  > As veias cavas são o 8 e a aorta é o 7.
+
+## card-060 | 1 | Circulação (esquema)
+IMG: circulacao
+Q: No esquema, qual número indica a artéria que leva sangue rico em oxigênio para todo o corpo?
+- 5
+  > O 5 é a artéria pulmonar, que leva sangue pobre em oxigênio aos pulmões.
+- 6
+  > O 6 são as veias pulmonares, que trazem sangue dos pulmões ao coração.
+* 7
+  > O 7 é a aorta, que sai do ventrículo esquerdo (4) e inicia a grande circulação.
+- 8
+  > O 8 são as veias cavas, que trazem o sangue do corpo ao coração.
+- 4
+  > O 4 é o ventrículo esquerdo, uma cavidade, não uma artéria.

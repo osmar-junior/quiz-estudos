@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" class="fig fig-circulacao" role="img">
+  <style>
+    .fig .ven { fill: var(--fig-ven, #CFE0FA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; }
+    .fig .art { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 2; }
+    .fig .musc { fill: var(--fig-musc, #E9B8AC); stroke: var(--fig-musc-borda, #A3584A); stroke-width: 2; }
+    .fig .orgao { fill: var(--fig-orgao, #F4F2FA); stroke: var(--fig-linha, #1C1838); stroke-width: 1.8; }
+    .fig .rotulo { fill: var(--fig-linha, #1C1838); font: 700 15px system-ui, sans-serif; text-anchor: middle; }
+    .fig .lv { fill: none; stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .la { fill: none; stroke: var(--fig-art-borda, #C23B3B); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .fundo { fill: none; stroke: var(--fig-fundo, #FFFFFF); stroke-width: 14; }
+    .fig .cap { fill: none; stroke-width: 3; stroke-linecap: round; }
+    .fig .seta-v { fill: var(--fig-ven-borda, #2C68C9); }
+    .fig .seta-a { fill: var(--fig-art-borda, #C23B3B); }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <linearGradient id="grad-pulmao" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" style="stop-color:var(--fig-ven-borda, #2C68C9)"/><stop offset="1" style="stop-color:var(--fig-art-borda, #C23B3B)"/>
+    </linearGradient>
+    <linearGradient id="grad-corpo" x1="1" x2="0" y1="0" y2="0">
+      <stop offset="0" style="stop-color:var(--fig-art-borda, #C23B3B)"/><stop offset="1" style="stop-color:var(--fig-ven-borda, #2C68C9)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Órgãos -->
+  <rect class="orgao" x="120" y="22" width="180" height="70" rx="18"/>
+  <path class="cap" stroke="url(#grad-pulmao)" d="M134 66 q12 -22 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t12 -6"/>
+  <text class="rotulo" x="210" y="44">Pulmões</text>
+  <rect class="orgao" x="120" y="350" width="180" height="70" rx="18"/>
+  <path class="cap" stroke="url(#grad-corpo)" d="M286 376 q-12 22 -24 0 t-24 0 t-24 0 t-24 0 t-24 0 t-24 0 t-12 6"/>
+  <text class="rotulo" x="210" y="408">Tecidos do corpo</text>
+
+  <!-- Vasos -->
+  <!-- 8: veias cavas (corpo para o átrio direito) -->
+  <path class="lv" d="M120 400 L72 400 L72 190 L130 190"/>
+  <!-- 5: artéria pulmonar (ventrículo direito para os pulmões), passa por cima das cavas -->
+  <path class="fundo" d="M72 250 L40 250"/>
+  <path class="lv" d="M130 250 L36 250 L36 56 L120 56"/>
+  <!-- 6: veias pulmonares (pulmões para o átrio esquerdo) -->
+  <path class="la" d="M300 56 L380 56 L380 190 L290 190"/>
+  <!-- 7: aorta (ventrículo esquerdo para o corpo) -->
+  <path class="la" d="M290 250 L344 250 L344 400 L300 400"/>
+
+  <!-- Setas de sentido -->
+  <path class="seta-v" d="M30 150 L36 138 L42 150 Z"/>
+  <path class="seta-v" d="M66 300 L72 288 L78 300 Z"/>
+  <path class="seta-a" d="M374 120 L380 132 L386 120 Z"/>
+  <path class="seta-a" d="M338 320 L344 332 L350 320 Z"/>
+
+  <!-- Coração: lado direito da pessoa à esquerda do leitor -->
+  <rect class="musc" x="124" y="160" width="172" height="130" rx="20"/>
+  <rect class="ven" x="134" y="170" width="68" height="46" rx="10"/>
+  <rect class="ven" x="134" y="226" width="68" height="54" rx="10"/>
+  <rect class="art" x="218" y="170" width="68" height="46" rx="10"/>
+  <rect class="art" x="218" y="226" width="68" height="54" rx="10"/>
+
+  <!-- Numeração -->
+  <g class="num"><circle cx="168" cy="193" r="14"/><text x="168" y="193">1</text></g>
+  <g class="num"><circle cx="168" cy="253" r="14"/><text x="168" y="253">2</text></g>
+  <g class="num"><circle cx="252" cy="193" r="14"/><text x="252" y="193">3</text></g>
+  <g class="num"><circle cx="252" cy="253" r="14"/><text x="252" y="253">4</text></g>
+  <g class="num"><circle cx="36" cy="100" r="14"/><text x="36" y="100">5</text></g>
+  <g class="num"><circle cx="380" cy="90" r="14"/><text x="380" y="90">6</text></g>
+  <g class="num"><circle cx="344" cy="366" r="14"/><text x="344" y="366">7</text></g>
+  <g class="num"><circle cx="72" cy="350" r="14"/><text x="72" y="350">8</text></g>
+</svg>

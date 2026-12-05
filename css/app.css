@@ -453,3 +453,15 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--hema); outline-
 }
 .nivel:disabled { opacity: .5; cursor: not-allowed; }
 .nivel:disabled:hover { background: var(--surface-2); }
+
+/* figuras das questões */
+:root { --fig-musc: #E9B8AC; --fig-musc-borda: #A3584A; --fig-ven: #CFE0FA; --fig-ven-borda: #2C68C9; --fig-art: #F6CFD3; --fig-art-borda: #C23B3B; --fig-valva: #FFFFFF; --fig-linha: #1C1838; --fig-num-fundo: #FFFFFF; --fig-orgao: #F4F2FA; --fig-fundo: #FFFFFF; }
+[data-theme="dark"] { --fig-musc: #5B3942; --fig-musc-borda: #C98A7C; --fig-ven: #233A63; --fig-ven-borda: #7FA9F2; --fig-art: #5C2832; --fig-art-borda: #F2788A; --fig-valva: #EEECF8; --fig-linha: #EEECF8; --fig-num-fundo: #1D1A38; --fig-orgao: #28244A; --fig-fundo: #1D1A38; }
+.figura { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 12px 12px 8px; margin: 16px 0 4px; max-width: 440px; cursor: zoom-in; }
+.figura svg { display: block; width: 100%; height: auto; }
+.figura figcaption { text-align: center; font-size: 13px; color: var(--ink-3); margin-top: 4px; }
+.veu.zoom { place-items: center; cursor: zoom-out; }
+.figura-grande { background: var(--surface); border-radius: 22px; padding: 14px; width: min(96vw, 760px); max-height: 94vh; display: grid; gap: 12px; cursor: default; }
+.figura-grande svg { width: 100%; height: auto; max-height: 80vh; }
+@media (min-width: 900px) { .figura figcaption::after { content: ""; } }
+@media (min-width: 900px) { .so-mob { display: none; } }

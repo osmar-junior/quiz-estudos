@@ -21,6 +21,11 @@ ASSUNTOS = [
     {"id": "resp", "nome": "Sistema respiratório", "arquivo": "resp.txt"},
     {"id": "cardio", "nome": "Sistema cardiovascular", "arquivo": "cardio.txt"},
 ]
+# Figuras (img/<nome>.svg) com o texto alternativo lido por leitores de tela.
+FIGURAS = {
+    "coracao": "Esquema do coração em vista frontal, com cavidades, valvas e grandes vasos numerados de 1 a 12. Azul indica sangue pobre em oxigênio e vermelho, sangue rico em oxigênio.",
+    "circulacao": "Esquema da circulação dupla: coração com quatro cavidades numeradas de 1 a 4, pulmões, tecidos do corpo e quatro vasos numerados de 5 a 8, com setas indicando o sentido do sangue.",
+}
 
 
 def ler(assunto):
@@ -39,6 +44,8 @@ def ler(assunto):
                      "_linha": n}
             questoes.append(atual)
             alvo = "enunciado"
+        elif s.startswith("IMG:"):
+            atual["imagem"] = s[4:].strip()
         elif s.startswith("Q:"):
             atual["enunciado"] = s[2:].strip()
             alvo = "enunciado"
@@ -86,6 +93,8 @@ def validar(questoes):
             erros.append(f"{onde}: marcação desbalanceada no enunciado")
         if q["dificuldade"] not in (1, 2, 3):
             erros.append(f"{onde}: dificuldade inválida")
+        if q.get("imagem") and (q["imagem"] not in FIGURAS or not (RAIZ / "img" / f'{q["imagem"]}.svg').exists()):
+            erros.append(f'{onde}: figura inexistente {q["imagem"]}')
         textos = [a["texto"].lower() for a in q["alternativas"]]
         if len(set(textos)) != len(textos):
             erros.append(f"{onde}: alternativas repetidas")
@@ -112,6 +121,7 @@ def main():
         q.pop("_linha", None)
     banco = {"versao": 1, "materia": "Biologia",
              "assuntos": [{"id": a["id"], "nome": a["nome"]} for a in ASSUNTOS],
+             "figuras": FIGURAS,
              "questoes": todas}
     (RAIZ / "data" / "banco.json").write_text(json.dumps(banco, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"\nbanco.json gravado com {len(todas)} questões.")

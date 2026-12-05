@@ -6,7 +6,7 @@ import {
 
 const $app = document.getElementById("app");
 const store = criarStore();
-const S = { user: null, dados: null, banco: [], assuntos: [], porId: new Map(), view: "carregando", teste: null, ultimo: null, outros: [], menu: false };
+const S = { user: null, dados: null, banco: [], assuntos: [], porId: new Map(), figuras: {}, view: "carregando", teste: null, ultimo: null, outros: [], menu: false };
 
 // ------------------------------------------------------------ utilitários
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -49,6 +49,24 @@ function placa({ dom, rev, erro, nova }, rotulo = "") {
   }
   const aria = `${rotulo ? rotulo + ": " : ""}${dom} dominadas, ${rev} em revisão, ${nova} novas`;
   return `<svg class="placa" viewBox="0 0 200 200" role="img" aria-label="${esc(aria)}"><circle class="aro" cx="100" cy="100" r="97" stroke-width="3"/><circle class="aro2" cx="100" cy="100" r="89" stroke-width="1.5"/>${pts}</svg>`;
+}
+
+function figuraHTML(q) {
+  const f = q.imagem && S.figuras[q.imagem];
+  if (!f) return "";
+  const svg = f.svg.replace("<svg ", `<svg aria-label="${esc(f.alt)}" `);
+  return `<figure class="figura" data-acao="ampliar" data-fig="${esc(q.imagem)}" role="button" tabindex="0" aria-label="Ampliar figura">${svg}<figcaption><span class="so-mob">Toque</span><span class="so-desk">Clique</span> para ampliar</figcaption></figure>`;
+}
+
+function ampliar(nome) {
+  const f = S.figuras[nome];
+  if (!f) return;
+  const veu = document.createElement("div");
+  veu.className = "veu zoom";
+  veu.setAttribute("data-acao", "fechar-zoom");
+  veu.innerHTML = `<div class="figura-grande" role="dialog" aria-modal="true" aria-label="Figura ampliada">${f.svg.replace("<svg ", `<svg aria-label="${esc(f.alt)}" `)}<button class="btn btn-sec btn-largo" data-acao="fechar-zoom">Fechar</button></div>`;
+  document.body.appendChild(veu);
+  veu.querySelector("button").focus();
 }
 
 function quando(ts) {
@@ -275,6 +293,7 @@ function renderQuestao() {
     </div>
     <section>
       <div class="etiquetas"><span class="chip"><i></i>${esc(a?.nome)}</span>${it.revisao && !respondida ? `<span class="chip-rev">Revisão</span>` : ""}${respondida ? chipDif(q.dificuldade) : ""}</div>
+      ${figuraHTML(q)}
       <p class="enunciado">${fmt(q.enunciado)}</p>
       <ul class="opcoes">${opcoesHTML(it, respondida)}</ul>
     </section>
@@ -406,6 +425,7 @@ function renderRevisao() {
     ${t.itens.map((it, k) => `<article class="${it.q.assunto}">
       <div class="etiquetas"><span class="chip"><i></i>Questão ${k + 1}</span>${chipDif(it.q.dificuldade)}</div>
       <p class="resumo-resp">${sinal(it.nivel)}${esc(nomeNivel(it.nivel))}, ${it.acertou ? (it.nivel === 1 ? "acertou no chute" : "acertou") : "errou"}</p>
+      ${figuraHTML(it.q)}
       <p class="enunciado">${fmt(it.q.enunciado)}</p>
       <ul class="opcoes">${opcoesHTML(it, true)}</ul>
     </article>`).join("")}
@@ -436,6 +456,8 @@ document.addEventListener("click", async (ev) => {
       case "fechar-dialogo": el.closest(".veu").remove(); break;
       case "sair-teste": el.closest(".veu").remove(); S.teste = null; renderInicio(); break;
       case "ver-respostas": renderRevisao(); break;
+      case "ampliar": ampliar(el.dataset.fig); break;
+      case "fechar-zoom": if (ev.target === el || el.tagName === "BUTTON") el.closest(".veu")?.remove(); break;
       case "voltar-resultado": renderResultado(); break;
     }
   } catch (e) {
@@ -446,6 +468,7 @@ document.addEventListener("click", async (ev) => {
 });
 
 document.addEventListener("keydown", (ev) => {
+  if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches?.(".figura")) { ev.preventDefault(); ampliar(ev.target.dataset.fig); }
   if (ev.key === "Escape") { document.querySelector(".veu")?.remove(); if (S.menu) { S.menu = false; rerender(); } }
 });
 
@@ -466,6 +489,13 @@ async function carregarBanco() {
   S.assuntos = b.assuntos;
   S.banco = b.questoes;
   S.porId = new Map(b.questoes.map((q) => [q.id, q]));
+  const nomes = [...new Set(b.questoes.map((q) => q.imagem).filter(Boolean))];
+  await Promise.all(nomes.map(async (n) => {
+    try {
+      const svg = await (await fetch(`img/${n}.svg`)).text();
+      S.figuras[n] = { svg: svg.replace(/<\?xml[^>]*>/, ""), alt: b.figuras?.[n] || "Figura da questão" };
+    } catch { /* sem a figura, a questão aparece só com o texto */ }
+  }));
 }
 
 async function aoMudarUsuario(user) {
