@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" class="fig fig-fio-pontos" role="img">
+  <style>
+    .fig .lin { stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .fina { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; fill: none; }
+    .fig .grossa { stroke: var(--fig-linha, #1C1838); stroke-width: 6; fill: none; stroke-linecap: round; }
+    .fig .onda { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .onda2 { stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .frente { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; fill: none; }
+    .fig .trac { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    .fig .grade { stroke: var(--fig-grade, #E2DFEE); stroke-width: 1; }
+    .fig .agua { fill: var(--fig-vac, #DCEBFA); }
+    .fig .muro { fill: var(--fig-muro, #C9C3DD); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .rotp { fill: var(--fig-seta, #6B6788); font: 600 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .campo { stroke: var(--fig-seta, #6B6788); stroke-width: 1.6; fill: none; }
+    .fig .pcampo { fill: var(--fig-seta, #6B6788); }
+    .fig .polN { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 2; }
+    .fig .polS { fill: var(--fig-ven, #CFE0FA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; }
+    .fig .tN { fill: var(--fig-art-borda, #C23B3B); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .tS { fill: var(--fig-ven-borda, #2C68C9); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .cor { stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pcor { fill: var(--fig-golgi-borda, #A8731F); }
+    .fig .tcor { fill: var(--fig-golgi-borda, #A8731F); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .vel { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pvel { fill: var(--fig-ven-borda, #2C68C9); }
+    .fig .tvel { fill: var(--fig-ven-borda, #2C68C9); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .marca { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; fill: none; }
+    .fig .pmarca { fill: var(--fig-seta, #6B6788); }
+    .fig .carga { stroke-width: 2.2; }
+    .fig .terra { fill: var(--fig-amb, #DDF0E6); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+  </style>
+  <circle cx="200" cy="140" r="16" style="fill:var(--fig-golgi,#F2C47F);stroke:var(--fig-golgi-borda,#A8731F);stroke-width:2.5"/><circle cx="200" cy="140" r="4.5" class="pcor"/>
+  <text class="tcor" x="226" y="122">i</text>
+  <circle cx="200" cy="70" r="3.5" class="ponta"/>
+  <g class="num"><circle cx="200" cy="48" r="12"/><text x="200" y="48">1</text></g>
+  <circle cx="270" cy="140" r="3.5" class="ponta"/>
+  <g class="num"><circle cx="270" cy="118" r="12"/><text x="270" y="118">2</text></g>
+  <circle cx="200" cy="210" r="3.5" class="ponta"/>
+  <g class="num"><circle cx="200" cy="232" r="12"/><text x="200" y="232">3</text></g>
+  <circle cx="130" cy="140" r="3.5" class="ponta"/>
+  <g class="num"><circle cx="130" cy="118" r="12"/><text x="130" y="118">4</text></g>
+  <circle cx="340" cy="140" r="3.5" class="ponta"/>
+  <g class="num"><circle cx="340" cy="118" r="12"/><text x="340" y="118">5</text></g>
+  <line class="trac" x1="216" y1="140" x2="266" y2="140"/><text class="rotp" x="241" y="160">d</text>
+  <line class="trac" x1="274" y1="140" x2="336" y2="140"/><text class="rotp" x="305" y="160">d</text>
+</svg>

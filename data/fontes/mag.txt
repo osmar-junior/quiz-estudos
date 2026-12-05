@@ -1,0 +1,550 @@
+#! Física: Magnetismo. Questões elaboradas a partir dos temas e da ênfase indicados pelo professor.
+#! Convenções: regra da mão direita envolvente (campo de correntes) e regra da mão esquerda de Fleming (força).
+#! Gabaritos de sentido conferidos por produto vetorial em tools/figuras_magnetismo.py.
+
+## mag-001 | 1 | Ímãs
+Q: Aproximando-se o polo norte de um ímã do polo norte de outro ímã, eles:
+- se atraem, porque polos de mesmo nome se completam.
+  > Polos de mesmo nome se repelem.
+* se repelem, por terem o mesmo nome.
+  > Polos de mesmo nome se repelem; polos de nomes diferentes se atraem.
+- ficam parados, sem força entre eles.
+  > Há força magnética entre os polos, de repulsão.
+- se atraem só se estiverem muito perto.
+  > A distância muda a intensidade, não o tipo de interação.
+- trocam de polo e passam a se atrair.
+  > Aproximar ímãs não inverte seus polos.
+
+## mag-002 | 2 | Linhas de campo
+Q: Por que duas linhas de campo magnético **nunca se cruzam**?
+- Porque elas se repelem, como polos iguais.
+  > Linhas de campo são uma representação, não objetos que se repelem.
+- Porque só existem fora do ímã.
+  > As linhas também passam por dentro do ímã, formando caminhos fechados.
+* Porque o campo tem um só sentido em cada ponto.
+  > Num cruzamento haveria duas direções de campo no mesmo ponto, o que é impossível.
+- Porque cada linha sai de um ímã diferente.
+  > Um único ímã já tem muitas linhas, e elas também não se cruzam.
+- Porque se cruzassem o ímã perderia o campo.
+  > A razão é a unicidade da direção do campo em cada ponto.
+
+## mag-003 | 1 | Bússolas
+Q: A agulha de uma bússola é:
+- um pedaço de cobre que conduz o campo da Terra.
+  > Cobre não é atraído por ímãs; a agulha é magnetizada.
+* um pequeno ímã, com polos norte e sul.
+  > A agulha tem polos norte e sul e se alinha ao campo magnético onde está.
+- uma peça de plástico que aponta para o Sol.
+  > A bússola responde ao campo magnético, não à luz.
+- um ponteiro que gira com o vento.
+  > A agulha gira por ação magnética.
+- uma antena que capta o sinal dos polos.
+  > Não há sinal; a agulha se orienta pelo campo magnético.
+
+## mag-004 | 2 | Fontes de campo magnético
+Q: Qual destas situações **não** produz campo magnético?
+- Corrente elétrica num fio.
+  > Toda corrente cria campo magnético ao seu redor.
+- Um ímã de geladeira.
+  > Ímãs são fontes de campo magnético.
+* Uma carga elétrica parada.
+  > Carga parada cria só campo elétrico; o campo magnético exige carga em movimento.
+- Um elétron em movimento.
+  > Carga em movimento cria campo magnético.
+- Uma bobina ligada a uma pilha.
+  > A corrente na bobina cria campo, como num eletroímã.
+
+## mag-005 | 1 | Experiência de Oersted
+Q: Oersted observou que a agulha de uma bússola se movia quando passava corrente num fio próximo. A conclusão foi que:
+- a bússola produz corrente elétrica no fio.
+  > O fenômeno observado foi o contrário: o fio afetou a bússola.
+- o fio se transforma num ímã permanente.
+  > Ao desligar a corrente, o efeito desaparece.
+* corrente elétrica cria campo magnético.
+  > Foi a primeira evidência da ligação entre eletricidade e magnetismo.
+- o campo da Terra desaparece perto de fios.
+  > O campo da Terra continua; o fio soma o seu campo a ele.
+- só fios de ferro afetam bússolas.
+  > Fios de cobre com corrente também afetam a bússola.
+
+## mag-006 | 1 | Regra da mão direita
+Q: Na **regra da mão direita** para o campo de um fio com corrente, o polegar e os outros dedos indicam, respectivamente:
+* a corrente e o sentido das linhas de campo.
+  > Com o polegar no sentido da corrente, os dedos curvados contornam o fio no sentido do campo.
+- o campo e o sentido da força magnética.
+  > Força é assunto da regra da mão esquerda.
+- a força e o sentido da corrente elétrica.
+  > A regra da mão direita aqui relaciona corrente e campo.
+- o polo norte e o polo sul do fio.
+  > Um fio reto não tem polos.
+- a velocidade e o campo da Terra.
+  > A regra não envolve o campo da Terra.
+
+## mag-007 | 1 | Regra da mão esquerda
+Q: Na **regra da mão esquerda** (Fleming), com os três dedos perpendiculares entre si, indicador, dedo médio e polegar representam:
+- força, campo e corrente.
+  > A ordem está trocada.
+- corrente, força e campo.
+  > O indicador aponta o campo.
+* campo, corrente e força.
+  > Indicador no campo, médio na corrente (ou na velocidade da carga positiva), polegar na força.
+- campo, força e corrente.
+  > O polegar é que indica a força.
+- velocidade, campo e corrente.
+  > O polegar dá a força, que é o que se quer descobrir.
+
+## mag-008 | 2 | Regra da mão esquerda
+Q: Ao usar a regra da mão esquerda para uma carga **negativa**, o que se deve fazer?
+- Usar a mão direita no lugar da esquerda.
+  > Trocar de mão também inverte, mas não é o procedimento adotado aqui.
+* Aplicar a regra e inverter o sentido da força.
+  > A regra vale para carga positiva; para a negativa, a força tem sentido oposto.
+- Nada: o sinal da carga não muda a força.
+  > O sinal muda o sentido da força.
+- Considerar a força nula, pois carga negativa não sofre força.
+  > Elétrons em movimento sofrem força magnética, como no tubo de TV antigo.
+- Trocar o indicador pelo polegar.
+  > Isso confundiria campo e força.
+
+## mag-009 | 2 | Força magnética
+Q: Uma carga elétrica está **parada** dentro de um campo magnético. A força magnética sobre ela é:
+- máxima, porque está dentro do campo.
+  > A força magnética depende do movimento da carga.
+* nula, porque a carga não se move.
+  > Sem velocidade não há força magnética (F = q·v·B·sen θ, com v = 0).
+- igual ao peso da carga.
+  > Não há relação com o peso.
+- maior se a carga for negativa.
+  > Parada, nenhuma carga sofre força magnética.
+- dirigida para o polo norte do ímã.
+  > Não há força enquanto a carga estiver parada.
+
+## mag-010 | 2 | Força magnética
+Q: Uma carga entra perpendicularmente num campo magnético. Se a velocidade dela **dobrar**, a força magnética:
+- cai pela metade.
+  > A força cresce com a velocidade.
+- fica igual.
+  > A força depende também da velocidade.
+* dobra também.
+  > Em F = q·v·B·sen θ, a força é proporcional à velocidade.
+- quadruplica.
+  > A relação é direta, não quadrática.
+- passa a ser nula.
+  > Só seria nula se a carga parasse ou andasse na direção do campo.
+
+## mag-011 | 3 | Força magnética
+Q: Uma carga entra num campo magnético uniforme e passa a sofrer força magnética. Sobre o **módulo** da velocidade dela, é correto dizer que:
+- aumenta, porque a força empurra a carga para a frente.
+  > A força é perpendicular à velocidade; não empurra para a frente.
+- diminui até a carga parar.
+  > A força não freia a carga.
+* não muda; só a direção muda.
+  > Por ser sempre perpendicular à velocidade, a força só muda a direção do movimento.
+- aumenta se a carga for positiva e diminui se for negativa.
+  > Em nenhum dos casos o módulo muda.
+- dobra a cada volta completa.
+  > O módulo permanece constante.
+
+## mag-012 | 2 | Fontes de campo magnético
+Q: Um guindaste de ferro-velho usa um **eletroímã** para levantar sucata. Para soltar a sucata, o operador:
+- inverte o ímã de cabeça para baixo.
+  > Inverter os polos não acaba com a atração do ferro.
+- aquece o eletroímã até a sucata cair.
+  > O controle é feito pela corrente elétrica.
+* desliga a corrente elétrica da bobina.
+  > Sem corrente, a bobina deixa de produzir campo e o ferro é solto.
+- aumenta a corrente ao máximo.
+  > Mais corrente aumenta o campo e segura a sucata com mais força.
+- troca o núcleo de ferro por um de plástico.
+  > Isso não se faz em operação; basta desligar a corrente.
+
+## mag-013 | 3 | Força magnética
+Q: Num motor elétrico, a corrente passa por uma bobina colocada entre os polos de um ímã. O que faz a bobina girar?
+- O calor gerado pela corrente nos fios.
+  > O aquecimento é perda de energia, não a causa do giro.
+- A atração entre o ímã e o eixo de ferro do motor.
+  > Sem corrente o motor não gira, mesmo com o ferro ali.
+* Forças magnéticas sobre os fios com corrente.
+  > Os lados da bobina sofrem forças em sentidos opostos e isso produz o giro.
+- O campo elétrico da pilha empurrando a bobina.
+  > Quem age sobre os fios é o campo do ímã.
+- A repulsão entre a corrente e o campo da Terra.
+  > O campo da Terra é fraco demais para isso.
+
+## mag-014 | 1 | Linhas de campo de um ímã (esquema)
+IMG: ima-linhas
+Q: Observando as linhas de campo do ímã, é correto afirmar que, **fora** do ímã, elas:
+* saem do polo norte e chegam ao polo sul.
+  > Por convenção, fora do ímã as linhas vão do norte para o sul.
+- saem do polo sul e chegam ao polo norte.
+  > Esse sentido vale dentro do ímã, fechando o caminho.
+- ficam paradas, sem sentido definido.
+  > As setas mostram o sentido do campo.
+- saem dos dois polos e nunca voltam.
+  > As linhas formam caminhos fechados.
+- ficam só entre os polos, sem passar pelos lados.
+  > O campo envolve todo o ímã.
+
+## mag-015 | 2 | Linhas de campo de um ímã (esquema)
+IMG: ima-linhas
+Q: Em qual ponto o campo magnético é mais intenso: no ponto 2 ou no ponto 3?
+* No 2, onde as linhas estão mais juntas.
+  > Linhas mais próximas indicam campo mais intenso.
+- No 3, porque está mais longe do ímã.
+  > O campo enfraquece com a distância.
+- É igual, porque o ímã é o mesmo.
+  > A intensidade muda de um ponto a outro.
+- No 3, porque fica sobre uma linha de campo.
+  > O ponto 2 também está sobre uma linha; o que importa é a densidade das linhas.
+- Em nenhum, porque acima do ímã não há campo.
+  > O campo existe em toda a volta do ímã.
+
+## mag-016 | 2 | Bússola e ímã (esquema)
+IMG: ima-linhas
+Q: Uma bússola é colocada no ponto 2. Para onde aponta o polo norte da agulha?
+- Para a esquerda, em direção ao polo norte do ímã.
+  > Polos iguais se repelem; o norte da agulha se afasta do norte do ímã.
+* Para a direita, rumo ao polo sul do ímã.
+  > A agulha se alinha ao campo, que ali vai do norte para o sul do ímã.
+- Para cima, para longe do ímã.
+  > A linha que passa pelo ponto 2 é horizontal ali.
+- Para baixo, em direção ao meio do ímã.
+  > O meio do ímã não é um polo.
+- Para o norte geográfico, ignorando o ímã.
+  > Perto do ímã, o campo dele é muito mais forte que o da Terra.
+
+## mag-017 | 3 | Bússola e ímã (esquema)
+IMG: ima-linhas
+Q: Duas bússolas são colocadas nos pontos 1 e 4. Para onde aponta o polo norte de cada agulha?
+- Ambas para o ímã.
+  > Em 1 a agulha aponta para longe do ímã.
+- A do 1 para a direita e a do 4 para a esquerda.
+  > Em 1 o campo sai do norte e aponta para a esquerda.
+* As duas para a esquerda.
+  > Em 1 o campo se afasta do polo norte (esquerda); em 4 ele vai em direção ao polo sul (também esquerda).
+- As duas para a direita.
+  > Em 4 o campo aponta para o polo sul, ou seja, para a esquerda.
+- A do 1 para cima e a do 4 para baixo.
+  > Nos dois pontos o campo é horizontal, ao longo do eixo do ímã.
+
+## mag-018 | 1 | Ímãs (esquema)
+IMG: ima-partido
+Q: Um ímã é cortado ao meio. Que polos aparecem nas faces do corte, X e Y?
+- X é norte e Y é sul.
+  > Cada pedaço precisa ter um norte e um sul; o pedaço da esquerda já tem um norte.
+* X é sul e Y é norte.
+  > Cada pedaço vira um ímã completo: o da esquerda ganha um sul e o da direita, um norte.
+- X e Y ficam sem polo.
+  > Não existe ímã com um polo só.
+- X e Y são ambos norte.
+  > O pedaço da direita já tem um sul, então Y é norte, mas X é sul.
+- X e Y são ambos sul.
+  > O pedaço da esquerda já tem um norte, então X é sul, mas Y é norte.
+
+## mag-019 | 1 | Campo magnético terrestre (esquema)
+IMG: terra-campo
+Q: A Terra se comporta como um grande ímã. O polo P, próximo do **norte geográfico**, é um polo:
+- norte magnético.
+  > Se fosse norte, atrairia o polo sul da agulha.
+* sul magnético.
+  > O norte da agulha é atraído por ele, e só polos diferentes se atraem.
+- neutro, sem campo.
+  > Ali o campo é forte, e as linhas entram na Terra.
+- norte e sul ao mesmo tempo.
+  > Cada polo é de um tipo só.
+- que muda de tipo de dia para a noite.
+  > Os polos não mudam ao longo do dia.
+
+## mag-020 | 2 | Campo magnético terrestre (esquema)
+IMG: terra-campo
+Q: Por que o polo norte da agulha da bússola aponta para o norte geográfico?
+- Porque ele é repelido pelo polo sul geográfico.
+  > O que explica é a atração pelo polo próximo do norte.
+* Porque é atraído pelo polo P, um sul magnético.
+  > P é um polo sul magnético, e polos diferentes se atraem.
+- Porque o eixo de rotação da Terra puxa a agulha.
+  > A rotação não exerce força magnética.
+- Porque o Sol nasce do lado do norte.
+  > A bússola não depende do Sol.
+- Porque a agulha é mais pesada desse lado.
+  > A agulha é equilibrada; quem a orienta é o campo.
+
+## mag-021 | 2 | Campo magnético terrestre (esquema)
+IMG: terra-campo
+Q: O ângulo α entre o eixo geográfico e o eixo magnético da Terra se chama:
+- inclinação do eixo de rotação.
+  > A inclinação do eixo de rotação é medida em relação à órbita.
+* declinação magnética.
+  > É por causa dela que a bússola não aponta exatamente para o norte geográfico.
+- refração magnética.
+  > Refração é um fenômeno ondulatório.
+- latitude magnética.
+  > Latitude é uma coordenada de posição.
+- ângulo de força.
+  > O nome correto é declinação magnética.
+
+## mag-022 | 2 | Regra da mão direita (esquema)
+IMG: fio-pontos
+Q: O fio é perpendicular ao papel e a corrente **sai** do papel (⊙). Qual é o sentido do campo magnético no ponto 1?
+- Para a direita.
+  > Os dedos, com o polegar saindo do papel, giram no sentido anti-horário.
+* Para a esquerda.
+  > Polegar saindo do papel: as linhas giram no sentido anti-horário; no ponto de cima, isso é para a esquerda.
+- Para cima, afastando-se do fio.
+  > O campo contorna o fio; não aponta para longe dele.
+- Para baixo, em direção ao fio.
+  > O campo é tangente às circunferências em volta do fio.
+- Saindo do papel, como a corrente.
+  > Campo e corrente são perpendiculares.
+
+## mag-023 | 2 | Regra da mão direita (esquema)
+IMG: fio-pontos
+Q: Ainda com a corrente saindo do papel, qual é o sentido do campo no ponto 2?
+- Para baixo.
+  > No sentido anti-horário, à direita do fio o campo sobe.
+- Para a direita, afastando-se do fio.
+  > O campo é tangente à circunferência, não radial.
+* Para cima.
+  > Nas circunferências anti-horárias, o lado direito aponta para cima.
+- Para a esquerda, em direção ao fio.
+  > O campo não aponta para o fio.
+- Entrando no papel.
+  > O campo de um fio perpendicular ao papel fica no plano do papel.
+
+## mag-024 | 1 | Campo de um fio (esquema)
+IMG: fio-pontos
+Q: Comparando os pontos 2 e 5, o campo magnético criado pelo fio é:
+* mais intenso no ponto 2.
+  > O campo do fio diminui com a distância, e o ponto 2 está mais perto.
+- mais intenso no ponto 5.
+  > O ponto 5 está mais longe, onde o campo é mais fraco.
+- igual nos dois pontos.
+  > A intensidade depende da distância ao fio.
+- nulo no 2 e máximo no 5.
+  > O campo existe nos dois e é maior no mais próximo.
+- nulo nos dois, por estarem alinhados.
+  > Estar alinhado não anula o campo.
+
+## mag-025 | 3 | Regra da mão direita (esquema)
+IMG: fio-pontos
+Q: Agora a corrente é invertida e passa a **entrar** no papel (⊗). Qual é o sentido do campo no ponto 3?
+- Para a direita.
+  > Isso valia com a corrente saindo do papel.
+* Para a esquerda.
+  > Polegar entrando no papel: o giro é horário; abaixo do fio, isso é para a esquerda.
+- Para cima, em direção ao fio.
+  > O campo contorna o fio; não aponta para ele.
+- Para baixo, afastando-se do fio.
+  > O campo é tangente à circunferência.
+- Nulo, porque a corrente foi invertida.
+  > Inverter a corrente inverte o sentido do campo, sem anulá-lo.
+
+## mag-026 | 2 | Regra da mão direita (esquema)
+IMG: fio-plano
+Q: O fio está no plano do papel, com a corrente para a direita. Nos pontos A e B, o campo magnético:
+* sai do papel em A e entra em B.
+  > Polegar para a direita: os dedos saem do papel acima do fio e entram abaixo dele.
+- entra no papel em A e sai em B.
+  > O sentido está trocado.
+- sai do papel nos dois pontos.
+  > O campo tem sentidos opostos dos dois lados do fio.
+- aponta para a direita nos dois pontos.
+  > O campo contorna o fio; não segue a corrente.
+- é nulo, porque A e B estão no plano do fio.
+  > Os dois pontos estão perto do fio e têm campo.
+
+## mag-027 | 2 | Espira (esquema)
+IMG: espira
+Q: A espira está no plano do papel e a corrente circula no sentido anti-horário. No centro C, o campo magnético:
+- entra no papel.
+  > Seria assim com a corrente no sentido horário.
+* sai do papel.
+  > Com os dedos acompanhando a corrente anti-horária, o polegar aponta para fora do papel.
+- aponta para a direita.
+  > No centro da espira o campo é perpendicular ao plano dela.
+- é nulo, porque as contribuições se anulam.
+  > Todos os trechos da espira criam campo no mesmo sentido no centro.
+- gira junto com a corrente.
+  > No centro o campo tem direção fixa, perpendicular à espira.
+
+## mag-028 | 3 | Espira (esquema)
+IMG: espira
+Q: Para quem olha a espira de frente, como no desenho, a face voltada para o observador se comporta como:
+- um polo sul.
+  > As linhas de campo saem desta face, e é do polo norte que elas saem.
+* um polo norte.
+  > O campo sai do papel em direção ao observador, como sai de um polo norte.
+- um polo neutro.
+  > A espira com corrente funciona como um ímã com dois polos.
+- os dois polos ao mesmo tempo.
+  > Cada face é um polo diferente.
+- um polo que só aparece sem corrente.
+  > Sem corrente não há campo nem polos.
+
+## mag-029 | 2 | Solenoide (esquema)
+IMG: solenoide
+Q: No solenoide, a corrente desce nos trechos da frente (linhas cheias). Qual extremidade é o **polo norte**?
+- X
+  > Pela regra da mão direita, o polegar aponta para Y.
+* Y
+  > Com os dedos acompanhando a corrente nas espiras, o polegar aponta para Y: ali o campo sai, então Y é o polo norte.
+- As duas.
+  > Um solenoide tem um polo norte e um polo sul.
+- Nenhuma: solenoide não tem polos.
+  > Com corrente, ele se comporta como um ímã em barra.
+- Depende da posição da bússola.
+  > Os polos são definidos pela corrente.
+
+## mag-030 | 3 | Solenoide (esquema)
+IMG: solenoide
+Q: Uma bússola é colocada no ponto Z, no prolongamento do eixo, perto da extremidade X. Para onde aponta o polo norte da agulha?
+* Para a direita, em direção ao solenoide.
+  > X é polo sul; o campo ali entra no solenoide, e o norte da agulha é atraído por ele.
+- Para a esquerda, afastando-se do solenoide.
+  > Isso aconteceria perto do polo norte, Y.
+- Para cima.
+  > No eixo do solenoide o campo é horizontal.
+- Para baixo.
+  > No eixo do solenoide o campo é horizontal.
+- Fica parada em qualquer direção.
+  > A bússola se alinha ao campo do solenoide.
+
+## mag-031 | 2 | Solenoide (esquema)
+IMG: solenoide
+Q: Se o sentido da corrente no solenoide for invertido:
+- o campo desaparece.
+  > O campo continua, só que no sentido oposto.
+- os polos continuam os mesmos.
+  > Os polos dependem do sentido da corrente.
+* os polos se invertem.
+  > Invertendo a corrente, o polegar da mão direita passa a apontar para X.
+- o campo fica duas vezes mais forte.
+  > A intensidade depende do valor da corrente, não do sentido.
+- só a extremidade Y muda de polo.
+  > Se Y muda, X também muda.
+
+## mag-032 | 1 | Regra da mão esquerda (esquema)
+IMG: forca-carga
+Q: No painel A, uma carga **positiva** se move para a direita num campo que entra no papel (⊗). Qual é o sentido da força magnética?
+- Para baixo.
+  > Isso vale para a carga negativa, no painel B.
+* Para cima.
+  > Indicador para dentro do papel, médio para a direita: o polegar aponta para cima.
+- Para a direita, no sentido da velocidade.
+  > A força é perpendicular à velocidade.
+- Para a esquerda, contra a velocidade.
+  > A força magnética não freia a carga.
+- Entrando no papel.
+  > A força é perpendicular ao campo.
+
+## mag-033 | 2 | Regra da mão esquerda (esquema)
+IMG: forca-carga
+Q: No painel B, a carga é **negativa**, com o mesmo movimento e o mesmo campo do painel A. A força magnética sobre ela é:
+- para cima, igual à do painel A.
+  > O sinal da carga inverte o sentido da força.
+* para baixo, ao contrário do painel A.
+  > A regra dá "para cima" para carga positiva; para a negativa, inverte-se: para baixo.
+- nula, porque cargas negativas não sofrem força.
+  > Cargas negativas em movimento também sofrem força.
+- para a direita.
+  > A força é perpendicular à velocidade.
+- saindo do papel.
+  > A força é perpendicular ao campo.
+
+## mag-034 | 2 | Força magnética (esquema)
+IMG: forca-carga
+Q: No painel C, a carga positiva se move **na mesma direção** das linhas de campo. A força magnética sobre ela é:
+- para cima.
+  > Com velocidade paralela ao campo, não há força.
+- para baixo.
+  > Com velocidade paralela ao campo, não há força.
+* nula, pois sen 0° = 0.
+  > Com velocidade paralela ao campo, sen 0° = 0 e a força é zero.
+- máxima.
+  > A força é máxima quando a velocidade é perpendicular ao campo.
+- para a direita, no sentido da velocidade.
+  > A força magnética nunca tem a direção da velocidade.
+
+## mag-035 | 3 | Regra da mão esquerda (esquema)
+IMG: forca-carga
+Q: No painel D, o campo sai do papel (⊙) e a carga positiva sobe. Qual é o sentido da força magnética?
+- Para a esquerda.
+  > Confira o indicador: o campo sai do papel, ele deve apontar para você.
+- Para cima.
+  > A força é perpendicular à velocidade.
+* Para a direita.
+  > Indicador saindo do papel, médio para cima: o polegar aponta para a direita.
+- Para baixo.
+  > A força é perpendicular à velocidade, não oposta a ela.
+- Saindo do papel.
+  > A força é perpendicular ao campo.
+
+## mag-036 | 3 | Força magnética (esquema)
+IMG: forca-carga
+Q: A carga do painel A continua se movendo dentro do campo. Que trajetória ela descreve?
+- Reta, sempre para a direita.
+  > A força a desvia continuamente.
+- Reta para cima, no sentido da força.
+  > A força muda de direção junto com a velocidade.
+* Circular, com velocidade de módulo constante.
+  > A força é sempre perpendicular à velocidade: muda a direção, nunca o módulo.
+- Espiral, com a velocidade crescendo a cada volta.
+  > A força magnética não altera o módulo da velocidade.
+- Ela para logo depois de entrar no campo.
+  > A força não freia a carga.
+
+## mag-037 | 2 | Regra da mão esquerda (esquema)
+IMG: forca-fio
+Q: No painel A, o fio tem corrente para cima e o campo entra no papel (⊗). Qual é o sentido da força sobre o fio?
+- Para a direita.
+  > Confira: indicador para dentro do papel, médio para cima.
+* Para a esquerda.
+  > Indicador para dentro do papel, médio para cima: o polegar aponta para a esquerda.
+- Para cima, no sentido da corrente.
+  > A força é perpendicular à corrente.
+- Para baixo.
+  > A força é perpendicular à corrente.
+- Saindo do papel.
+  > A força é perpendicular ao campo.
+
+## mag-038 | 3 | Regra da mão esquerda (esquema)
+IMG: forca-fio
+Q: No painel B, o fio está entre os polos de um ímã e sua corrente sai do papel. Qual é o sentido da força sobre o fio?
+- Para o polo sul do ímã.
+  > A força é perpendicular ao campo, que vai de N para S.
+- Para baixo.
+  > Confira: indicador para a direita, médio saindo do papel.
+* Para cima.
+  > Indicador no campo (para a direita), médio saindo do papel: o polegar aponta para cima.
+- Para o polo norte do ímã.
+  > A força é perpendicular ao campo.
+- Nula, porque o fio está entre os polos.
+  > A corrente é perpendicular ao campo; a força é máxima.
+
+## mag-039 | 2 | Força magnética (esquema)
+IMG: forca-fio
+Q: No painel C, a corrente no fio tem a **mesma direção** das linhas de campo. A força sobre o fio é:
+- para cima.
+  > Corrente paralela ao campo não sofre força.
+- para baixo.
+  > Corrente paralela ao campo não sofre força.
+- máxima, porque o fio está todo dentro do campo.
+  > A força depende do ângulo entre corrente e campo.
+* nula, pois sen 0° = 0.
+  > Com corrente paralela ao campo, sen 0° = 0.
+- para a direita, no sentido da corrente.
+  > A força nunca tem a direção da corrente.
+
+## mag-040 | 2 | Força entre fios (esquema)
+IMG: fios-paralelos
+Q: Dois fios paralelos conduzem corrente. O que acontece em A (correntes no mesmo sentido) e em B (sentidos opostos)?
+- Em A se repelem e em B se atraem.
+  > É o contrário.
+* Em A se atraem e em B se repelem.
+  > Cada fio está no campo do outro; aplicando as duas regras, as forças apontam um para o outro em A e para fora em B.
+- Nos dois casos se atraem.
+  > Com correntes opostas, os fios se repelem.
+- Nos dois casos se repelem.
+  > Com correntes no mesmo sentido, os fios se atraem.
+- Não há força, porque fios não são ímãs.
+  > Fios com corrente criam campo e sofrem força magnética.

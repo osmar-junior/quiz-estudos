@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" class="fig fig-solenoide" role="img">
+  <style>
+    .fig .lin { stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .fina { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; fill: none; }
+    .fig .grossa { stroke: var(--fig-linha, #1C1838); stroke-width: 6; fill: none; stroke-linecap: round; }
+    .fig .onda { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .onda2 { stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .frente { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; fill: none; }
+    .fig .trac { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    .fig .grade { stroke: var(--fig-grade, #E2DFEE); stroke-width: 1; }
+    .fig .agua { fill: var(--fig-vac, #DCEBFA); }
+    .fig .muro { fill: var(--fig-muro, #C9C3DD); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .rotp { fill: var(--fig-seta, #6B6788); font: 600 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .campo { stroke: var(--fig-seta, #6B6788); stroke-width: 1.6; fill: none; }
+    .fig .pcampo { fill: var(--fig-seta, #6B6788); }
+    .fig .polN { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 2; }
+    .fig .polS { fill: var(--fig-ven, #CFE0FA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; }
+    .fig .tN { fill: var(--fig-art-borda, #C23B3B); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .tS { fill: var(--fig-ven-borda, #2C68C9); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .cor { stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pcor { fill: var(--fig-golgi-borda, #A8731F); }
+    .fig .tcor { fill: var(--fig-golgi-borda, #A8731F); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .vel { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pvel { fill: var(--fig-ven-borda, #2C68C9); }
+    .fig .tvel { fill: var(--fig-ven-borda, #2C68C9); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .marca { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; fill: none; }
+    .fig .pmarca { fill: var(--fig-seta, #6B6788); }
+    .fig .carga { stroke-width: 2.2; }
+    .fig .terra { fill: var(--fig-amb, #DDF0E6); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+  </style>
+  <line class="trac" x1="40" y1="120" x2="560" y2="120"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M150 68 A13 52 0 0 0 150 172"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M196 68 A13 52 0 0 0 196 172"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M242 68 A13 52 0 0 0 242 172"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M288 68 A13 52 0 0 0 288 172"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M334 68 A13 52 0 0 0 334 172"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M380 68 A13 52 0 0 0 380 172"/>
+  <path class="cor" d="M150 68 A13 52 0 0 1 150 172"/>
+  <path class="pcor" d="M163.0 128.0 L169.0 116.0 L157.0 116.0 Z"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M150 172 L196 68"/>
+  <path class="cor" d="M196 68 A13 52 0 0 1 196 172"/>
+  <path class="pcor" d="M209.0 128.0 L215.0 116.0 L203.0 116.0 Z"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M196 172 L242 68"/>
+  <path class="cor" d="M242 68 A13 52 0 0 1 242 172"/>
+  <path class="pcor" d="M255.0 128.0 L261.0 116.0 L249.0 116.0 Z"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M242 172 L288 68"/>
+  <path class="cor" d="M288 68 A13 52 0 0 1 288 172"/>
+  <path class="pcor" d="M301.0 128.0 L307.0 116.0 L295.0 116.0 Z"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M288 172 L334 68"/>
+  <path class="cor" d="M334 68 A13 52 0 0 1 334 172"/>
+  <path class="pcor" d="M347.0 128.0 L353.0 116.0 L341.0 116.0 Z"/>
+  <path class="cor" style="stroke-width:2;stroke-dasharray:4 4;opacity:.6" d="M334 172 L380 68"/>
+  <path class="cor" d="M380 68 A13 52 0 0 1 380 172"/>
+  <path class="pcor" d="M393.0 128.0 L399.0 116.0 L387.0 116.0 Z"/>
+  <path class="cor" d="M150 68 L130 42"/><path class="cor" d="M380 172 L400 198"/>
+  <text class="tcor" x="276" y="50">i</text>
+  <text class="rot" x="116" y="106" style="font-weight:800;font-size:18px">X</text>
+  <text class="rot" x="420" y="106" style="font-weight:800;font-size:18px">Y</text>
+  <circle cx="60" cy="120" r="3.5" class="ponta"/>  <g class="num"><circle cx="60" cy="96" r="12"/><text x="60" y="96">Z</text></g>
+</svg>

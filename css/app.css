@@ -29,6 +29,7 @@
   --org: #0D7A84;
   --prot: #4F7A1C;
   --ondas: #9A2F8C;
+  --mag: #BF4318;
   --display: "Bricolage", system-ui, sans-serif;
   --body: "Atkinson", system-ui, sans-serif;
   color-scheme: light;
@@ -55,6 +56,7 @@
   --org: #4CC6CE;
   --prot: #9CCB5E;
   --ondas: #E486D6;
+  --mag: #F2895E;
   color-scheme: dark;
 }
 
@@ -76,6 +78,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--hema); outline-
 .org    { --tema: var(--org); }
 .prot   { --tema: var(--prot); }
 .ondas  { --tema: var(--ondas); }
+.mag    { --tema: var(--mag); }
 
 /* ---------- barra superior ---------- */
 .topbar {

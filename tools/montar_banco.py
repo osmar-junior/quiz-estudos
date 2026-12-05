@@ -24,6 +24,7 @@ ASSUNTOS = [
     {"id": "org", "materia": "bio", "nome": "Organelas citoplasmáticas", "arquivo": "org.txt"},
     {"id": "prot", "materia": "bio", "nome": "Proteínas e enzimas", "arquivo": "prot.txt"},
     {"id": "ondas", "materia": "fis", "nome": "Fenômenos ondulatórios", "arquivo": "ondas.txt"},
+    {"id": "mag", "materia": "fis", "nome": "Magnetismo", "arquivo": "mag.txt"},
 ]
 # Figuras (img/<nome>.svg) com o texto alternativo lido por leitores de tela.
 FIGURAS = {
@@ -51,6 +52,16 @@ FIGURAS = {
     "difracao-fendas": "Vista de cima de ondas na água chegando pela esquerda, em frentes retas, a uma barreira. A: a abertura na barreira é larga e as frentes seguem quase retas, só curvando nas bordas. B: a abertura é estreita, do tamanho da distância entre as frentes, e depois dela as frentes ficam semicirculares.",
     "ressonancia-curva": "Gráfico da amplitude de oscilação de uma estrutura em função da frequência da força aplicada, de 0 a 10 Hz. A amplitude é baixa no começo, tem um pico estreito em 4 Hz e depois cai, ficando bem baixa em 8 e 10 Hz.",
     "onda-estacionaria": "Uma corda de 1,2 m presa nas duas pontas vibrando em três fusos. Os pontos 1, 3 e 5 ficam no meio dos fusos, onde a corda mais se afasta da posição de equilíbrio; os pontos 2 e 4 ficam onde as linhas se cruzam.",
+    "ima-linhas": "Um ímã em barra, com o polo norte à esquerda e o sul à direita, e suas linhas de campo com setas. O ponto 1 fica à esquerda do polo norte, no eixo; o 2, logo acima do meio do ímã; o 3, mais acima, mais longe; o 4, à direita do polo sul, no eixo. Perto do ímã as linhas são mais juntas.",
+    "ima-partido": "Um ímã em barra com o norte à esquerda e o sul à direita é cortado ao meio. O pedaço da esquerda tem o norte na ponta e a face do corte marcada X; o da direita tem a face do corte marcada Y e o sul na ponta.",
+    "terra-campo": "A Terra com o eixo geográfico vertical (norte em cima) e um eixo magnético um pouco inclinado, formando o ângulo α com ele. O polo magnético próximo ao norte geográfico é P e o próximo ao sul é Q. As linhas de campo saem perto de Q e entram perto de P, e uma bússola ao lado tem o polo norte da agulha apontando para cima.",
+    "fio-pontos": "Vista de frente de um fio perpendicular ao papel, com a corrente saindo do papel. Em volta, à mesma distância d, ficam o ponto 1 (acima), o 2 (à direita), o 3 (abaixo) e o 4 (à esquerda). O ponto 5 fica à direita, a uma distância 2d.",
+    "fio-plano": "Um fio reto horizontal no plano do papel, com corrente para a direita. O ponto A fica acima do fio e o ponto B, abaixo.",
+    "espira": "Uma espira circular no plano do papel, com corrente no sentido anti-horário e o centro marcado C.",
+    "solenoide": "Um solenoide horizontal com seis espiras. Nos trechos da frente, desenhados em linha cheia, a corrente desce. A extremidade esquerda é X e a direita é Y; o ponto Z fica à esquerda de X, no eixo.",
+    "forca-carga": "Quatro painéis com uma carga e sua velocidade v. A: campo entrando no papel, carga positiva indo para a direita. B: campo entrando no papel, carga negativa indo para a direita. C: linhas de campo para a direita, carga positiva indo para a direita. D: campo saindo do papel, carga positiva subindo.",
+    "forca-fio": "Três painéis com um fio e sua corrente i. A: campo entrando no papel, fio vertical com corrente para cima. B: fio perpendicular ao papel, com corrente saindo, entre o polo norte de um ímã (à esquerda) e o polo sul (à direita). C: linhas de campo para a direita e fio horizontal com corrente também para a direita.",
+    "fios-paralelos": "Dois painéis com dois fios verticais paralelos. A: as duas correntes sobem. B: a corrente do fio da esquerda sobe e a do fio da direita desce.",
 }
 
 

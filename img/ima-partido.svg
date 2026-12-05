@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 136" class="fig fig-ima-partido" role="img">
+  <style>
+    .fig .lin { stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .fina { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; fill: none; }
+    .fig .grossa { stroke: var(--fig-linha, #1C1838); stroke-width: 6; fill: none; stroke-linecap: round; }
+    .fig .onda { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .onda2 { stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .frente { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; fill: none; }
+    .fig .trac { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    .fig .grade { stroke: var(--fig-grade, #E2DFEE); stroke-width: 1; }
+    .fig .agua { fill: var(--fig-vac, #DCEBFA); }
+    .fig .muro { fill: var(--fig-muro, #C9C3DD); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .rotp { fill: var(--fig-seta, #6B6788); font: 600 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .campo { stroke: var(--fig-seta, #6B6788); stroke-width: 1.6; fill: none; }
+    .fig .pcampo { fill: var(--fig-seta, #6B6788); }
+    .fig .polN { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 2; }
+    .fig .polS { fill: var(--fig-ven, #CFE0FA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; }
+    .fig .tN { fill: var(--fig-art-borda, #C23B3B); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .tS { fill: var(--fig-ven-borda, #2C68C9); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .cor { stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pcor { fill: var(--fig-golgi-borda, #A8731F); }
+    .fig .tcor { fill: var(--fig-golgi-borda, #A8731F); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .vel { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pvel { fill: var(--fig-ven-borda, #2C68C9); }
+    .fig .tvel { fill: var(--fig-ven-borda, #2C68C9); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .marca { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; fill: none; }
+    .fig .pmarca { fill: var(--fig-seta, #6B6788); }
+    .fig .carga { stroke-width: 2.2; }
+    .fig .terra { fill: var(--fig-amb, #DDF0E6); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+  </style>
+  <rect class="polN" x="60" y="50" width="100.0" height="40" rx="3"/><rect class="polS" x="160.0" y="50" width="100.0" height="40" rx="3"/><text class="tN" x="110.0" y="70.0">N</text><text class="tS" x="210.0" y="70.0">S</text>
+  <line class="trac" x1="160" y1="34" x2="160" y2="106" style="stroke-width:2"/>
+  <line class="lin" x1="290.0" y1="70.0" x2="319.0" y2="70.0"/><path class="ponta" d="M330.0 70.0 L319.0 64.5 L319.0 75.5 Z"/>
+  <rect class="polN" x="360" y="50" width="50" height="40" rx="3"/><text class="tN" x="385" y="70">N</text>
+  <rect x="410" y="50" width="50" height="40" rx="3" style="fill:var(--fig-orgao,#F4F2FA);stroke:var(--fig-linha,#1C1838);stroke-width:2"/>
+  <rect x="480" y="50" width="50" height="40" rx="3" style="fill:var(--fig-orgao,#F4F2FA);stroke:var(--fig-linha,#1C1838);stroke-width:2"/>
+  <rect class="polS" x="530" y="50" width="50" height="40" rx="3"/><text class="tS" x="555" y="70">S</text>
+  <text class="rot" x="435" y="70" style="font-weight:800;font-size:18px;dominant-baseline:central">X</text>
+  <text class="rot" x="505" y="70" style="font-weight:800;font-size:18px;dominant-baseline:central">Y</text>
+  <text class="rot" x="160" y="124">corte</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 230" class="fig fig-forca-fio" role="img">
+  <style>
+    .fig .lin { stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .fina { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; fill: none; }
+    .fig .grossa { stroke: var(--fig-linha, #1C1838); stroke-width: 6; fill: none; stroke-linecap: round; }
+    .fig .onda { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .onda2 { stroke: var(--fig-art-borda, #C23B3B); stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .fig .frente { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; fill: none; }
+    .fig .trac { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    .fig .grade { stroke: var(--fig-grade, #E2DFEE); stroke-width: 1; }
+    .fig .agua { fill: var(--fig-vac, #DCEBFA); }
+    .fig .muro { fill: var(--fig-muro, #C9C3DD); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .ponta { fill: var(--fig-linha, #1C1838); }
+    .fig .rot { fill: var(--fig-linha, #1C1838); font: 500 13px system-ui, sans-serif; text-anchor: middle; }
+    .fig .rotp { fill: var(--fig-seta, #6B6788); font: 600 12px system-ui, sans-serif; text-anchor: middle; }
+    .fig .letra circle { fill: var(--fig-linha, #1C1838); }
+    .fig .letra text { fill: var(--fig-num-fundo, #FFFFFF); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 14px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .campo { stroke: var(--fig-seta, #6B6788); stroke-width: 1.6; fill: none; }
+    .fig .pcampo { fill: var(--fig-seta, #6B6788); }
+    .fig .polN { fill: var(--fig-art, #F6CFD3); stroke: var(--fig-art-borda, #C23B3B); stroke-width: 2; }
+    .fig .polS { fill: var(--fig-ven, #CFE0FA); stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 2; }
+    .fig .tN { fill: var(--fig-art-borda, #C23B3B); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .tS { fill: var(--fig-ven-borda, #2C68C9); font: 800 18px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .cor { stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pcor { fill: var(--fig-golgi-borda, #A8731F); }
+    .fig .tcor { fill: var(--fig-golgi-borda, #A8731F); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .vel { stroke: var(--fig-ven-borda, #2C68C9); stroke-width: 3; fill: none; stroke-linecap: round; }
+    .fig .pvel { fill: var(--fig-ven-borda, #2C68C9); }
+    .fig .tvel { fill: var(--fig-ven-borda, #2C68C9); font: italic 700 16px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .fig .marca { stroke: var(--fig-seta, #6B6788); stroke-width: 1.5; fill: none; }
+    .fig .pmarca { fill: var(--fig-seta, #6B6788); }
+    .fig .carga { stroke-width: 2.2; }
+    .fig .terra { fill: var(--fig-amb, #DDF0E6); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+  </style>
+  <g class="letra"><circle cx="14" cy="16" r="13"/><text x="14" y="16">A</text></g>
+  <circle class="marca" cx="30" cy="44" r="6"/><path class="marca" d="M26.3 40.3 L33.7 47.7 M26.3 47.7 L33.7 40.3"/>
+  <circle class="marca" cx="64" cy="44" r="6"/><path class="marca" d="M60.3 40.3 L67.7 47.7 M60.3 47.7 L67.7 40.3"/>
+  <circle class="marca" cx="98" cy="44" r="6"/><path class="marca" d="M94.3 40.3 L101.7 47.7 M94.3 47.7 L101.7 40.3"/>
+  <circle class="marca" cx="132" cy="44" r="6"/><path class="marca" d="M128.3 40.3 L135.7 47.7 M128.3 47.7 L135.7 40.3"/>
+  <circle class="marca" cx="166" cy="44" r="6"/><path class="marca" d="M162.3 40.3 L169.7 47.7 M162.3 47.7 L169.7 40.3"/>
+  <circle class="marca" cx="30" cy="78" r="6"/><path class="marca" d="M26.3 74.3 L33.7 81.7 M26.3 81.7 L33.7 74.3"/>
+  <circle class="marca" cx="64" cy="78" r="6"/><path class="marca" d="M60.3 74.3 L67.7 81.7 M60.3 81.7 L67.7 74.3"/>
+  <circle class="marca" cx="98" cy="78" r="6"/><path class="marca" d="M94.3 74.3 L101.7 81.7 M94.3 81.7 L101.7 74.3"/>
+  <circle class="marca" cx="132" cy="78" r="6"/><path class="marca" d="M128.3 74.3 L135.7 81.7 M128.3 81.7 L135.7 74.3"/>
+  <circle class="marca" cx="166" cy="78" r="6"/><path class="marca" d="M162.3 74.3 L169.7 81.7 M162.3 81.7 L169.7 74.3"/>
+  <circle class="marca" cx="30" cy="112" r="6"/><path class="marca" d="M26.3 108.3 L33.7 115.7 M26.3 115.7 L33.7 108.3"/>
+  <circle class="marca" cx="64" cy="112" r="6"/><path class="marca" d="M60.3 108.3 L67.7 115.7 M60.3 115.7 L67.7 108.3"/>
+  <circle class="marca" cx="98" cy="112" r="6"/><path class="marca" d="M94.3 108.3 L101.7 115.7 M94.3 115.7 L101.7 108.3"/>
+  <circle class="marca" cx="132" cy="112" r="6"/><path class="marca" d="M128.3 108.3 L135.7 115.7 M128.3 115.7 L135.7 108.3"/>
+  <circle class="marca" cx="166" cy="112" r="6"/><path class="marca" d="M162.3 108.3 L169.7 115.7 M162.3 115.7 L169.7 108.3"/>
+  <circle class="marca" cx="30" cy="146" r="6"/><path class="marca" d="M26.3 142.3 L33.7 149.7 M26.3 149.7 L33.7 142.3"/>
+  <circle class="marca" cx="64" cy="146" r="6"/><path class="marca" d="M60.3 142.3 L67.7 149.7 M60.3 149.7 L67.7 142.3"/>
+  <circle class="marca" cx="98" cy="146" r="6"/><path class="marca" d="M94.3 142.3 L101.7 149.7 M94.3 149.7 L101.7 142.3"/>
+  <circle class="marca" cx="132" cy="146" r="6"/><path class="marca" d="M128.3 142.3 L135.7 149.7 M128.3 149.7 L135.7 142.3"/>
+  <circle class="marca" cx="166" cy="146" r="6"/><path class="marca" d="M162.3 142.3 L169.7 149.7 M162.3 149.7 L169.7 142.3"/>
+  <circle class="marca" cx="30" cy="180" r="6"/><path class="marca" d="M26.3 176.3 L33.7 183.7 M26.3 183.7 L33.7 176.3"/>
+  <circle class="marca" cx="64" cy="180" r="6"/><path class="marca" d="M60.3 176.3 L67.7 183.7 M60.3 183.7 L67.7 176.3"/>
+  <circle class="marca" cx="98" cy="180" r="6"/><path class="marca" d="M94.3 176.3 L101.7 183.7 M94.3 183.7 L101.7 176.3"/>
+  <circle class="marca" cx="132" cy="180" r="6"/><path class="marca" d="M128.3 176.3 L135.7 183.7 M128.3 183.7 L135.7 176.3"/>
+  <circle class="marca" cx="166" cy="180" r="6"/><path class="marca" d="M162.3 176.3 L169.7 183.7 M162.3 183.7 L169.7 176.3"/>
+  <circle class="marca" cx="30" cy="214" r="6"/><path class="marca" d="M26.3 210.3 L33.7 217.7 M26.3 217.7 L33.7 210.3"/>
+  <circle class="marca" cx="64" cy="214" r="6"/><path class="marca" d="M60.3 210.3 L67.7 217.7 M60.3 217.7 L67.7 210.3"/>
+  <circle class="marca" cx="98" cy="214" r="6"/><path class="marca" d="M94.3 210.3 L101.7 217.7 M94.3 217.7 L101.7 210.3"/>
+  <circle class="marca" cx="132" cy="214" r="6"/><path class="marca" d="M128.3 210.3 L135.7 217.7 M128.3 217.7 L135.7 210.3"/>
+  <circle class="marca" cx="166" cy="214" r="6"/><path class="marca" d="M162.3 210.3 L169.7 217.7 M162.3 217.7 L169.7 210.3"/>
+  <line class="cor" x1="81" y1="216" x2="81" y2="40" style="stroke-width:4"/>  <line class="cor" x1="81.0" y1="150.0" x2="81.0" y2="114.0"/><path class="pcor" d="M81.0 100.0 L74.0 114.0 L88.0 114.0 Z"/>
+  <text class="tcor" x="92" y="95">i</text>
+  <line class="trac" x1="190" y1="8" x2="190" y2="226"/>  <g class="letra"><circle cx="206" cy="16" r="13"/><text x="206" y="16">B</text></g>
+  <rect class="polN" x="204" y="70" width="40" height="110" rx="4"/><text class="tN" x="224" y="125">N</text>
+  <rect class="polS" x="326" y="70" width="40" height="110" rx="4"/><text class="tS" x="346" y="125">S</text>
+  <line class="campo" x1="248.0" y1="86.0" x2="313.0" y2="86.0"/><path class="pcampo" d="M322.0 86.0 L313.0 81.5 L313.0 90.5 Z"/>
+  <line class="campo" x1="248.0" y1="106.0" x2="313.0" y2="106.0"/><path class="pcampo" d="M322.0 106.0 L313.0 101.5 L313.0 110.5 Z"/>
+  <line class="campo" x1="248.0" y1="144.0" x2="313.0" y2="144.0"/><path class="pcampo" d="M322.0 144.0 L313.0 139.5 L313.0 148.5 Z"/>
+  <line class="campo" x1="248.0" y1="164.0" x2="313.0" y2="164.0"/><path class="pcampo" d="M322.0 164.0 L313.0 159.5 L313.0 168.5 Z"/>
+  <circle cx="285" cy="125" r="13" style="fill:var(--fig-golgi,#F2C47F);stroke:var(--fig-golgi-borda,#A8731F);stroke-width:2.5"/><circle cx="285" cy="125" r="4" class="pcor"/>
+  <text class="tcor" x="285" y="200">i (saindo)</text>
+  <line class="trac" x1="380" y1="8" x2="380" y2="226"/>  <g class="letra"><circle cx="396" cy="16" r="13"/><text x="396" y="16">C</text></g>
+  <line class="campo" x1="400.0" y1="56.0" x2="549.0" y2="56.0"/><path class="pcampo" d="M558.0 56.0 L549.0 51.5 L549.0 60.5 Z"/>
+  <line class="campo" x1="400.0" y1="96.0" x2="549.0" y2="96.0"/><path class="pcampo" d="M558.0 96.0 L549.0 91.5 L549.0 100.5 Z"/>
+  <line class="campo" x1="400.0" y1="166.0" x2="549.0" y2="166.0"/><path class="pcampo" d="M558.0 166.0 L549.0 161.5 L549.0 170.5 Z"/>
+  <line class="campo" x1="400.0" y1="206.0" x2="549.0" y2="206.0"/><path class="pcampo" d="M558.0 206.0 L549.0 201.5 L549.0 210.5 Z"/>
+  <line class="cor" x1="400" y1="131" x2="556" y2="131" style="stroke-width:4"/>  <line class="cor" x1="460.0" y1="131.0" x2="490.0" y2="131.0"/><path class="pcor" d="M504.0 131.0 L490.0 124.0 L490.0 138.0 Z"/>
+  <text class="tcor" x="482" y="114">i</text>
+</svg>
