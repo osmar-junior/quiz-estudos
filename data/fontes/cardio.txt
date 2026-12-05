@@ -1,0 +1,659 @@
+#! Sistema cardiovascular: 50 questões (15 básicas, 22 intermediárias, 13 avançadas)
+
+## card-001 | 1 | Coração
+Q: Quantas cavidades tem o coração humano?
+- Duas: um átrio e um ventrículo.
+  > Duas cavidades é o padrão dos peixes, não dos mamíferos.
+- Três: dois átrios e um ventrículo.
+  > Três cavidades ocorrem em anfíbios.
+* Quatro: dois átrios e dois ventrículos.
+  > Átrio e ventrículo direitos de um lado e átrio e ventrículo esquerdos do outro, sem comunicação entre os dois lados.
+- Cinco: dois átrios, dois ventrículos e a aorta.
+  > A aorta é um vaso, não uma cavidade.
+- Seis: três átrios e três ventrículos.
+  > Nenhum vertebrado tem essa organização.
+
+## card-002 | 1 | Coração
+Q: Qual é a função dos **átrios** e dos **ventrículos**, respectivamente?
+* Os átrios recebem o sangue que chega ao coração; os ventrículos bombeiam o sangue para fora dele.
+  > Os átrios são as cavidades superiores, de chegada. Os ventrículos, inferiores e mais musculosos, impulsionam o sangue para as artérias.
+- Os átrios bombeiam o sangue para o corpo; os ventrículos recebem o sangue das veias.
+  > A ordem está invertida.
+- Os átrios fazem as trocas gasosas; os ventrículos filtram o sangue.
+  > Trocas gasosas ocorrem nos capilares e a filtração, nos rins.
+- Os dois apenas armazenam sangue, sem bombear.
+  > Átrios e ventrículos se contraem durante o ciclo cardíaco.
+- Os átrios produzem hemácias; os ventrículos produzem plaquetas.
+  > As células do sangue são produzidas na medula óssea vermelha.
+
+## card-003 | 1 | Coração
+Q: O **miocárdio**, camada média e mais espessa da parede do coração, é formado por:
+- tecido epitelial.
+  > Tecido epitelial reveste o coração por dentro, no endocárdio.
+- tecido muscular liso.
+  > O músculo liso está em vísceras e na parede dos vasos.
+* tecido muscular estriado cardíaco.
+  > Esse tecido se contrai de forma involuntária e rítmica, impulsionando o sangue.
+- tecido muscular estriado esquelético.
+  > O músculo esquelético é voluntário e move os ossos.
+- tecido cartilaginoso.
+  > O coração não é formado por cartilagem.
+
+## card-004 | 1 | Valvas
+Q: A valva **mitral** (bicúspide) fica entre:
+- o átrio direito e o ventrículo direito.
+  > Ali fica a valva tricúspide.
+* o átrio esquerdo e o ventrículo esquerdo.
+  > A mitral impede que o sangue volte do ventrículo esquerdo para o átrio esquerdo durante a contração ventricular.
+- o ventrículo esquerdo e a aorta.
+  > Na saída do ventrículo para a aorta fica a valva aórtica, uma valva semilunar.
+- os dois átrios.
+  > Os átrios não se comunicam no coração normal após o nascimento.
+- o ventrículo direito e a artéria pulmonar.
+  > Ali fica a valva pulmonar, também semilunar.
+
+## card-005 | 1 | Vasos
+Q: O que define um vaso como **artéria**?
+- Transportar sempre sangue rico em oxigênio.
+  > A artéria pulmonar é uma artéria e transporta sangue pobre em oxigênio.
+* Levar sangue do coração para os órgãos e tecidos.
+  > O nome do vaso depende do sentido do fluxo: artérias saem do coração.
+- Ter parede formada por uma única camada de células.
+  > Parede de uma única camada é típica dos capilares.
+- Possuir válvulas ao longo de todo o trajeto.
+  > Válvulas ao longo do trajeto são típicas das veias.
+- Levar sangue dos tecidos de volta ao coração.
+  > Isso define as veias.
+
+## card-006 | 1 | Vasos
+Q: Qual característica é típica das **veias**?
+- Parede grossa e muito elástica, para suportar alta pressão.
+  > Essa é a descrição das artérias.
+- Parede de uma só camada de células, onde ocorrem as trocas.
+  > Essa é a descrição dos capilares.
+* Presença de válvulas que impedem o refluxo do sangue.
+  > Como o sangue das veias corre sob baixa pressão, as válvulas mantêm o fluxo em direção ao coração.
+- Sangue sempre sob pressão maior que nas artérias.
+  > Nas veias a pressão é menor.
+- Saída direta dos ventrículos.
+  > Os vasos que saem dos ventrículos são artérias.
+
+## card-007 | 1 | Vasos
+Q: Em quais vasos ocorrem as trocas de gases e nutrientes entre o sangue e os tecidos?
+- Artérias.
+  > A parede grossa das artérias impede as trocas.
+- Veias.
+  > As veias recolhem o sangue, mas sua parede não permite as trocas.
+* Capilares.
+  > A parede dos capilares tem uma única camada de células, o que permite a passagem de gases, nutrientes e excretas.
+- Aorta.
+  > A aorta é a maior artéria do corpo, com parede espessa.
+- Veias cavas.
+  > As veias cavas trazem o sangue de volta ao coração.
+
+## card-008 | 1 | Ciclo cardíaco
+Q: Os termos **sístole** e **diástole** correspondem, respectivamente, a:
+- relaxamento e contração do coração.
+  > A ordem está invertida.
+* contração e relaxamento do músculo cardíaco.
+  > Na sístole, a cavidade se contrai e expulsa sangue. Na diástole, relaxa e se enche.
+- abertura e fechamento das veias.
+  > Os termos se referem ao músculo cardíaco.
+- entrada e saída de ar dos pulmões.
+  > Entrada e saída de ar são inspiração e expiração.
+- pressão alta e pressão baixa crônicas.
+  > Pressão alta crônica é hipertensão. Sístole e diástole são fases normais de cada batimento.
+
+## card-009 | 1 | Sangue
+Q: Qual componente do sangue transporta a maior parte do **oxigênio**?
+- Plasma.
+  > O plasma transporta nutrientes, sais, hormônios e a maior parte do CO~2~, mas pouco oxigênio.
+- Plaquetas.
+  > As plaquetas atuam na coagulação.
+* Hemácias.
+  > As hemácias contêm hemoglobina, proteína com ferro que se liga ao oxigênio.
+- Leucócitos.
+  > Os leucócitos defendem o organismo.
+- Linfa.
+  > A linfa circula nos vasos linfáticos e não transporta oxigênio em quantidade significativa.
+
+## card-010 | 1 | Sangue
+Q: Qual é a função das **plaquetas**?
+- Transportar oxigênio.
+  > Essa é a função das hemácias.
+- Combater microrganismos que entram no sangue.
+  > Essa é a função dos leucócitos.
+* Atuar na coagulação do sangue.
+  > As plaquetas são fragmentos celulares que ajudam a formar o tampão e o coágulo quando um vaso se rompe.
+- Transportar hormônios.
+  > Hormônios viajam dissolvidos no plasma.
+- Produzir anticorpos contra vírus e bactérias.
+  > Anticorpos são produzidos por um tipo de leucócito, o linfócito.
+
+## card-011 | 1 | Sangue
+Q: Os **leucócitos** (glóbulos brancos) são responsáveis por:
+- transportar o gás carbônico dos tecidos até os pulmões.
+  > O CO~2~ é transportado principalmente no plasma, como bicarbonato.
+* defender o organismo contra invasores.
+  > Os leucócitos formam a linha de defesa do sangue, atacando invasores e produzindo anticorpos.
+- coagular o sangue.
+  > A coagulação depende das plaquetas.
+- transportar oxigênio.
+  > Quem transporta oxigênio são as hemácias.
+- dar ao sangue sua cor vermelha característica.
+  > A cor vem da hemoglobina das hemácias.
+
+## card-012 | 1 | Sangue
+Q: O **plasma** corresponde a cerca de que proporção do volume do sangue?
+- 10%.
+  > O plasma é a maior parte do volume do sangue.
+- 25%.
+  > O valor está abaixo do real.
+- 45%.
+  > Cerca de 45% corresponde aos elementos figurados (células e fragmentos).
+* 55%.
+  > O plasma é a parte líquida e amarelada, formada principalmente por água com proteínas, sais, nutrientes e excretas.
+- 90%.
+  > O valor está acima do real.
+
+## card-013 | 1 | Vasos
+Q: A **artéria aorta**, maior artéria do corpo, sai de qual cavidade do coração?
+- Átrio direito.
+  > O átrio direito recebe as veias cavas.
+- Átrio esquerdo.
+  > O átrio esquerdo recebe as veias pulmonares.
+- Ventrículo direito.
+  > Do ventrículo direito sai a artéria pulmonar.
+* Ventrículo esquerdo.
+  > O ventrículo esquerdo bombeia o sangue oxigenado pela aorta para todo o corpo.
+- Das veias pulmonares.
+  > As veias pulmonares chegam ao coração. A aorta sai dele.
+
+## card-014 | 1 | Coração
+Q: A camada que reveste **internamente** as cavidades do coração é o:
+* endocárdio.
+  > O endocárdio é uma membrana fina e lisa, formada por uma camada de células achatadas, contínua com o revestimento interno dos vasos.
+- pericárdio.
+  > O pericárdio envolve o coração por fora.
+- miocárdio.
+  > O miocárdio é a camada muscular do meio.
+- diafragma.
+  > O diafragma é o músculo que separa o tórax do abdome.
+- septo.
+  > O septo é a parede que separa o lado direito do esquerdo. Ele não reveste as cavidades.
+
+## card-015 | 1 | Circulação
+Q: As **veias cavas** trazem o sangue do corpo e desembocam em qual cavidade?
+- Ventrículo direito.
+  > O sangue chega antes ao átrio, que fica acima do ventrículo.
+* Átrio direito.
+  > As veias cavas superior e inferior entregam ao átrio direito o sangue pobre em oxigênio vindo de todo o corpo.
+- Átrio esquerdo.
+  > O átrio esquerdo recebe as veias pulmonares.
+- Ventrículo esquerdo.
+  > O ventrículo esquerdo recebe sangue do átrio esquerdo.
+- Artéria pulmonar.
+  > A artéria pulmonar é um vaso de saída do coração.
+
+## card-016 | 2 | Circulação
+Q: As **veias pulmonares** transportam:
+- sangue pobre em oxigênio do ventrículo direito para os pulmões.
+  > Esse é o trajeto da artéria pulmonar, que sai do coração levando sangue venoso.
+* sangue rico em oxigênio dos pulmões para o átrio esquerdo.
+  > O nome do vaso depende do sentido do fluxo, não do tipo de sangue: veias chegam ao coração, artérias saem dele. Por isso as veias pulmonares chegam ao átrio esquerdo carregando sangue arterial.
+- sangue pobre em oxigênio dos pulmões para o átrio direito.
+  > O sangue que sai dos pulmões já passou pela hematose e está oxigenado. O átrio direito recebe as veias cavas.
+- sangue rico em oxigênio do ventrículo esquerdo para o corpo.
+  > Esse é o papel da artéria aorta, início da circulação sistêmica.
+- sangue pobre em oxigênio do corpo para o átrio direito.
+  > Descreve as veias cavas superior e inferior.
+
+## card-017 | 2 | Circulação
+Q: Por que a **artéria pulmonar** é chamada de artéria, se transporta sangue pobre em oxigênio?
+- Porque o nome foi dado por engano e nunca corrigido.
+  > O nome segue um critério anatômico.
+* Porque sai do coração, e o nome depende do sentido do fluxo.
+  > Toda artéria sai do coração, qualquer que seja o tipo de sangue que transporta.
+- Porque tem uma única camada de células.
+  > Essa é a característica dos capilares.
+- Porque o sangue dela fica oxigenado antes de sair do coração.
+  > O sangue só é oxigenado nos pulmões.
+- Porque tem válvulas ao longo do trajeto.
+  > Válvulas ao longo do trajeto são típicas das veias.
+
+## card-018 | 2 | Coração
+Q: Por que a parede do **ventrículo esquerdo** é mais espessa que a do ventrículo direito?
+- Porque recebe sangue diretamente das veias cavas.
+  > As veias cavas chegam ao átrio direito.
+- Porque bombeia sangue apenas para os pulmões.
+  > Quem bombeia para os pulmões é o ventrículo direito.
+* Porque bombeia sangue para todo o corpo.
+  > O ventrículo direito envia sangue a um circuito curto, os pulmões. O esquerdo vence a resistência de todo o organismo.
+- Porque armazena o sangue venoso.
+  > O ventrículo esquerdo contém sangue arterial.
+- Porque realiza as trocas gasosas.
+  > Trocas gasosas ocorrem nos capilares.
+
+## card-019 | 2 | Circulação
+Q: Qual alternativa descreve a **pequena circulação** (pulmonar)?
+- Ventrículo esquerdo, aorta, corpo, veias cavas, átrio direito.
+  > Esse é o trajeto da grande circulação.
+* Ventrículo direito, artéria pulmonar, pulmões, veias pulmonares, átrio esquerdo.
+  > O sangue venoso vai aos pulmões, é oxigenado na hematose e volta ao lado esquerdo do coração.
+- Átrio direito, veias pulmonares, pulmões, aorta, átrio esquerdo.
+  > As veias pulmonares chegam ao átrio esquerdo, e a aorta pertence à circulação sistêmica.
+- Ventrículo direito, aorta, pulmões, veias cavas, átrio direito.
+  > A aorta sai do ventrículo esquerdo, e as veias cavas vêm do corpo.
+- Átrio esquerdo, artéria pulmonar, pulmões, veias cavas, átrio direito.
+  > A artéria pulmonar sai do ventrículo direito.
+
+## card-020 | 2 | Circulação
+Q: Qual alternativa descreve a **grande circulação** (sistêmica)?
+* Ventrículo esquerdo, aorta, tecidos do corpo, veias cavas, átrio direito.
+  > O sangue arterial irriga os tecidos, cede O~2~, recebe CO~2~ e volta ao coração como sangue venoso.
+- Ventrículo direito, artéria pulmonar, pulmões, veias pulmonares, átrio esquerdo.
+  > Esse é o trajeto da pequena circulação.
+- Átrio esquerdo, aorta, pulmões, veias cavas.
+  > A aorta sai do ventrículo, e o destino da grande circulação são os tecidos.
+- Ventrículo esquerdo, veias pulmonares, tecidos, artéria pulmonar.
+  > Veias pulmonares chegam ao coração, e a artéria pulmonar vai aos pulmões.
+- Átrio direito, veias cavas, tecidos, aorta, ventrículo esquerdo.
+  > A ordem está invertida: as veias cavas chegam ao átrio direito.
+
+## card-021 | 2 | Ciclo cardíaco
+Q: O som "tum-tá" dos batimentos cardíacos é produzido principalmente:
+- pelo atrito do sangue com as paredes da aorta.
+  > O som característico não vem desse atrito.
+* pelo fechamento das valvas cardíacas.
+  > O primeiro som vem do fechamento das valvas entre átrios e ventrículos, e o segundo, do fechamento das valvas na saída dos ventrículos.
+- pela entrada de ar nos pulmões.
+  > A ventilação não gera os sons do coração.
+- pela contração do diafragma.
+  > O diafragma não produz os batimentos.
+- pela passagem do sangue nos capilares.
+  > O fluxo nos capilares é lento e silencioso.
+
+## card-022 | 2 | Retorno venoso
+Q: Nas pernas, o sangue sobe de volta ao coração contra a gravidade. Quais mecanismos ajudam nesse retorno?
+- A alta pressão das veias e a ausência de válvulas.
+  > As veias têm pressão baixa e possuem válvulas.
+* As válvulas venosas e a contração da panturrilha.
+  > Ao caminhar, a panturrilha espreme as veias e empurra o sangue para cima. Por isso é chamada de "segundo coração".
+- A sucção feita pelos pulmões.
+  > Os pulmões não puxam o sangue das pernas.
+- A contração das próprias veias, que são mais musculosas que as artérias.
+  > As veias têm parede mais fina e menos músculo que as artérias.
+- O bombeamento feito pelos capilares.
+  > Os capilares não bombeiam sangue.
+
+## card-023 | 2 | Hipertensão
+Q: Sobre a **hipertensão arterial**, é correto afirmar:
+- Sempre causa sintomas fortes, como dor no peito, desde o início.
+  > Na maioria das vezes, ela é silenciosa no início.
+* Muitas vezes é silenciosa, e o excesso de sal contribui para ela.
+  > Mesmo sem sintomas, ela aumenta o risco de AVC e infarto. Por isso a pressão deve ser medida periodicamente.
+- É causada por baixa quantidade de sangue no corpo.
+  > Pouco volume de sangue tende a baixar a pressão.
+- Só ocorre em crianças.
+  > É muito mais comum em adultos e idosos.
+- É uma doença infecciosa causada por vírus transmitidos pelo ar.
+  > A hipertensão não é transmissível.
+
+## card-024 | 2 | Pressão arterial
+Q: A pressão arterial corresponde à:
+- força que o ar exerce sobre a parede dos alvéolos.
+  > A pressão arterial diz respeito ao sangue nas artérias.
+* força que o sangue exerce contra a parede das artérias.
+  > Ela é máxima durante a contração dos ventrículos e mínima durante o relaxamento.
+- quantidade de hemácias no sangue.
+  > O número de hemácias é medido no hemograma.
+- velocidade com que o sangue passa pelos capilares.
+  > A pressão não se confunde com a velocidade nos capilares.
+- força do diafragma na inspiração.
+  > O diafragma atua na respiração.
+
+## card-025 | 2 | Circulação
+Q: No coração humano, o sangue arterial e o venoso não se misturam. Qual estrutura garante isso?
+- A valva tricúspide, entre o átrio e o ventrículo.
+  > A tricúspide separa átrio e ventrículo do mesmo lado, o direito.
+* O septo entre os lados direito e esquerdo.
+  > O lado direito trabalha com sangue venoso e o esquerdo com sangue arterial, sem comunicação entre eles no coração normal.
+- As veias cavas.
+  > As veias cavas são vasos que chegam ao átrio direito.
+- O pericárdio.
+  > O pericárdio envolve o coração por fora.
+- Os capilares coronários que irrigam o coração.
+  > Os capilares irrigam o miocárdio, não separam as cavidades.
+
+## card-026 | 2 | Sangue
+Q: O que diferencia o **sangue arterial** do **sangue venoso**?
+- O sangue arterial é o que está nas artérias, e o venoso, o que está nas veias.
+  > Não é bem assim: a artéria pulmonar leva sangue venoso e as veias pulmonares levam sangue arterial.
+* O sangue arterial é rico em O~2~, e o venoso é pobre em O~2~ e rico em CO~2~.
+  > A diferença está na quantidade de gases, e não no vaso onde o sangue está.
+- O sangue arterial não tem hemácias.
+  > Os dois têm hemácias.
+- O sangue venoso não tem plasma.
+  > Os dois têm plasma.
+- O sangue arterial só existe nos pulmões.
+  > O sangue arterial circula por todo o corpo, distribuído pela aorta.
+
+## card-027 | 2 | Vasos
+Q: Qual característica dos **capilares** permite as trocas com os tecidos?
+- Parede grossa e elástica.
+  > Parede grossa dificultaria as trocas.
+- Presença de válvulas.
+  > Válvulas existem nas veias.
+* Parede formada por uma única camada de células.
+  > A parede finíssima permite que O~2~, nutrientes e excretas passem entre o sangue e as células.
+- Sangue sob pressão muito alta, que força a saída de líquido.
+  > Nos capilares, a pressão é bem menor que nas artérias.
+- Grande diâmetro interno, que deixa o sangue mais lento.
+  > Os capilares são microscópicos.
+
+## card-028 | 2 | Arritmia
+Q: O que caracteriza uma **arritmia cardíaca**?
+- Entupimento de uma veia profunda da perna por um coágulo.
+  > Isso é trombose venosa.
+* Alteração no ritmo dos batimentos do coração.
+  > Na arritmia, o coração bate rápido demais, devagar demais ou de forma irregular.
+- Aumento permanente da pressão nas artérias.
+  > Isso é hipertensão.
+- Falta de plaquetas no sangue.
+  > Falta de plaquetas favorece hemorragias, não arritmias.
+- Inflamação dos alvéolos pulmonares.
+  > Inflamação dos alvéolos é a pneumonia.
+
+## card-029 | 2 | Coração
+Q: Qual é a função do **pericárdio**?
+- Produzir as contrações do coração.
+  > Quem se contrai é o miocárdio.
+- Revestir as valvas por dentro.
+  > O revestimento interno é feito pelo endocárdio.
+* Envolver e proteger o coração por fora.
+  > O pericárdio é uma membrana dupla, com uma camada fibrosa externa e uma serosa interna.
+- Realizar trocas gasosas com o sangue das cavidades.
+  > Trocas gasosas ocorrem nos capilares.
+- Bombear sangue venoso para os pulmões.
+  > Isso é feito pelo ventrículo direito.
+
+## card-030 | 2 | Vasos
+Q: Qual sequência mostra a ordem dos vasos que o sangue percorre a partir do coração até voltar a ele?
+- Veias, capilares, artérias, vênulas, arteríolas.
+  > O sangue sai do coração por artérias, não por veias.
+* Artérias, arteríolas, capilares, vênulas, veias.
+  > As artérias se ramificam em arteríolas e capilares, onde ocorrem as trocas. Depois, vênulas se juntam formando veias.
+- Arteríolas, artérias, veias, capilares, vênulas.
+  > As arteríolas são ramificações das artérias.
+- Capilares, artérias, veias, arteríolas, vênulas.
+  > Os capilares ficam no meio do trajeto.
+- Artérias, vênulas, capilares, arteríolas, veias.
+  > Vênulas vêm depois dos capilares, e arteríolas, antes.
+
+## card-031 | 2 | Valvas
+Q: Durante a contração dos ventrículos (sístole ventricular), qual é o papel da valva **tricúspide**?
+* Fechar-se, impedindo que o sangue volte do ventrículo direito para o átrio direito.
+  > Com a tricúspide fechada, o sangue só tem uma saída: a artéria pulmonar.
+- Abrir-se, permitindo que o sangue passe do ventrículo esquerdo para a aorta.
+  > Entre o ventrículo esquerdo e a aorta fica a valva aórtica.
+- Fechar-se, impedindo que o sangue volte do ventrículo esquerdo para o átrio esquerdo.
+  > Esse é o papel da mitral, do lado esquerdo.
+- Abrir-se, permitindo a passagem de ar.
+  > Valvas cardíacas controlam a passagem de sangue.
+- Misturar o sangue venoso e o arterial.
+  > As valvas não misturam sangue.
+
+## card-032 | 2 | Ciclo cardíaco
+Q: Qual valor corresponde à frequência cardíaca média de um adulto em repouso?
+- Cerca de 20 batimentos por minuto.
+  > Valor perigosamente baixo para um adulto.
+* Cerca de 70 batimentos por minuto.
+  > Em repouso, adultos costumam ter entre 60 e 100 batimentos por minuto. Crianças e bebês têm frequências mais altas.
+- Cerca de 200 batimentos por minuto.
+  > Valor muito acima do normal em repouso.
+- Cerca de 5 batimentos por minuto.
+  > Valor incompatível com a vida.
+- Cerca de 12 batimentos por minuto.
+  > Cerca de 12 por minuto é uma frequência respiratória típica, não cardíaca.
+
+## card-033 | 2 | Vasos
+Q: Comparando artérias e veias, é correto afirmar:
+- As veias têm parede mais grossa e pressão mais alta que as artérias.
+  > É o contrário.
+* As artérias têm parede mais espessa e pressão maior que as veias.
+  > A elasticidade permite que as artérias se expandam a cada batimento e amorteçam a pressão.
+- Artérias e veias têm parede de uma só camada de células.
+  > Isso descreve os capilares.
+- As artérias têm válvulas ao longo de todo o trajeto, e as veias não.
+  > Válvulas ao longo do trajeto existem nas veias.
+- As veias levam o sangue para fora do coração.
+  > Veias levam o sangue de volta ao coração.
+
+## card-034 | 2 | Sangue
+Q: Do ponto de vista histológico, o sangue é classificado como:
+- tecido epitelial.
+  > Tecidos epiteliais revestem superfícies e formam glândulas.
+- tecido muscular.
+  > Tecido muscular é contrátil.
+* tecido conjuntivo.
+  > O sangue é um tecido conjuntivo especial, em que a matriz é líquida.
+- tecido nervoso.
+  > Tecido nervoso conduz impulsos.
+- tecido cartilaginoso.
+  > A cartilagem é um tecido conjuntivo sólido e flexível.
+
+## card-035 | 2 | Valvas
+Q: Na saída dos ventrículos, as valvas semilunares (aórtica e pulmonar) têm a função de:
+- impedir o refluxo dos ventrículos para os átrios.
+  > Esse é o papel das valvas tricúspide e mitral.
+* impedir que o sangue volte das artérias para os ventrículos.
+  > Elas se fecham quando os ventrículos relaxam, mantendo o sangue fluindo para frente.
+- misturar o sangue arterial e o venoso.
+  > Nenhuma valva mistura o sangue.
+- produzir as contrações do coração.
+  > As contrações são do miocárdio.
+- filtrar o sangue antes de sair do coração.
+  > As valvas não filtram o sangue.
+
+## card-036 | 2 | Coração
+Q: Onde o coração está localizado?
+- No abdome, abaixo do diafragma.
+  > O coração fica acima do diafragma, no tórax.
+* No tórax, entre os pulmões, inclinado para a esquerda.
+  > Ele ocupa o espaço entre os pulmões, à frente do esôfago. Por isso o pulmão esquerdo é menor.
+- No lado direito do tórax, atrás do fígado.
+  > O fígado fica no abdome, e o coração é central e inclinado para a esquerda.
+- Dentro da caixa torácica, à frente do esterno.
+  > O esterno é o osso que protege o coração pela frente.
+- No pescoço, junto à traqueia.
+  > O coração fica no tórax.
+
+## card-037 | 2 | Integração
+Q: Além de gases e nutrientes, o sistema cardiovascular transporta excretas e hormônios. Qual exemplo ilustra essa integração com outros sistemas?
+- O sangue leva o ar até os alvéolos.
+  > O ar chega aos alvéolos pelas vias aéreas.
+* O sangue leva a ureia até os rins.
+  > O sistema cardiovascular é o meio de transporte entre todos os outros sistemas.
+- O sangue produz os hormônios das glândulas.
+  > Os hormônios são produzidos pelas glândulas e apenas transportados pelo sangue.
+- O sangue digere os alimentos no intestino.
+  > A digestão é feita pelo sistema digestório.
+- O sangue produz o suco gástrico.
+  > O suco gástrico é produzido pelo estômago.
+
+## card-038 | 3 | Coração
+Q: Um esquema do coração está desenhado em vista frontal, como se olhássemos uma pessoa de frente. Do lado **direito da folha** aparecem os vasos com sangue rico em oxigênio. Isso acontece porque:
+- o esquema está errado, já que o lado direito do coração tem sangue arterial.
+  > O lado direito do coração tem sangue venoso.
+* na vista frontal, o lado direito da folha é o lado esquerdo da pessoa.
+  > Na vista frontal, os lados ficam espelhados em relação a quem olha. Essa é uma pegadinha frequente em provas com esquemas.
+- o sangue arterial e o venoso se misturam no centro do coração.
+  > No coração normal não há mistura.
+- o sangue arterial fica sempre nos átrios.
+  > O sangue arterial ocupa o átrio e o ventrículo esquerdos.
+- o lado direito da folha mostra os pulmões.
+  > O esquema mostra o coração e os vasos ligados a ele.
+
+## card-039 | 3 | Valvas
+Q: Leia: "A valva mitral fica entre o átrio direito e o ventrículo direito e impede o refluxo de sangue venoso." Qual é o erro da frase?
+- A valva mitral não impede refluxo.
+  > Impedir o refluxo é justamente sua função.
+* A mitral fica do lado esquerdo; à direita fica a tricúspide.
+  > Uma forma de lembrar: tricúspide à direita, bicúspide (mitral) à esquerda.
+- A valva mitral fica entre o ventrículo e a aorta.
+  > Ali fica a valva aórtica.
+- A frase não tem erro.
+  > A frase troca os lados do coração.
+- A valva mitral fica nas veias das pernas.
+  > As válvulas das pernas são válvulas venosas, não a mitral.
+
+## card-040 | 3 | Circulação
+Q: Leia: "O sangue venoso de todo o corpo chega ao ventrículo direito pelas veias cavas." Qual correção torna a frase verdadeira?
+* Trocar "ventrículo direito" por "átrio direito".
+  > As veias cavas desembocam no átrio direito, cavidade de chegada. Daí o sangue passa ao ventrículo direito pela valva tricúspide.
+- Trocar "veias cavas" por "veias pulmonares".
+  > As veias pulmonares trazem sangue arterial dos pulmões.
+- Trocar "venoso" por "arterial".
+  > O sangue que volta do corpo é venoso.
+- Trocar "ventrículo direito" por "ventrículo esquerdo".
+  > O ventrículo esquerdo recebe sangue arterial do átrio esquerdo.
+- A frase já está correta.
+  > As veias cavas não chegam diretamente ao ventrículo.
+
+## card-041 | 3 | Retorno venoso
+Q: Uma vendedora passa 8 horas por dia em pé, quase sem se mover, e sente as pernas inchadas e pesadas no fim do expediente. Qual explicação é mais adequada?
+- O coração bombeia sangue demais para as pernas.
+  > O problema não é excesso de bombeamento.
+* Sem a contração da panturrilha, o sangue se acumula nas veias das pernas.
+  > A gravidade dificulta a subida do sangue em baixa pressão. Caminhar ou movimentar as pernas ativa o "segundo coração".
+- As artérias das pernas se rompem por excesso de pressão.
+  > Não há rompimento arterial nesse caso.
+- Faltam plaquetas, e o sangue escapa dos vasos para dentro das pernas.
+  > O inchaço vem do acúmulo de líquido, não de falta de plaquetas.
+- Os capilares das pernas deixam de existir.
+  > Os capilares não desaparecem.
+
+## card-042 | 3 | Valvas
+Q: Um médico ouve um sopro e descobre que a valva mitral de um paciente não fecha completamente. Durante a contração dos ventrículos, o que acontece?
+- Parte do sangue volta da aorta para o ventrículo esquerdo.
+  > Esse refluxo seria um problema da valva aórtica.
+* Parte do sangue volta do ventrículo esquerdo para o átrio esquerdo.
+  > O refluxo (regurgitação) gera o ruído do sopro e sobrecarrega o coração.
+- O sangue venoso passa para o lado esquerdo pelo septo.
+  > A falha está na valva, não no septo.
+- O sangue deixa de chegar aos pulmões.
+  > A mitral fica no lado esquerdo e não controla a ida do sangue aos pulmões.
+- Nada muda, pois a mitral só atua durante o sono.
+  > A mitral atua em todos os batimentos.
+
+## card-043 | 3 | Hipertensão
+Q: Um paciente consome muitos alimentos ultraprocessados ricos em sódio e foi diagnosticado com hipertensão. Qual raciocínio relaciona o sal à pressão alta?
+- O sal reduz o volume de sangue, e o coração bate mais forte para compensar.
+  > O sal tende a aumentar o volume de sangue.
+* O sódio faz o corpo reter água, aumentando o volume de sangue.
+  > Com mais volume e artérias mais rígidas, a pressão se mantém alta, aumentando o risco de AVC e infarto.
+- O sal destrói as hemácias, e isso eleva a pressão.
+  > O sal não destrói as hemácias.
+- O sal bloqueia as valvas do coração.
+  > O sal não bloqueia valvas.
+- O sal diminui a frequência cardíaca até a pressão subir.
+  > A explicação passa pela retenção de líquido e pela rigidez das artérias.
+
+## card-044 | 3 | Integração
+Q: Considere as afirmações:
+I. A hematose ocorre dentro do ventrículo direito, onde o sangue encontra o ar.
+II. Nos capilares dos tecidos, o sangue arterial cede O~2~ e se transforma em sangue venoso.
+III. As veias pulmonares são uma exceção, pois são veias que transportam sangue arterial.
+Está correto o que se afirma em:
+- I, apenas.
+  > A I está errada: não há ar no coração.
+* II e III, apenas.
+  > A I está errada: a hematose ocorre nos capilares dos alvéolos pulmonares. II e III estão corretas.
+- I e II, apenas.
+  > A I está errada.
+- I e III, apenas.
+  > A I está errada.
+- I, II e III.
+  > A I está errada.
+
+## card-045 | 3 | Circulação
+Q: Qual é o caminho de uma molécula de oxigênio desde o alvéolo pulmonar até uma célula do pé?
+- Alvéolo, capilar pulmonar, artéria pulmonar, átrio direito, ventrículo direito, veias cavas, capilares do pé.
+  > A artéria pulmonar leva sangue aos pulmões, não do pulmão ao coração.
+* Alvéolo, capilar pulmonar, veias pulmonares, átrio e ventrículo esquerdos, aorta, capilares do pé.
+  > O O~2~ entra no sangue nos pulmões, volta ao lado esquerdo do coração e é distribuído pela circulação sistêmica.
+- Alvéolo, capilar pulmonar, veias pulmonares, átrio direito, ventrículo direito, aorta, capilares do pé.
+  > As veias pulmonares chegam ao átrio esquerdo.
+- Alvéolo, traqueia, esôfago, estômago, sangue, pé.
+  > O oxigênio passa para o sangue nos alvéolos, sem passar pelo sistema digestório.
+- Alvéolo, veias cavas, ventrículo esquerdo, artéria pulmonar, pé.
+  > As veias cavas trazem sangue do corpo, e a artéria pulmonar vai aos pulmões.
+
+## card-046 | 3 | Circulação
+Q: Um medicamento é injetado numa veia do braço. Qual é a primeira cavidade do coração que ele alcança, e por onde precisa passar antes de chegar ao restante do corpo?
+- Ventrículo esquerdo; passa direto para a aorta.
+  > Sangue venoso do braço chega primeiro ao lado direito do coração.
+* Átrio direito; passa antes pelos pulmões e pelo lado esquerdo do coração.
+  > A veia do braço leva à veia cava superior e ao átrio direito. Daí o medicamento vai ao ventrículo direito, aos pulmões e, depois, ao lado esquerdo.
+- Átrio esquerdo; passa pelo septo para o lado direito.
+  > O septo não tem passagem no coração normal.
+- Ventrículo direito; segue direto para a aorta.
+  > Do ventrículo direito o sangue vai aos pulmões, não à aorta.
+- Átrio direito; segue direto para a aorta, sem passar pelos pulmões.
+  > A aorta sai do ventrículo esquerdo, então o sangue precisa antes passar pelos pulmões.
+
+## card-047 | 3 | Vasos
+Q: Um vaso chega ao coração trazendo sangue rico em oxigênio. Como ele deve ser classificado e qual é ele?
+- Artéria, porque carrega sangue arterial; é a aorta.
+  > A aorta sai do coração. O critério é o sentido do fluxo.
+* Veia, porque chega ao coração; é uma veia pulmonar.
+  > Todo vaso que chega ao coração é veia, mesmo levando sangue oxigenado.
+- Artéria, porque chega ao coração; é a artéria pulmonar.
+  > A artéria pulmonar sai do coração e leva sangue pobre em O~2~.
+- Capilar, porque troca gases; é um capilar coronário.
+  > Capilares não chegam ao coração como grandes vasos.
+- Veia, porque carrega sangue venoso; é a veia cava.
+  > As veias cavas trazem sangue pobre em O~2~.
+
+## card-048 | 3 | Coração
+Q: No infarto, parte do músculo cardíaco morre por falta de oxigênio, mesmo com as cavidades do coração cheias de sangue. Qual explicação resolve esse aparente paradoxo?
+- O sangue dentro das cavidades é todo venoso.
+  > O lado esquerdo do coração contém sangue arterial.
+* O miocárdio é irrigado pelas coronárias, e uma delas entupiu.
+  > A parede do coração é grossa demais para ser oxigenada pelo sangue que passa por dentro. O entupimento costuma vir de placas de gordura (aterosclerose).
+- As valvas impedem o oxigênio de chegar ao músculo.
+  > As valvas controlam o fluxo entre cavidades e vasos.
+- O miocárdio não precisa de oxigênio.
+  > O miocárdio trabalha sem parar e precisa de muito oxigênio.
+- O pericárdio inflamado bloqueia a entrada de oxigênio no músculo.
+  > O pericárdio apenas envolve o coração.
+
+## card-049 | 3 | Sangue
+Q: Considere as afirmações:
+I. As hemácias transportam oxigênio graças à hemoglobina, que contém ferro.
+II. As plaquetas são células completas, com núcleo, especializadas em defesa.
+III. O plasma é a parte líquida do sangue e transporta nutrientes, sais e hormônios.
+Está correto o que se afirma em:
+- I, apenas.
+  > A III também está correta.
+- II, apenas.
+  > A II está errada: plaquetas são fragmentos celulares, sem núcleo, e atuam na coagulação.
+* I e III, apenas.
+  > A II está errada: quem faz a defesa são os leucócitos. As plaquetas são fragmentos celulares que atuam na coagulação.
+- II e III, apenas.
+  > A II está errada e a I está correta.
+- I, II e III.
+  > A II está errada.
+
+## card-050 | 3 | Integração
+Q: Onde ocorrem, respectivamente, a transformação de sangue venoso em arterial e a de sangue arterial em venoso?
+- No ventrículo direito e no ventrículo esquerdo.
+  > O coração não altera a composição de gases do sangue.
+- Nas veias cavas e na aorta.
+  > Grandes vasos apenas conduzem o sangue.
+* Nos capilares dos pulmões e nos capilares dos tecidos.
+  > Nos pulmões, o sangue recebe O~2~ e libera CO~2~. Nos tecidos, acontece o inverso.
+- Nas veias pulmonares e na artéria pulmonar.
+  > As trocas não ocorrem nesses vasos.
+- Nos átrios e nos ventrículos.
+  > As cavidades cardíacas não fazem trocas gasosas.

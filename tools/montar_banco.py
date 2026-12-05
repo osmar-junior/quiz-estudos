@@ -1,0 +1,121 @@
+"""Converte as fontes de questões (data/fontes/*.txt) em data/banco.json e valida o banco.
+
+Formato de cada questão:
+
+    ## <id> | <dificuldade 1-3> | <tema>
+    Q: enunciado (pode continuar nas linhas seguintes)
+    * alternativa correta
+      > explicação
+    - alternativa errada
+      > explicação
+
+Marcação aceita no texto: **negrito**, *itálico*, ~subscrito~, ^sobrescrito^.
+Uso: python3 tools/montar_banco.py
+"""
+import json, re, sys, pathlib
+from collections import Counter
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+ASSUNTOS = [
+    {"id": "vermes", "nome": "Doenças causadas por vermes", "arquivo": "vermes.txt"},
+    {"id": "resp", "nome": "Sistema respiratório", "arquivo": "resp.txt"},
+    {"id": "cardio", "nome": "Sistema cardiovascular", "arquivo": "cardio.txt"},
+]
+
+
+def ler(assunto):
+    caminho = RAIZ / "data" / "fontes" / assunto["arquivo"]
+    if not caminho.exists():
+        return []
+    questoes, atual, alvo = [], None, None
+    for n, linha in enumerate(caminho.read_text(encoding="utf-8").splitlines(), 1):
+        s = linha.rstrip()
+        if not s.strip() or s.lstrip().startswith("#!"):
+            continue
+        if s.startswith("## "):
+            partes = [p.strip() for p in s[3:].split("|")]
+            atual = {"id": partes[0], "assunto": assunto["id"], "dificuldade": int(partes[1]),
+                     "tema": partes[2] if len(partes) > 2 else "", "enunciado": "", "alternativas": [], "correta": None,
+                     "_linha": n}
+            questoes.append(atual)
+            alvo = "enunciado"
+        elif s.startswith("Q:"):
+            atual["enunciado"] = s[2:].strip()
+            alvo = "enunciado"
+        elif s.startswith("* ") or s.startswith("- "):
+            if s.startswith("* "):
+                atual["correta"] = len(atual["alternativas"])
+            atual["alternativas"].append({"texto": s[2:].strip(), "explicacao": ""})
+            alvo = "texto"
+        elif s.lstrip().startswith("> "):
+            atual["alternativas"][-1]["explicacao"] = (atual["alternativas"][-1]["explicacao"] + " " + s.lstrip()[2:].strip()).strip()
+            alvo = "explicacao"
+        else:  # continuação
+            if alvo == "enunciado":
+                atual["enunciado"] += "\n" + s.strip()
+            elif alvo == "texto":
+                atual["alternativas"][-1]["texto"] += " " + s.strip()
+            else:
+                atual["alternativas"][-1]["explicacao"] += " " + s.strip()
+    return questoes
+
+
+def validar(questoes):
+    erros = []
+    ids = Counter(q["id"] for q in questoes)
+    for i, c in ids.items():
+        if c > 1:
+            erros.append(f"id repetido: {i}")
+    for q in questoes:
+        onde = f'{q["id"]} (linha {q["_linha"]})'
+        if not q["enunciado"]:
+            erros.append(f"{onde}: sem enunciado")
+        if len(q["alternativas"]) != 5:
+            erros.append(f'{onde}: {len(q["alternativas"])} alternativas')
+        if q["correta"] is None:
+            erros.append(f"{onde}: sem alternativa correta")
+        if sum(1 for a in q["alternativas"] if a["texto"]) != len(q["alternativas"]):
+            erros.append(f"{onde}: alternativa vazia")
+        for k, a in enumerate(q["alternativas"]):
+            if not a["explicacao"]:
+                erros.append(f"{onde}: alternativa {k+1} sem explicação")
+            for campo in ("texto", "explicacao"):
+                if a[campo].count("*") % 2 or a[campo].count("~") % 2:
+                    erros.append(f"{onde}: marcação desbalanceada em {campo} {k+1}")
+        if q["enunciado"].count("*") % 2:
+            erros.append(f"{onde}: marcação desbalanceada no enunciado")
+        if q["dificuldade"] not in (1, 2, 3):
+            erros.append(f"{onde}: dificuldade inválida")
+        textos = [a["texto"].lower() for a in q["alternativas"]]
+        if len(set(textos)) != len(textos):
+            erros.append(f"{onde}: alternativas repetidas")
+    return erros
+
+
+def main():
+    todas, resumo = [], []
+    for a in ASSUNTOS:
+        qs = ler(a)
+        todas += qs
+        dif = Counter(q["dificuldade"] for q in qs)
+        pos = Counter(q["correta"] for q in qs)
+        resumo.append(f'{a["id"]}: {len(qs)} questões | básicas {dif[1]}, intermediárias {dif[2]}, avançadas {dif[3]} | posição da correta {dict(sorted(pos.items()))}')
+    erros = validar(todas)
+    for r in resumo:
+        print(r)
+    if erros:
+        print("\nERROS:")
+        for e in erros:
+            print(" -", e)
+        sys.exit(1)
+    for q in todas:
+        q.pop("_linha", None)
+    banco = {"versao": 1, "materia": "Biologia",
+             "assuntos": [{"id": a["id"], "nome": a["nome"]} for a in ASSUNTOS],
+             "questoes": todas}
+    (RAIZ / "data" / "banco.json").write_text(json.dumps(banco, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"\nbanco.json gravado com {len(todas)} questões.")
+
+
+if __name__ == "__main__":
+    main()

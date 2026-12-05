@@ -1,0 +1,655 @@
+#! Doenças causadas por vermes: 50 questões (15 básicas, 22 intermediárias, 13 avançadas)
+
+## verm-001 | 1 | Classificação
+Q: Os vermes parasitas que causam as principais verminoses humanas pertencem a quais filos?
+- Anelídeos e Moluscos.
+  > Anelídeos são minhocas e sanguessugas; moluscos, como o caramujo, podem ser hospedeiros intermediários, mas não são os vermes causadores.
+- Protozoários e Artrópodes.
+  > Protozoários causam protozooses (como a giardíase) e artrópodes causam ectoparasitoses (como a sarna). Nenhum deles é verme.
+* Platelmintos e Nematelmintos.
+  > Os platelmintos (vermes achatados) e os nematelmintos (vermes cilíndricos) reúnem os parasitas responsáveis pelas verminoses humanas.
+- Cnidários e Poríferos.
+  > Cnidários (águas-vivas) e poríferos (esponjas) são animais aquáticos de vida livre, sem relação com verminoses.
+- Equinodermos e Anelídeos.
+  > Equinodermos, como a estrela-do-mar, são exclusivamente marinhos e não parasitam o ser humano.
+
+## verm-002 | 1 | Classificação
+Q: Qual característica do corpo identifica um **nematelminto**?
+- Corpo achatado dorsoventralmente, em forma de fita.
+  > Corpo achatado é a marca dos platelmintos, como as tênias e o esquistossomo.
+- Corpo dividido em anéis, com cerdas.
+  > Anéis e cerdas são características dos anelídeos, como a minhoca.
+* Corpo cilíndrico e alongado, com extremidades afiladas.
+  > Os nematelmintos, como a lombriga e o ancilóstomo, têm corpo cilíndrico, fino e com as pontas afiladas.
+- Corpo com patas articuladas e exoesqueleto.
+  > Patas articuladas e exoesqueleto definem os artrópodes, como insetos e ácaros.
+- Corpo mole protegido por concha calcária.
+  > Concha calcária é típica de moluscos, como o caramujo.
+
+## verm-003 | 1 | Ancilostomose
+Q: A ancilostomose, conhecida como **amarelão**, é causada por qual parasita?
+- *Ascaris lumbricoides*.
+  > O *Ascaris lumbricoides* é a lombriga, causadora da ascaridíase.
+- *Schistosoma mansoni*.
+  > O *Schistosoma mansoni* causa a esquistossomose (barriga d'água).
+- *Enterobius vermicularis*.
+  > O *Enterobius vermicularis* causa a enterobíase (oxiuríase), marcada pela coceira anal.
+* *Ancylostoma duodenale*.
+  > O *Ancylostoma duodenale* fixa-se no intestino delgado e suga sangue, provocando a anemia que deu o nome popular de amarelão.
+- *Wuchereria bancrofti*.
+  > A *Wuchereria bancrofti* causa a filariose, ou elefantíase.
+
+## verm-004 | 1 | Ascaridíase
+Q: Como uma pessoa adquire a **ascaridíase** (lombriga)?
+* Ingerindo ovos do verme presentes em água, alimentos ou mãos sujas.
+  > A lombriga é transmitida pela ingestão de ovos, que contaminam água, verduras mal lavadas e mãos sujas.
+- Andando descalça em solo úmido, onde as larvas penetram pela pele dos pés.
+  > A penetração da larva pela pele é a via do ancilóstomo, não da lombriga.
+- Comendo carne de porco malcozida que contenha larvas do verme.
+  > Carne de porco malcozida com cisticercos transmite a teníase.
+- Sendo picada por mosquito infectado.
+  > A picada do mosquito *Culex* transmite a filariose.
+- Tomando banho em lagoas com caramujos.
+  > O banho em lagoas com caramujos *Biomphalaria* expõe à esquistossomose.
+
+## verm-005 | 1 | Esquistossomose
+Q: Na esquistossomose, qual organismo atua como **hospedeiro intermediário**?
+- O mosquito *Culex*, que se reproduz em água parada.
+  > O *Culex* é o vetor da filariose, não da esquistossomose.
+- O porco.
+  > O porco é hospedeiro intermediário da *Taenia solium*.
+* O caramujo de água doce do gênero *Biomphalaria*.
+  > O *Schistosoma mansoni* se multiplica dentro do caramujo *Biomphalaria*, que libera na água as larvas capazes de penetrar na pele humana.
+- O ser humano, que elimina os ovos do verme nas fezes.
+  > O ser humano é o hospedeiro definitivo: é nele que o verme adulto vive e se reproduz.
+- O cão doméstico que bebe água de lagoas.
+  > O cão está ligado a outras parasitoses, como o bicho geográfico e a toxocaríase.
+
+## verm-006 | 1 | Filariose
+Q: A filariose (elefantíase) é transmitida ao ser humano por meio de:
+- ingestão de água contaminada com ovos do verme.
+  > A filariose não é adquirida por ingestão. Essa é uma pegadinha comum.
+- penetração ativa de larvas pela pele.
+  > Penetração ativa pela pele ocorre no amarelão, na esquistossomose e na estrongiloidíase.
+* picada da fêmea do mosquito *Culex* infectada.
+  > Ao picar, o mosquito *Culex* inocula as larvas da *Wuchereria bancrofti*, que migram para os vasos linfáticos.
+- contato com fezes de cães e gatos.
+  > Fezes de cães e gatos estão ligadas ao bicho geográfico e à toxocaríase.
+- ingestão de carne bovina crua.
+  > Carne bovina crua pode transmitir a teníase por *Taenia saginata*.
+
+## verm-007 | 1 | Teníase e cisticercose
+Q: A **teníase** (solitária) é adquirida quando a pessoa:
+- ingere ovos de tênia presentes em verduras mal lavadas.
+  > Ingerir ovos de *Taenia solium* causa cisticercose, não teníase.
+- anda descalça em terrenos contaminados.
+  > Andar descalço expõe ao ancilóstomo, cuja larva penetra pela pele.
+- toma banho em rios com caramujos.
+  > Rios com caramujos *Biomphalaria* transmitem a esquistossomose.
+* come carne crua ou malcozida com cisticercos.
+  > O cisticerco presente na carne (a "canjiquinha") se fixa no intestino e se desenvolve até virar a tênia adulta.
+- é picada pelo mosquito *Culex*.
+  > O *Culex* transmite a filariose.
+
+## verm-008 | 1 | Enterobíase
+Q: Qual é o sintoma mais característico da **enterobíase** (oxiuríase)?
+- Inchaço gigante das pernas, com pele grossa e endurecida.
+  > Inchaço gigante dos membros caracteriza a filariose (elefantíase).
+* Coceira intensa na região anal, principalmente à noite.
+  > À noite, as fêmeas do *Enterobius vermicularis* migram até a região anal para pôr ovos, provocando prurido intenso.
+- Acúmulo de líquido no abdome.
+  > O abdome cheio de líquido (ascite) é a "barriga d'água" da esquistossomose.
+- Linhas avermelhadas e sinuosas na pele.
+  > Linhas sinuosas na pele são o rastro do bicho geográfico.
+- Anemia profunda, com palidez e cansaço constante.
+  > Anemia e palidez são marcas do amarelão (ancilostomose).
+
+## verm-009 | 1 | Verminoses x protozooses
+Q: Qual das doenças abaixo é uma **verminose**?
+- Giardíase.
+  > A giardíase é causada pela *Giardia*, um protozoário.
+- Malária.
+  > A malária é causada pelo *Plasmodium*, um protozoário.
+* Ascaridíase.
+  > A ascaridíase é causada pelo *Ascaris lumbricoides*, um nematelminto. Por isso é uma verminose.
+- Amebíase.
+  > A amebíase é causada pela ameba (*Entamoeba*), um protozoário.
+- Toxoplasmose.
+  > A toxoplasmose é causada pelo *Toxoplasma gondii*, um protozoário.
+
+## verm-010 | 1 | Bicho geográfico
+Q: O **bicho geográfico** é causado por larvas de ancilostomídeos cujos hospedeiros naturais são:
+* cães e gatos.
+  > As larvas vêm de ancilostomídeos que parasitam cães e gatos. Os ovos saem nas fezes desses animais, em areia de praia ou de parquinhos.
+- porcos e bois.
+  > Porcos e bois são hospedeiros intermediários das tênias.
+- caramujos de água doce.
+  > Caramujos são hospedeiros intermediários do esquistossomo.
+- mosquitos do gênero *Culex*.
+  > O *Culex* transmite a filariose.
+- seres humanos.
+  > No ser humano, a larva do bicho geográfico não completa o ciclo. Ele é apenas um hospedeiro acidental.
+
+## verm-011 | 1 | Prevenção
+Q: Qual medida coletiva é a mais eficaz para reduzir a maioria das verminoses em uma comunidade?
+- Distribuir repelente para todos os moradores.
+  > O repelente protege contra a picada de mosquitos, o que ajuda apenas na filariose.
+- Proibir o consumo de carne de porco.
+  > Medida exagerada e restrita à teníase. Cozinhar bem a carne já resolve.
+* Investir em saneamento básico e educação sanitária.
+  > Coleta e tratamento de esgoto e água tratada impedem que ovos e larvas eliminados nas fezes cheguem às pessoas. Isso interrompe o ciclo da maioria das verminoses.
+- Vacinar a população contra os vermes.
+  > Não existe vacina de uso rotineiro contra as verminoses humanas.
+- Usar antibióticos de forma preventiva.
+  > Antibióticos combatem bactérias e não têm efeito sobre vermes.
+
+## verm-012 | 1 | Esquistossomose
+Q: Qual verminose é popularmente conhecida como **barriga d'água**?
+- Ascaridíase.
+  > A ascaridíase pode causar dor e obstrução intestinal, mas não acúmulo de líquido no abdome.
+- Teníase.
+  > A teníase costuma ser assintomática ou causar desconforto abdominal leve.
+- Filariose.
+  > A filariose causa inchaço de pernas, mamas ou escroto, e não do abdome.
+* Esquistossomose.
+  > O *Schistosoma mansoni* compromete o sistema porta-hepático e provoca acúmulo de líquido na cavidade abdominal (ascite).
+- Enterobíase.
+  > A enterobíase causa coceira anal.
+
+## verm-013 | 1 | Ancilostomose
+Q: Qual é a medida de **prevenção individual** mais direta contra o amarelão?
+- Lavar bem frutas e verduras.
+  > Lavar alimentos previne verminoses adquiridas por ingestão de ovos, como a ascaridíase.
+* Usar calçados.
+  > A larva do ancilóstomo penetra ativamente pela pele, geralmente pelos pés descalços. O calçado bloqueia essa entrada.
+- Cozinhar bem as carnes.
+  > Cozinhar bem a carne previne a teníase.
+- Usar mosquiteiros ao dormir.
+  > Mosquiteiros protegem contra o *Culex*, vetor da filariose.
+- Evitar banhos em lagoas.
+  > Evitar lagoas previne a esquistossomose.
+
+## verm-014 | 1 | Parasitismo
+Q: O parasitismo é classificado como uma relação ecológica:
+- harmônica, em que as duas espécies se beneficiam.
+  > Relação em que as duas espécies se beneficiam é o mutualismo.
+- harmônica, em que uma espécie se beneficia e a outra não é afetada.
+  > Essa descrição corresponde ao comensalismo.
+* desarmônica, em que o parasita se beneficia e o hospedeiro é prejudicado.
+  > O parasita retira nutrientes do hospedeiro e causa prejuízos a ele, o que torna a relação desarmônica.
+- desarmônica, em que as duas espécies são prejudicadas.
+  > Prejuízo mútuo descreve a competição, não o parasitismo.
+- intraespecífica, entre indivíduos da mesma espécie.
+  > O parasitismo é interespecífico: parasita e hospedeiro são espécies diferentes.
+
+## verm-015 | 1 | Filariose
+Q: Qual é o agente causador da **elefantíase** (filariose linfática)?
+- *Ancylostoma duodenale*.
+  > Causa o amarelão.
+- *Taenia solium*.
+  > Causa a teníase e a cisticercose.
+- *Trichuris trichiura*.
+  > Causa a tricuríase e vive no intestino grosso.
+- *Strongyloides stercoralis*.
+  > Causa a estrongiloidíase, adquirida pela penetração de larvas na pele.
+* *Wuchereria bancrofti*.
+  > A *Wuchereria bancrofti* é um nematelminto que se aloja nos vasos linfáticos e provoca a elefantíase.
+
+## verm-016 | 2 | Teníase e cisticercose
+Q: A **cisticercose humana** ocorre quando a pessoa:
+- come carne de porco malcozida que contém cisticercos da *Taenia solium*.
+  > Essa é a via da teníase: o cisticerco da carne vira a tênia adulta no intestino.
+- come carne de boi crua com cisticercos.
+  > Carne bovina com cisticercos causa teníase por *Taenia saginata*, espécie que não provoca cisticercose humana.
+* ingere ovos de *Taenia solium* em água ou alimentos contaminados.
+  > Os ovos liberam larvas que atravessam a parede do intestino, caem no sangue e formam cisticercos em músculos, olhos ou cérebro.
+- é picada por um mosquito que carrega larvas da tênia.
+  > Nenhuma tênia é transmitida por mosquitos.
+- entra em contato com larvas que penetram pela pele.
+  > As tênias não penetram pela pele. Isso ocorre com o ancilóstomo e o esquistossomo.
+
+## verm-017 | 2 | Ascaridíase
+Q: Uma pessoa com ascaridíase recente apresenta tosse e pigarro. Qual é a explicação mais provável?
+- A lombriga adulta se instala nos brônquios e irrita a mucosa respiratória.
+  > A lombriga adulta vive no intestino delgado, não nos brônquios.
+* As larvas passam pelos pulmões e sobem pela traqueia.
+  > No ciclo pulmonar do *Ascaris*, as larvas saem do intestino, passam por fígado, coração e pulmões, sobem pela traqueia e são deglutidas, voltando ao intestino.
+- Os ovos são inalados com a poeira e se desenvolvem dentro dos alvéolos.
+  > A ascaridíase começa pela ingestão dos ovos, não pela inalação.
+- O verme libera toxinas que causam pneumonia bacteriana.
+  > A tosse é causada pela passagem das próprias larvas pelas vias aéreas.
+- A anemia provocada pelo verme gera falta de ar e tosse.
+  > A anemia intensa é típica do amarelão, e anemia não causa tosse.
+
+## verm-018 | 2 | Ancilostomose
+Q: Por que a ancilostomose provoca **anemia**?
+- O verme destrói a medula óssea, que deixa de produzir hemácias.
+  > O ancilóstomo vive no intestino e não ataca a medula óssea.
+- As larvas bloqueiam os vasos linfáticos.
+  > Bloquear vasos linfáticos é o que faz a *Wuchereria bancrofti*, na filariose.
+* O verme se fixa na parede do intestino delgado e suga sangue continuamente.
+  > A perda constante de sangue pelo intestino esgota o ferro e as hemácias, o que gera anemia, cansaço e palidez.
+- O verme consome toda a vitamina C dos alimentos.
+  > A anemia do amarelão é causada pela perda de sangue, não pela falta de vitamina C.
+- Os ovos se acumulam no fígado e impedem a produção de hemoglobina.
+  > Ovos no fígado ocorrem na esquistossomose, que provoca hipertensão no sistema porta.
+
+## verm-019 | 2 | Esquistossomose
+Q: Em qual local do corpo humano vivem os vermes adultos de *Schistosoma mansoni*?
+- Nos vasos linfáticos das pernas.
+  > Vasos linfáticos são o habitat da *Wuchereria bancrofti*.
+- Na região anal e no intestino grosso.
+  > Esse é o habitat do *Enterobius vermicularis*.
+* Nas veias do sistema porta-hepático.
+  > Os casais de *S. mansoni* vivem nas veias que levam sangue do intestino ao fígado. A lesão nessa região causa hipertensão no sistema porta e ascite.
+- No interior dos alvéolos pulmonares.
+  > Nenhum verme adulto vive nos alvéolos. A lombriga passa pelos pulmões apenas como larva.
+- No cérebro, formando cistos.
+  > Cistos no cérebro são cisticercos de *Taenia solium* (neurocisticercose).
+
+## verm-020 | 2 | Filariose
+Q: O grande inchaço das pernas na elefantíase ocorre porque:
+- o verme se reproduz nos músculos e aumenta o volume deles.
+  > O inchaço é de líquido nos tecidos, não de músculo.
+- o sangue fica retido nas veias por falha das válvulas venosas.
+  > Falha de válvulas venosas causa varizes, não elefantíase.
+* os vermes adultos bloqueiam os vasos linfáticos.
+  > Com os vasos linfáticos bloqueados, o líquido que sai dos capilares não retorna à circulação e se acumula, deixando a pele espessa e endurecida.
+- o mosquito injeta grande quantidade de líquido ao picar.
+  > O mosquito apenas inocula as larvas. O inchaço surge ao longo de anos.
+- os rins deixam de filtrar o sangue.
+  > A filariose não age sobre os rins.
+
+## verm-021 | 2 | Hospedeiros
+Q: No ciclo da *Taenia solium* que causa a **teníase**, o ser humano e o porco são, respectivamente:
+* hospedeiro definitivo e hospedeiro intermediário.
+  > A tênia adulta (fase sexuada) vive no intestino humano, e a larva (cisticerco) se forma nos músculos do porco.
+- hospedeiro intermediário e hospedeiro definitivo.
+  > A ordem está invertida: a fase adulta ocorre no ser humano.
+- vetor e hospedeiro definitivo.
+  > Na teníase não há vetor: a transmissão ocorre pela ingestão de carne.
+- hospedeiro definitivo e vetor.
+  > O porco não transporta o parasita de um hospedeiro a outro. Ele abriga a fase larval.
+- hospedeiros intermediários.
+  > O ser humano abriga a fase adulta, por isso é hospedeiro definitivo.
+
+## verm-022 | 2 | Teníase e cisticercose
+Q: Sobre as duas espécies de tênia, é correto afirmar:
+- As duas espécies podem causar teníase e também cisticercose no ser humano.
+  > Só a *Taenia solium* provoca cisticercose humana.
+- A *Taenia saginata* é adquirida pela carne de porco, e a *T. solium*, pela de boi.
+  > A *T. saginata* está ligada à carne bovina.
+* Só a *Taenia solium*, do porco, pode causar cisticercose humana.
+  > A cisticercose humana depende da ingestão de ovos de *T. solium*. Os ovos de *T. saginata* não formam cisticercos no ser humano.
+- A *Taenia solium* é transmitida por mosquitos.
+  > Tênias não têm vetores. A transmissão é por ingestão.
+- As tênias são nematelmintos de corpo cilíndrico.
+  > Tênias são platelmintos da classe Cestoda, com corpo achatado e segmentado.
+
+## verm-023 | 2 | Enterobíase
+Q: Uma criança foi diagnosticada com enterobíase. Por que o médico recomenda tratar **todos os moradores da casa** ao mesmo tempo?
+- Porque o verme é transmitido pela picada de insetos domésticos.
+  > A enterobíase não tem vetor. Os ovos são ingeridos ou inalados.
+* Porque os ovos são leves e se espalham pela casa.
+  > Os ovos ficam em roupas, lençóis e poeira, e até suspensos no ar. Tratar só a criança permitiria a reinfecção a partir dos familiares.
+- Porque o verme vive na água encanada da residência.
+  > A transmissão ocorre por ovos no ambiente e nas mãos, não pela água encanada.
+- Porque o remédio só funciona em adultos.
+  > O tratamento serve para todas as idades. A questão é a reinfecção.
+- Porque o verme precisa de dois hospedeiros humanos para completar o ciclo.
+  > O *Enterobius* completa o ciclo em uma única pessoa.
+
+## verm-024 | 2 | Bicho geográfico
+Q: Por que a larva do bicho geográfico fica restrita à pele humana, formando trilhas?
+- Porque é destruída pelo suco gástrico antes de chegar ao intestino.
+  > A larva entra pela pele e não passa pelo estômago.
+* Porque não consegue alcançar a corrente sanguínea humana.
+  > O ser humano é hospedeiro acidental. Sem conseguir migrar, a larva vaga pela pele formando trilhas avermelhadas, até morrer.
+- Porque precisa de luz solar para sobreviver.
+  > A larva não depende de luz. O motivo é a falta de adaptação ao hospedeiro.
+- Porque o sistema linfático a prende na pele.
+  > O sistema linfático não retém a larva. Ela permanece nas camadas superficiais da pele.
+- Porque é muito grande para entrar nos vasos.
+  > A larva é microscópica. A barreira é biológica, não de tamanho.
+
+## verm-025 | 2 | Formas de contágio
+Q: Em qual grupo **todas** as verminoses são adquiridas por penetração ativa de larvas pela pele?
+- Ascaridíase, teníase e enterobíase.
+  > As três são adquiridas por ingestão de ovos ou de cisticercos.
+* Ancilostomose, esquistossomose e estrongiloidíase.
+  > Nas três, a larva atravessa ativamente a pele: no solo contaminado (ancilóstomo e *Strongyloides*) ou na água doce (*Schistosoma*).
+- Filariose, ancilostomose e cisticercose.
+  > A filariose é transmitida por mosquito e a cisticercose, por ingestão de ovos.
+- Esquistossomose, teníase e filariose.
+  > A teníase é adquirida pela carne e a filariose, pela picada do *Culex*.
+- Ascaridíase, ancilostomose e cisticercose.
+  > A ascaridíase e a cisticercose são adquiridas por ingestão de ovos.
+
+## verm-026 | 2 | Classificação
+Q: As tênias e o *Schistosoma mansoni* são platelmintos de classes diferentes. Quais são essas classes, respectivamente?
+- Nematoda e Cestoda.
+  > Nematoda é o grupo dos vermes cilíndricos, não dos platelmintos.
+* Cestoda e Trematoda.
+  > Tênias são cestódeos (corpo em fita, segmentado em proglótides). *Schistosoma* e *Fasciola* são trematódeos.
+- Trematoda e Cestoda.
+  > A ordem está invertida.
+- Turbellaria e Nematoda.
+  > Turbelários, como a planária, são platelmintos de vida livre.
+- Cestoda e Nematoda.
+  > O *Schistosoma* não é nematelminto: é um platelminto trematódeo.
+
+## verm-027 | 2 | Classificação
+Q: Sobre os platelmintos, assinale a afirmação correta.
+- Todos são parasitas e dependem do ser humano para completar o ciclo.
+  > As planárias são platelmintos de vida livre e não parasitam ninguém.
+- Têm corpo cilíndrico com extremidades afiladas.
+  > Essa é a forma dos nematelmintos.
+* Têm corpo achatado e incluem espécies de vida livre.
+  > O filo reúne formas de vida livre (planárias) e parasitas (cestódeos e trematódeos).
+- Causam a ascaridíase e a ancilostomose.
+  > Essas doenças são causadas por nematelmintos.
+- São transmitidos exclusivamente pela picada de mosquitos vetores.
+  > Os platelmintos parasitas são adquiridos por ingestão (tênias) ou pela pele (*Schistosoma*), sem mosquitos.
+
+## verm-028 | 2 | Teníase e cisticercose
+Q: Qual medida previne a **cisticercose humana**?
+- Cozinhar bem a carne de porco, eliminando os cisticercos.
+  > Cozinhar a carne previne a teníase. A cisticercose vem da ingestão de ovos.
+- Usar calçados ao andar na terra.
+  > Calçados previnem o amarelão.
+* Lavar bem verduras e frutas e consumir água tratada.
+  > Os ovos de *Taenia solium* eliminados nas fezes humanas contaminam água e hortaliças. Higiene dos alimentos e água tratada bloqueiam essa via.
+- Combater o mosquito transmissor.
+  > A tênia não tem mosquito transmissor.
+- Evitar banhos em lagoas com caramujos.
+  > Isso previne a esquistossomose.
+
+## verm-029 | 2 | Ascaridíase
+Q: Qual complicação grave pode ocorrer em uma infestação maciça por *Ascaris lumbricoides*?
+* Obstrução intestinal por um novelo de vermes.
+  > Muitos vermes adultos podem se enovelar e bloquear o intestino delgado. É uma emergência cirúrgica.
+- Cegueira causada por larvas no olho.
+  > Lesões oculares estão ligadas à oncocercose e, às vezes, à cisticercose ou à toxocaríase.
+- Elefantíase das pernas.
+  > A elefantíase é causada pela *Wuchereria bancrofti*.
+- Convulsões causadas por cistos formados no cérebro.
+  > Convulsões por cistos cerebrais indicam neurocisticercose.
+- Ascite causada por hipertensão no sistema porta-hepático.
+  > A ascite é típica da esquistossomose.
+
+## verm-030 | 2 | Teníase e cisticercose
+Q: A **neurocisticercose** é uma forma grave de cisticercose. Qual quadro a caracteriza?
+- Verme adulto de até vários metros vivendo no cérebro.
+  > O verme adulto vive no intestino. No cérebro se formam cisticercos, que são larvas.
+* Cisticercos no sistema nervoso, que podem causar convulsões.
+  > As larvas formam cistos no cérebro, que podem provocar convulsões, dores de cabeça e déficits neurológicos.
+- Larvas do ancilóstomo que chegam ao cérebro pela pele.
+  > O ancilóstomo não causa doença no cérebro.
+- Bloqueio dos vasos linfáticos da cabeça, que provoca inchaço no cérebro.
+  > Bloqueio linfático é o mecanismo da filariose.
+- Inflamação do cérebro causada pela picada do *Culex*.
+  > O *Culex* transmite a filariose, que não atinge o cérebro.
+
+## verm-031 | 2 | Esquistossomose
+Q: Em uma região com casos de esquistossomose, qual conjunto de medidas combate a doença?
+- Usar repelente e mosquiteiro, principalmente ao anoitecer.
+  > Essas medidas protegem contra mosquitos, que não transmitem a esquistossomose.
+- Cozinhar bem as carnes e lavar as verduras antes de comer.
+  > Previnem teníase, cisticercose e ascaridíase.
+* Saneamento, controle de caramujos e evitar água doce suspeita.
+  > O saneamento impede que ovos das fezes cheguem à água, o controle de caramujos elimina o hospedeiro intermediário e evitar a água impede a penetração das larvas.
+- Vermifugar cães e gatos e proibi-los nas praias.
+  > Vermifugar animais previne o bicho geográfico e a toxocaríase.
+- Ferver o leite antes do consumo.
+  > O leite não transmite a esquistossomose.
+
+## verm-032 | 2 | Outras verminoses
+Q: A **toxocaríase** é uma verminose em que o ser humano se infecta acidentalmente. Qual é sua origem?
+- Ingestão de carne bovina crua com larvas do verme.
+  > A carne bovina crua está ligada à teníase por *Taenia saginata*.
+* Ingestão de ovos de *Toxocara canis*, verme de cães.
+  > Os ovos saem nas fezes dos cães e contaminam o solo. Crianças que brincam na terra e levam a mão à boca estão mais expostas.
+- Picada de mosquito *Culex*.
+  > O *Culex* transmite a filariose.
+- Banho em lagoas onde vivem caramujos infectados.
+  > Lagoas com caramujos transmitem a esquistossomose.
+- Consumo de peixe cru ou malpassado.
+  > Peixe cru pode transmitir a tênia do peixe (*Diphyllobothrium*).
+
+## verm-033 | 2 | Outras verminoses
+Q: A **oncocercose**, conhecida como "cegueira dos rios", é transmitida por:
+- ingestão de água de rio contaminada.
+  > A oncocercose é transmitida por picada de inseto, não pela água.
+- penetração de larvas na pele durante o banho de rio.
+  > Penetração ativa na água doce é a via da esquistossomose.
+* picada de borrachudos (gênero *Simulium*).
+  > Os borrachudos se criam em rios de correnteza e transmitem o verme, que pode atingir os olhos e causar cegueira.
+- picada do caramujo *Biomphalaria*.
+  > Caramujos não picam. O *Biomphalaria* é hospedeiro intermediário da esquistossomose.
+- ingestão de peixes crus.
+  > Peixe cru está ligado à tênia do peixe.
+
+## verm-034 | 2 | Outras verminoses
+Q: A hidatidose (equinococose) forma grandes cistos, principalmente no fígado. Ela é causada por:
+- *Fasciola hepatica*, adquirida em verduras aquáticas.
+  > A *Fasciola* destrói o fígado, mas não forma cistos hidáticos.
+- *Schistosoma mansoni*, adquirido pela pele.
+  > O *S. mansoni* causa a esquistossomose.
+* *Echinococcus granulosus*, por ovos das fezes de cães.
+  > O ser humano ingere os ovos, e as larvas formam o cisto hidático, geralmente no fígado.
+- *Ascaris lumbricoides*, adquirido pela ingestão de ovos.
+  > A lombriga não forma cistos no fígado.
+- *Wuchereria bancrofti*, adquirida pela picada de mosquito.
+  > A *Wuchereria* vive nos vasos linfáticos.
+
+## verm-035 | 2 | Outras verminoses
+Q: A difilobotríase, conhecida como "tênia do peixe", está associada ao consumo de:
+- carne suína malcozida.
+  > Carne suína está ligada à *Taenia solium*.
+* peixe cru ou malpassado.
+  > O *Diphyllobothrium* tem larvas na carne do peixe. Pratos crus, sem procedência controlada, são a principal fonte.
+- verduras regadas com água de esgoto.
+  > Verduras contaminadas transmitem ovos de outros vermes, como a lombriga.
+- frutos do mar cozidos.
+  > O cozimento adequado mata as larvas.
+- água de poço não tratada.
+  > A difilobotríase depende da ingestão do peixe infectado.
+
+## verm-036 | 2 | Outras verminoses
+Q: O *Dipylidium caninum* é um cestódeo comum em cães e gatos. Como ele é transmitido?
+- Pela mordida ou lambida do animal infectado.
+  > A mordida não transmite o verme.
+- Pela penetração de larvas na pele de quem brinca com o animal.
+  > Esse cestódeo não penetra pela pele.
+* Pela ingestão acidental de pulgas infectadas.
+  > A larva se desenvolve dentro da pulga. Cães, gatos e, eventualmente, crianças se infectam ao engolir a pulga.
+- Pela picada do mosquito *Culex*.
+  > O *Culex* transmite a filariose.
+- Pelo leite materno.
+  > O *Dipylidium* não passa pelo leite. Já o *Toxocara canis* pode passar da cadela para os filhotes pela amamentação.
+
+## verm-037 | 2 | Outras verminoses
+Q: Qual verme tem corpo em forma de **chicote** e vive no intestino grosso humano?
+- *Ancylostoma duodenale*.
+  > Vive no intestino delgado, onde suga sangue.
+- *Enterobius vermicularis*.
+  > Também vive no intestino grosso, mas é pequeno, branco e não tem forma de chicote.
+- *Taenia solium*.
+  > É um platelminto em forma de fita que vive no intestino delgado.
+* *Trichuris trichiura*.
+  > O *Trichuris trichiura* tem a parte da frente muito fina e a de trás mais grossa, lembrando um chicote. Causa a tricuríase.
+- *Schistosoma mansoni*.
+  > Vive nas veias do sistema porta-hepático.
+
+## verm-038 | 3 | Teníase e cisticercose
+Q: Um paciente foi diagnosticado com **cisticercose**. Qual é a forma de contágio mais provável?
+- Comer carne de porco malcozida contendo cisticercos de *Taenia solium*.
+  > Essa é a via da **teníase**: o cisticerco da carne vira a tênia adulta no intestino. Na cisticercose, a pessoa ingere os ovos.
+* Ingerir ovos de *Taenia solium* em água ou alimentos contaminados.
+  > Os ovos saem nas fezes de quem tem teníase. Ingeridos, liberam larvas que caem na circulação e formam cisticercos nos tecidos. Aqui o ser humano faz o papel de hospedeiro intermediário.
+- Penetração de larvas pela pele ao andar descalço.
+  > É a via do ancilóstomo (amarelão) e das larvas do esquistossomo, não da tênia.
+- Picada do mosquito *Culex*.
+  > O *Culex* transmite a filariose, causadora da elefantíase.
+- Comer carne bovina crua.
+  > Pode causar teníase por *Taenia saginata*, que não provoca cisticercose em humanos.
+
+## verm-039 | 3 | Teníase e cisticercose
+Q: Leia a afirmação: "Para evitar a neurocisticercose, basta assar muito bem a carne de porco". Ela está:
+- correta, porque o calor destrói os cisticercos da carne, que causariam a neurocisticercose.
+  > Destruir os cisticercos da carne previne a teníase, não a neurocisticercose.
+- correta, porque a neurocisticercose só ocorre em quem come carne de porco.
+  > A neurocisticercose pode atingir quem nunca comeu carne de porco, já que vem de ovos em água e alimentos.
+* incorreta, porque a neurocisticercose vem da ingestão de ovos de *Taenia solium*.
+  > Assar a carne previne a teníase. A neurocisticercose depende dos ovos eliminados nas fezes humanas, por isso a prevenção envolve saneamento, lavagem de hortaliças e água tratada.
+- incorreta, porque a neurocisticercose é transmitida pela carne bovina.
+  > A *Taenia saginata*, do boi, não causa cisticercose humana.
+- incorreta, porque a neurocisticercose é causada por um protozoário.
+  > É causada pela larva de um platelminto, a *Taenia solium*.
+
+## verm-040 | 3 | Ancilostomose
+Q: Um agricultor de região sem saneamento trabalha descalço. Ele tem cansaço extremo, palidez e anemia. Qual é o diagnóstico mais provável e a medida preventiva individual mais adequada?
+- Ascaridíase; ferver a água de beber.
+  > A ascaridíase é adquirida por ingestão de ovos e não costuma causar anemia profunda.
+- Esquistossomose; evitar banhos em lagoas.
+  > Ele não relata contato com água doce, e o quadro principal é anemia.
+* Ancilostomose; usar calçados.
+  > Trabalhar descalço em solo contaminado permite a penetração da larva pelos pés. O verme suga sangue no intestino e causa anemia e palidez.
+- Filariose; usar mosquiteiro.
+  > A filariose causa inchaço por obstrução linfática, não anemia.
+- Teníase; cozinhar bem a carne.
+  > A teníase geralmente é leve e não está ligada a andar descalço.
+
+## verm-041 | 3 | Enterobíase
+Q: Um menino tem coceira anal intensa à noite. Todo dia, a mãe sacode os lençóis dele antes de varrer o quarto. Semanas depois, os pais têm os mesmos sintomas. Qual é a explicação e a conduta correta?
+- Esquistossomose; os pais devem evitar banhos de rio e lagoa até o fim do tratamento.
+  > Coceira anal noturna não é sintoma de esquistossomose.
+- Ascaridíase; basta lavar as verduras e ferver a água da casa.
+  > Ascaridíase não causa prurido anal característico, e a transmissão na casa não ocorre por lençóis.
+* Enterobíase; lavar a roupa de cama sem sacudir e tratar toda a família.
+  > Os ovos do *Enterobius* são leves e ficam suspensos no ar ao sacudir os lençóis. Tratar todos ao mesmo tempo evita a reinfecção.
+- Bicho geográfico; a família deve evitar areia de praia.
+  > O bicho geográfico causa trilhas na pele, não coceira anal.
+- Teníase; a família deve cozinhar melhor a carne.
+  > A teníase não se espalha por roupas de cama.
+
+## verm-042 | 3 | Esquistossomose
+Q: Moradores que costumam se banhar em uma lagoa com caramujos sentem coceira na pele logo após o banho. Meses depois, alguns desenvolvem abdome muito inchado por acúmulo de líquido. Qual alternativa explica o caso?
+- Filariose: o mosquito que vive na lagoa transmite larvas que obstruem os vasos linfáticos do abdome.
+  > A filariose incha pernas, mamas e escroto, e a coceira após o banho não faz parte do quadro.
+* Esquistossomose: larvas do caramujo penetram na pele e os vermes lesam o sistema porta.
+  > A coceira marca a penetração das larvas. Instalados nas veias do sistema porta, os vermes causam hipertensão nessa região e acúmulo de líquido no abdome.
+- Ancilostomose: larvas presentes na água penetram na pele e causam anemia e inchaço abdominal.
+  > O ancilóstomo vem do solo, não da água, e causa anemia, não ascite.
+- Ascaridíase: ovos na água da lagoa formam um novelo de vermes no abdome.
+  > O novelo de lombrigas obstrui o intestino, mas não causa acúmulo de líquido.
+- Cisticercose: cistos se formam no abdome após o banho.
+  > A cisticercose vem da ingestão de ovos de tênia, não do contato com a água.
+
+## verm-043 | 3 | Esquistossomose
+Q: Analise a afirmação: "O caramujo *Biomphalaria* transmite a esquistossomose ao picar as pessoas que entram na água." O erro está em:
+- dizer que a doença está ligada à água doce.
+  > Essa parte está correta: a transmissão ocorre em rios, lagoas e açudes.
+- citar o gênero *Biomphalaria*, que não participa do ciclo.
+  > O *Biomphalaria* participa, sim: é o hospedeiro intermediário.
+* atribuir uma picada ao caramujo, que apenas libera larvas na água.
+  > O caramujo não pica ninguém. As larvas que saem dele nadam e atravessam a pele por conta própria.
+- dizer que o ser humano é infectado, pois a esquistossomose só atinge animais.
+  > O ser humano é o hospedeiro definitivo do *Schistosoma mansoni*.
+- associar a doença a um verme, pois ela é causada por bactéria.
+  > A esquistossomose é causada por um platelminto trematódeo.
+
+## verm-044 | 3 | Formas de contágio
+Q: Qual associação entre verminose e forma de contágio está **incorreta**?
+- Ancilostomose: penetração ativa de larvas pela pele.
+  > Associação correta.
+- Filariose: picada do mosquito *Culex*.
+  > Associação correta.
+* Ascaridíase: penetração de larvas pela pele dos pés.
+  > Esta é a incorreta. A lombriga é adquirida pela ingestão de ovos. A penetração pelos pés é a via do ancilóstomo.
+- Teníase: ingestão de carne com cisticercos.
+  > Associação correta.
+- Esquistossomose: contato com água doce contendo larvas.
+  > Associação correta.
+
+## verm-045 | 3 | Ascaridíase
+Q: Qual sequência representa o trajeto das larvas de *Ascaris lumbricoides* no corpo humano, desde a ingestão dos ovos até o verme adulto?
+- Estômago, sangue, coração, cérebro, medula espinhal e intestino grosso.
+  > As larvas de *Ascaris* não migram para o cérebro.
+* Intestino, sangue, fígado, coração, pulmões, traqueia, faringe e intestino de novo.
+  > As larvas atravessam a parede intestinal, seguem pelo sangue até fígado, coração e pulmões, sobem pela traqueia, são engolidas e viram adultos no intestino delgado.
+- Pele, vasos linfáticos, gânglios, sangue, fígado e intestino delgado.
+  > A lombriga não entra pela pele nem passa pelo sistema linfático.
+- Intestino delgado, sangue, fígado, sistema porta-hepático, veias do abdome e intestino grosso.
+  > O sistema porta-hepático é o habitat do esquistossomo.
+- Boca, esôfago, intestino delgado, sem nenhuma migração.
+  > O *Ascaris* faz migração pulmonar. Por isso a infecção pode causar tosse.
+
+## verm-046 | 3 | Esquistossomose
+Q: Por que o saneamento básico interrompe o ciclo da esquistossomose?
+- Porque o cloro usado no tratamento da água mata os caramujos que vivem nos rios.
+  > O tratamento da água de beber não age sobre os caramujos dos rios.
+- Porque impede que o mosquito transmissor se reproduza no esgoto.
+  > A esquistossomose não tem mosquito transmissor.
+* Porque impede que ovos eliminados nas fezes cheguem à água dos caramujos.
+  > Sem ovos na água, os caramujos não se infectam e deixam de liberar as larvas que penetram na pele humana.
+- Porque elimina os cisticercos da carne consumida pela população.
+  > Cisticercos estão ligados às tênias.
+- Porque torna as pessoas imunes ao verme.
+  > Saneamento não gera imunidade. Ele bloqueia a transmissão.
+
+## verm-047 | 3 | Teníase e cisticercose
+Q: Uma pessoa com teníase por *Taenia solium* elimina ovos nas fezes e tem hábitos precários de higiene. Qual risco ela corre?
+- Nenhum, pois quem já tem a tênia adulta fica imune à cisticercose.
+  > Ter a tênia não protege contra a cisticercose. Ao contrário, aumenta o risco.
+- Desenvolver filariose, já que os ovos atraem mosquitos.
+  > Ovos de tênia não têm relação com a filariose.
+* Desenvolver cisticercose, ingerindo os próprios ovos.
+  > A autoinfecção é possível: os ovos de *T. solium* ingeridos liberam larvas que formam cisticercos nos tecidos, inclusive no cérebro.
+- Ter o verme adulto migrando para o cérebro.
+  > O verme adulto permanece no intestino. O que pode chegar ao cérebro são as larvas.
+- Transmitir a teníase a quem dividir o mesmo quarto, pelo ar.
+  > A teníase só é adquirida pela ingestão de carne com cisticercos.
+
+## verm-048 | 3 | Classificação
+Q: Considere as afirmações:
+I. Ascaridíase, ancilostomose e filariose são causadas por nematelmintos.
+II. Teníase e esquistossomose são causadas por platelmintos.
+III. Giardíase e amebíase são verminoses transmitidas pela água.
+Está correto o que se afirma em:
+- I, apenas.
+  > A afirmação II também está correta.
+* I e II, apenas.
+  > I e II estão corretas. A III está errada: giardíase e amebíase são protozooses, causadas por protozoários, e não verminoses.
+- II e III, apenas.
+  > A III está errada, e a I está correta.
+- I e III, apenas.
+  > A III está errada, e a II está correta.
+- I, II e III.
+  > A III está errada: giardíase e amebíase não são causadas por vermes.
+
+## verm-049 | 3 | Hospedeiros
+Q: O ser humano é considerado **hospedeiro acidental** em algumas parasitoses, porque nele o ciclo do parasita não se completa. Em qual par de doenças isso acontece?
+- Ascaridíase e enterobíase.
+  > Nas duas, o ser humano é o hospedeiro normal, e o verme completa o ciclo nele.
+- Teníase e esquistossomose.
+  > Nas duas, o ser humano é o hospedeiro definitivo, que abriga o verme adulto.
+* Bicho geográfico e cisticercose.
+  > No bicho geográfico, a larva de verme de cães e gatos não sai da pele. Na cisticercose, a larva da *T. solium* forma cistos que não viram adultos. Nos dois casos, o ciclo termina no ser humano.
+- Ancilostomose e filariose.
+  > O ser humano é o hospedeiro definitivo de ambas.
+- Teníase e ascaridíase.
+  > Nas duas, o verme adulto vive no intestino humano.
+
+## verm-050 | 3 | Filariose
+Q: Um município registra aumento de casos de elefantíase. Qual ação é a mais adequada para conter a transmissão?
+- Distribuir calçados para a população rural e orientar o uso no campo.
+  > Calçados previnem o amarelão, que penetra pela pele.
+- Fiscalizar a carne vendida nos açougues.
+  > A inspeção da carne previne a teníase.
+* Eliminar criadouros do mosquito *Culex* e usar telas e mosquiteiros.
+  > A filariose depende do mosquito vetor. Reduzir criadouros e evitar picadas interrompe a passagem das larvas entre as pessoas.
+- Aplicar produtos para matar os caramujos das lagoas e açudes da cidade.
+  > O controle de caramujos combate a esquistossomose.
+- Ferver toda a água consumida.
+  > A filariose não é transmitida pela água.

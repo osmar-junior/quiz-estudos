@@ -1,0 +1,660 @@
+#! Sistema respiratório: 50 questões (15 básicas, 22 intermediárias, 13 avançadas)
+
+## resp-001 | 1 | Hematose
+Q: Em que estrutura do sistema respiratório ocorre a **hematose**?
+- Na traqueia.
+  > A traqueia apenas conduz o ar. Sua parede é espessa demais para trocas gasosas.
+- Nos brônquios principais.
+  > Os brônquios conduzem o ar até os pulmões, mas não fazem trocas gasosas.
+* Nos alvéolos pulmonares.
+  > Os alvéolos têm paredes finíssimas envoltas por capilares. Ali o O~2~ passa do ar para o sangue e o CO~2~ faz o caminho inverso.
+- Na laringe.
+  > A laringe abriga as pregas vocais e a epiglote. Não troca gases.
+- Na faringe e na laringe.
+  > Faringe e laringe apenas conduzem o ar. Não há trocas gasosas nelas.
+
+## resp-002 | 1 | Mecânica respiratória
+Q: Qual é o principal músculo responsável pela ventilação pulmonar?
+- O músculo cardíaco.
+  > O músculo cardíaco forma o coração e não participa da ventilação.
+* O diafragma.
+  > O diafragma separa o tórax do abdome. Ao se contrair, ele desce e amplia a caixa torácica, permitindo a entrada de ar.
+- Os músculos do pescoço.
+  > Podem ajudar em respirações forçadas, mas não são os principais.
+- O próprio pulmão.
+  > Os pulmões não têm músculos próprios para se mover.
+- O músculo da traqueia.
+  > A traqueia é sustentada por cartilagem e não bombeia ar.
+
+## resp-003 | 1 | Vias aéreas
+Q: Qual é a função da **epiglote**?
+- Produzir o som da voz ao vibrar com a passagem do ar.
+  > O som é produzido pela vibração das pregas vocais, na laringe.
+- Aquecer e umedecer o ar antes de ele chegar aos pulmões.
+  > O aquecimento do ar ocorre principalmente nas cavidades nasais.
+* Fechar a entrada da laringe durante a deglutição.
+  > A epiglote funciona como uma tampa: ao engolir, ela fecha a passagem para as vias aéreas e o alimento segue para o esôfago.
+- Realizar as trocas gasosas.
+  > As trocas gasosas ocorrem nos alvéolos.
+- Produzir muco para reter impurezas.
+  > O muco é produzido pelas células caliciformes da mucosa respiratória.
+
+## resp-004 | 1 | Vias aéreas
+Q: Qual sequência representa o caminho do ar inspirado?
+- Cavidades nasais, laringe, faringe, brônquios, traqueia, alvéolos.
+  > A faringe vem antes da laringe, e a traqueia vem antes dos brônquios.
+* Cavidades nasais, faringe, laringe, traqueia, brônquios, bronquíolos, alvéolos.
+  > O ar entra pelo nariz, passa pela faringe (comum ao alimento), pela laringe e pela traqueia, e se distribui pela árvore brônquica até os alvéolos.
+- Faringe, cavidades nasais, traqueia, laringe, bronquíolos, brônquios.
+  > A ordem está embaralhada: o ar entra pelas cavidades nasais, e os brônquios vêm antes dos bronquíolos.
+- Cavidades nasais, esôfago, traqueia, brônquios, alvéolos.
+  > O esôfago pertence ao sistema digestório e conduz alimento.
+- Cavidades nasais, faringe, traqueia, laringe, alvéolos, bronquíolos.
+  > A laringe vem antes da traqueia, e os alvéolos ficam no fim do trajeto.
+
+## resp-005 | 1 | Vias aéreas
+Q: As pregas vocais (cordas vocais), responsáveis pela produção da voz, ficam:
+- na faringe.
+  > A faringe é um canal de passagem e não contém as pregas vocais.
+- na traqueia.
+  > A traqueia é um tubo de condução reforçado por anéis de cartilagem.
+* na laringe.
+  > O ar expirado faz vibrar as pregas vocais da laringe. Lábios, dentes e língua modulam esse som na fala.
+- nos brônquios.
+  > Os brônquios conduzem o ar dentro dos pulmões.
+- nas cavidades nasais.
+  > O nariz filtra, aquece e umedece o ar, mas não produz a voz.
+
+## resp-006 | 1 | Vias aéreas
+Q: Qual órgão é compartilhado pelos sistemas respiratório e digestório?
+- Laringe.
+  > A laringe é exclusiva das vias aéreas.
+- Traqueia.
+  > A traqueia conduz apenas o ar.
+- Esôfago.
+  > O esôfago conduz apenas o alimento.
+* Faringe.
+  > A faringe recebe tanto o ar vindo do nariz quanto o alimento vindo da boca. Depois, o ar segue para a laringe e o alimento para o esôfago.
+- Brônquio.
+  > Os brônquios são exclusivos do sistema respiratório.
+
+## resp-007 | 1 | Vias aéreas
+Q: Qual alternativa reúne as funções das cavidades nasais em relação ao ar inspirado?
+* Filtrar, aquecer e umedecer o ar.
+  > Os pelos e o muco retêm partículas, os vasos sanguíneos da mucosa aquecem o ar e o muco o umedece.
+- Realizar a hematose e eliminar CO~2~.
+  > A hematose ocorre nos alvéolos.
+- Produzir a voz e engolir o ar.
+  > A voz é produzida na laringe.
+- Resfriar e secar o ar.
+  > É o oposto: o ar é aquecido e umedecido para proteger as vias aéreas.
+- Armazenar o oxigênio até o sangue precisar dele.
+  > As cavidades nasais não armazenam gases.
+
+## resp-008 | 1 | Pulmões
+Q: Quantos lobos têm, respectivamente, o pulmão direito e o pulmão esquerdo?
+- Dois e três.
+  > A ordem está invertida.
+* Três e dois.
+  > O pulmão esquerdo é menor e tem só dois lobos porque divide espaço com o coração, que fica deslocado para a esquerda.
+- Dois e dois.
+  > O pulmão direito tem três lobos.
+- Três e três.
+  > O pulmão esquerdo tem apenas dois lobos.
+- Quatro e três.
+  > Nenhum dos pulmões tem quatro lobos.
+
+## resp-009 | 1 | Pulmões
+Q: A membrana dupla que envolve e protege cada pulmão chama-se:
+- pericárdio.
+  > O pericárdio envolve o coração.
+- diafragma.
+  > O diafragma é um músculo, não uma membrana de revestimento do pulmão.
+* pleura.
+  > A pleura é uma membrana serosa dupla que reveste os pulmões e a parede interna da caixa torácica.
+- epiglote.
+  > A epiglote é uma estrutura cartilaginosa da laringe.
+- endocárdio.
+  > O endocárdio reveste o interior do coração.
+
+## resp-010 | 1 | Vias aéreas
+Q: Qual é a função dos anéis de cartilagem da traqueia?
+- Produzir o muco que retém a poeira inalada.
+  > O muco é produzido pelas células caliciformes.
+- Fazer as trocas gasosas.
+  > As trocas ocorrem nos alvéolos.
+- Vibrar para produzir a voz.
+  > Quem vibra são as pregas vocais, na laringe.
+* Manter a traqueia sempre aberta.
+  > A cartilagem dá rigidez ao tubo, garantindo a passagem do ar mesmo com variações de pressão.
+- Impedir a entrada de alimento.
+  > Quem impede a entrada de alimento é a epiglote.
+
+## resp-011 | 1 | Transporte de gases
+Q: Como a maior parte do **oxigênio** é transportada no sangue?
+- Dissolvida no plasma, na forma de bicarbonato.
+  > Bicarbonato é a forma principal de transporte do CO~2~, não do O~2~.
+* Ligada à hemoglobina das hemácias, formando oxiemoglobina.
+  > A hemoglobina, proteína que contém ferro, liga-se ao O~2~ nos pulmões e o libera nos tecidos.
+- Ligada às plaquetas, que circulam por todo o corpo.
+  > As plaquetas atuam na coagulação.
+- Dentro dos leucócitos, protegido do contato com o plasma.
+  > Os leucócitos fazem a defesa do organismo.
+- Ligada à carboxiemoglobina.
+  > A carboxiemoglobina resulta da ligação com monóxido de carbono e impede o transporte de O~2~.
+
+## resp-012 | 1 | Controle da respiração
+Q: Qual região do sistema nervoso controla automaticamente o ritmo respiratório?
+- O cerebelo.
+  > O cerebelo coordena o equilíbrio e os movimentos.
+- A medula espinhal.
+  > A medula conduz os impulsos, mas o centro respiratório fica acima dela.
+* O bulbo.
+  > O bulbo, no tronco encefálico, comanda o diafragma e os músculos intercostais de forma involuntária.
+- O hipotálamo.
+  > O hipotálamo regula temperatura, fome e sede, entre outras funções.
+- O córtex visual.
+  > O córtex visual processa a visão.
+
+## resp-013 | 1 | Defesa
+Q: A tosse é um reflexo de defesa provocado principalmente por irritação:
+- das cavidades nasais.
+  > A irritação do nariz provoca espirro.
+* da traqueia e dos brônquios.
+  > A tosse expulsa com força o ar e as partículas que irritam as vias aéreas inferiores.
+- dos alvéolos, por excesso de oxigênio.
+  > Excesso de oxigênio não provoca tosse.
+- do estômago.
+  > O estômago não faz parte das vias respiratórias.
+- do diafragma.
+  > O diafragma é um músculo e não é o ponto de origem do reflexo da tosse.
+
+## resp-014 | 1 | Tabagismo
+Q: Qual efeito o **alcatrão** do cigarro tem sobre as vias respiratórias?
+- Aumenta o número de alvéolos.
+  > O tabagismo destrói alvéolos.
+* Paralisa e destrói os cílios do epitélio respiratório.
+  > Sem cílios, o muco com sujeira e microrganismos deixa de ser removido. Isso favorece infecções e a tosse crônica do fumante.
+- Fortalece os anéis de cartilagem da traqueia.
+  > O alcatrão não fortalece nenhuma estrutura.
+- Melhora a filtragem do ar ao engrossar a camada de muco.
+  > Ao contrário, prejudica a limpeza das vias aéreas.
+- Aumenta a elasticidade dos pulmões, facilitando a expiração.
+  > O fumo reduz a elasticidade pulmonar e pode levar ao enfisema.
+
+## resp-015 | 1 | Doenças
+Q: Qual doença respiratória é causada por microrganismos (doença **infecciosa**)?
+- Asma.
+  > A asma é uma doença inflamatória com forte componente alérgico.
+- Enfisema pulmonar.
+  > O enfisema é degenerativo, ligado principalmente ao tabagismo.
+* Pneumonia.
+  > A pneumonia é uma infecção dos pulmões causada por bactérias, vírus ou fungos.
+- Rinite alérgica.
+  > A rinite alérgica é uma reação a alérgenos como poeira e ácaros.
+- Câncer de pulmão.
+  > O câncer de pulmão é uma doença não transmissível.
+
+## resp-016 | 2 | Mecânica respiratória
+Q: Durante a **inspiração**, o que acontece com o diafragma e com a pressão no interior dos pulmões?
+- O diafragma relaxa e sobe, e a pressão nos pulmões fica maior que a atmosférica.
+  > Isso descreve a expiração, quando o ar é empurrado para fora.
+* O diafragma contrai e desce, e a pressão nos pulmões fica menor que a atmosférica.
+  > A caixa torácica aumenta de volume, a pressão interna cai e o ar entra, indo da maior para a menor pressão.
+- O diafragma contrai e sobe, e a pressão nos pulmões fica maior que a atmosférica.
+  > Ao se contrair, o diafragma desce. E pressão interna maior expulsaria o ar.
+- O diafragma relaxa e desce, e a pressão nos pulmões não se altera.
+  > Sem mudança de pressão não haveria fluxo de ar.
+- O diafragma não participa: só os músculos intercostais alteram a pressão.
+  > O diafragma é o principal músculo da respiração. Os intercostais o auxiliam.
+
+## resp-017 | 2 | Mecânica respiratória
+Q: Em repouso, a expiração é considerada um processo **passivo** porque:
+- o ar sai por difusão simples, sem diferença de pressão.
+  > O ar sai justamente por diferença de pressão.
+* depende só do relaxamento do diafragma e dos intercostais.
+  > Com os músculos relaxados, a caixa torácica diminui, a pressão interna sobe e o ar sai. A contração só é necessária na expiração forçada.
+- é comandada pelo cerebelo, enquanto a inspiração é comandada pelo bulbo.
+  > O controle automático é do bulbo nas duas fases.
+- os pulmões se contraem sozinhos.
+  > Pulmões não têm músculos para se contrair.
+- depende da abertura da epiglote.
+  > A epiglote se relaciona à deglutição, não à expiração.
+
+## resp-018 | 2 | Transporte de gases
+Q: Qual é a principal forma de transporte do **CO~2~** no sangue?
+- Ligado à hemoglobina, como oxiemoglobina.
+  > Oxiemoglobina é a ligação com o O~2~.
+- Ligado à hemoglobina, como carboxiemoglobina.
+  > Carboxiemoglobina é a ligação com o monóxido de carbono (CO).
+* Como bicarbonato dissolvido no plasma.
+  > O CO~2~ reage com a água formando ácido carbônico, que se dissocia em H^+^ e bicarbonato. Só cerca de 25% viaja ligado à hemoglobina.
+- Dentro das plaquetas.
+  > As plaquetas não transportam gases.
+- Exclusivamente dissolvido como gás livre.
+  > Apenas uma pequena fração viaja dissolvida como gás.
+
+## resp-019 | 2 | Controle da respiração
+Q: Qual é o principal estímulo químico que faz o bulbo **aumentar** a frequência respiratória?
+- O aumento da concentração de oxigênio no sangue arterial.
+  > Mais oxigênio não estimula a respiração.
+* O aumento do CO~2~ e da acidez do sangue.
+  > O CO~2~ forma ácido carbônico e baixa o pH. O bulbo detecta essa acidez e acelera a respiração para eliminar o excesso.
+- A diminuição do CO~2~ no sangue.
+  > Menos CO~2~ reduz o estímulo para respirar.
+- O aumento do pH do sangue.
+  > pH maior (sangue menos ácido) diminui o estímulo.
+- A queda da temperatura corporal durante o sono.
+  > A temperatura não é o principal estímulo do centro respiratório.
+
+## resp-020 | 2 | Mecânica respiratória
+Q: Por que os pulmões dependem de outros músculos para encher e esvaziar?
+- Porque são feitos de cartilagem rígida, que não se expande.
+  > A cartilagem está nas vias aéreas. Os pulmões são esponjosos e elásticos.
+* Porque não têm músculos próprios.
+  > Os pulmões seguem a expansão e a retração da caixa torácica, produzidas pelos músculos respiratórios.
+- Porque o coração bombeia o ar para dentro deles.
+  > O coração bombeia sangue, não ar.
+- Porque os alvéolos se contraem sozinhos.
+  > Os alvéolos não têm músculos.
+- Porque a epiglote empurra o ar.
+  > A epiglote apenas fecha a laringe ao engolir.
+
+## resp-021 | 2 | Vias aéreas
+Q: Por que respirar pela boca é desvantajoso em relação a respirar pelo nariz?
+- Porque a boca não permite a entrada de oxigênio.
+  > O oxigênio entra pela boca normalmente. O problema é a qualidade do ar.
+* Porque o ar chega menos filtrado, aquecido e umedecido.
+  > As cavidades nasais têm pelos, muco e vasos que preparam o ar. Pela boca, o ar entra frio, seco e com mais impurezas.
+- Porque o ar pela boca vai direto para o estômago.
+  > O ar da boca também segue pela faringe até a laringe.
+- Porque a boca elimina CO~2~ demais.
+  > Respirar pela boca não altera a eliminação de CO~2~ desse modo.
+- Porque a epiglote fica fechada durante toda a respiração bucal.
+  > A epiglote só se fecha durante a deglutição.
+
+## resp-022 | 2 | Defesa
+Q: Como funciona o mecanismo de limpeza da traqueia e dos brônquios?
+- Os alvéolos expulsam as partículas por contração a cada expiração.
+  > Os alvéolos não se contraem.
+* Muco retém partículas e cílios o empurram para a faringe.
+  > Esse é o transporte mucociliar. Na faringe, o muco é engolido ou expelido.
+- O sangue dos capilares dissolve as impurezas inaladas.
+  > O sangue não faz essa limpeza.
+- A cartilagem dos anéis filtra o ar.
+  > A cartilagem só mantém a traqueia aberta.
+- Os pelos da traqueia retêm toda a poeira até ela ser engolida.
+  > Os pelos ficam nas cavidades nasais. Na traqueia existem cílios microscópicos.
+
+## resp-023 | 2 | Transporte de gases
+Q: Por que é importante que a ligação entre oxigênio e hemoglobina seja **instável** (reversível)?
+* Para capturar O~2~ nos pulmões e liberá-lo nos tecidos.
+  > Se a ligação fosse permanente, o oxigênio nunca seria entregue às células.
+- Porque assim o oxigênio fica preso para sempre nas hemácias.
+  > Isso tornaria a hemoglobina inútil para o transporte.
+- Porque a ligação instável impede a entrada de CO~2~ no sangue.
+  > O CO~2~ entra no sangue de qualquer forma, vindo das células.
+- Porque só assim o oxigênio pode ser transportado pelo plasma.
+  > A maior parte do O~2~ viaja ligada à hemoglobina, não no plasma.
+- Porque a hemoglobina se destrói após cada entrega.
+  > A hemoglobina é reutilizada muitas vezes.
+
+## resp-024 | 2 | Altitude
+Q: Por que atletas sentem falta de ar ao competir em cidades de grande altitude?
+- Porque a porcentagem de oxigênio no ar cai para menos de 5%.
+  > A porcentagem de O~2~ continua perto de 21%. Essa é uma pegadinha clássica.
+* Porque o ar rarefeito traz menos moléculas de O~2~ a cada inspiração.
+  > Com menos oxigênio disponível por inspiração, o sangue fica menos oxigenado, e o corpo responde aumentando a frequência respiratória.
+- Porque o ar da montanha tem mais CO~2~, que compete com o oxigênio.
+  > O problema é a menor disponibilidade de O~2~.
+- Porque o frio da altitude paralisa parcialmente o diafragma.
+  > O frio não paralisa o diafragma.
+- Porque a altitude destrói as hemácias.
+  > Com o tempo, a altitude estimula a produção de mais hemácias.
+
+## resp-025 | 2 | Altitude
+Q: Moradores de cidades muito altas tendem a ter mais hemácias no sangue. Isso ocorre porque:
+- herdam isso de ancestrais que viviam ao nível do mar.
+  > Trata-se de uma adaptação ao ambiente atual.
+- o ar rarefeito tem mais nutrientes, que estimulam a medula óssea.
+  > O ar não fornece nutrientes.
+* o organismo compensa a menor oferta de O~2~ produzindo mais hemácias.
+  > Com mais hemácias, aumenta a capacidade de transportar oxigênio. É a aclimatação à altitude.
+- as hemácias deixam de ser destruídas no frio.
+  > A produção aumenta. A destruição não depende do frio.
+- o bulbo passa a produzir hemácias para compensar a falta de ar.
+  > As hemácias são produzidas na medula óssea vermelha.
+
+## resp-026 | 2 | Monóxido de carbono
+Q: Por que o **monóxido de carbono** (CO) é tão perigoso?
+- Porque destrói as paredes dos alvéolos pulmonares.
+  > O CO não destrói os alvéolos. Ele age sobre a hemoglobina.
+* Porque ocupa a hemoglobina e impede o transporte de O~2~.
+  > A hemoglobina ocupada pelo CO deixa de levar O~2~ aos tecidos, causando asfixia mesmo com o ar entrando nos pulmões.
+- Porque acidifica o sangue, como faz o CO~2~ em excesso.
+  > O perigo do CO está no bloqueio da hemoglobina.
+- Porque provoca a contração do diafragma.
+  > O CO não age sobre o diafragma.
+- Porque tem cheiro forte e irritante, que fecha as vias aéreas.
+  > O CO é inodoro e incolor, por isso é tão traiçoeiro.
+
+## resp-027 | 2 | Transporte de gases
+Q: Qual é a diferença entre **carboemoglobina** e **carboxiemoglobina**?
+- São nomes diferentes para o mesmo composto formado com o gás carbônico.
+  > São compostos diferentes, formados com gases diferentes.
+* A primeira é a ligação com CO~2~; a segunda, com monóxido de carbono (CO).
+  > A primeira faz parte do transporte de CO~2~. A segunda bloqueia a hemoglobina e causa intoxicação.
+- A carboemoglobina transporta O~2~; a carboxiemoglobina transporta CO~2~.
+  > Quem transporta O~2~ é a oxiemoglobina.
+- As duas são formas tóxicas que bloqueiam o transporte de oxigênio.
+  > Só a carboxiemoglobina é tóxica.
+- A carboxiemoglobina é a forma principal de transporte do CO~2~.
+  > A forma principal de transporte do CO~2~ é o bicarbonato no plasma.
+
+## resp-028 | 2 | Doenças
+Q: O que caracteriza o **enfisema pulmonar**?
+- Inflamação alérgica e passageira dos brônquios, com chiado no peito.
+  > Essa descrição corresponde à asma.
+* Destruição das paredes dos alvéolos e perda de elasticidade.
+  > O enfisema é crônico e ligado sobretudo ao tabagismo. Com menos superfície alveolar, a pessoa sente falta de ar aos menores esforços.
+- Infecção dos alvéolos por bactérias, com febre e catarro.
+  > Infecção dos alvéolos é a pneumonia.
+- Acúmulo de muco no nariz.
+  > O enfisema atinge os alvéolos.
+- Aumento do número de alvéolos.
+  > Os alvéolos são destruídos, não multiplicados.
+
+## resp-029 | 2 | Hematose
+Q: Que características dos alvéolos favorecem a hematose?
+* Grande número, paredes finas e muitos capilares.
+  > Somados, os alvéolos têm uma área comparável à de uma quadra de tênis, com uma barreira finíssima entre o ar e o sangue.
+- Paredes grossas reforçadas por cartilagem, que evitam o colapso.
+  > Paredes grossas dificultariam a difusão dos gases.
+- Presença de músculos que bombeiam o ar.
+  > Os alvéolos não têm músculos.
+- Pouca irrigação sanguínea, para não perder calor.
+  > A irrigação abundante é essencial para as trocas.
+- Cílios que transportam o oxigênio até o sangue.
+  > O O~2~ passa por difusão simples. Os cílios ficam na traqueia e nos brônquios.
+
+## resp-030 | 2 | Equilíbrio ácido-base
+Q: O CO~2~ produzido pelas células torna o sangue mais ácido porque:
+- reage com o oxigênio formando ácido sulfúrico.
+  > Não há formação de ácido sulfúrico nesse processo.
+- destrói as hemácias, liberando ácidos.
+  > O CO~2~ não destrói as hemácias.
+* reage com a água formando ácido carbônico, que libera íons H^+^.
+  > CO~2~ + H~2~O forma H~2~CO~3~, que se dissocia em H^+^ e HCO~3~^-^. Mais H^+^ significa pH menor.
+- aumenta a quantidade de bicarbonato, que é um ácido forte.
+  > O bicarbonato não é ácido forte. A acidez vem dos íons H^+^.
+- diminui a temperatura do sangue.
+  > A acidez não depende da temperatura nesse caso.
+
+## resp-031 | 2 | Controle da respiração
+Q: Por que ficamos ofegantes durante um exercício intenso?
+- Porque os músculos produzem oxigênio em excesso, que precisa ser eliminado.
+  > Os músculos consomem oxigênio, não produzem.
+* Porque os músculos produzem mais CO~2~, que estimula o bulbo.
+  > O bulbo aumenta a frequência e a profundidade da respiração para eliminar o CO~2~ e repor o O~2~.
+- Porque o diafragma para de funcionar.
+  > Ele trabalha mais intensamente.
+- Porque o sangue fica mais básico com a perda de CO~2~ pelo suor.
+  > Com mais CO~2~, o sangue fica mais ácido.
+- Porque os pulmões encolhem.
+  > O volume pulmonar aumenta com a respiração mais profunda.
+
+## resp-032 | 2 | Vias aéreas
+Q: O engasgo ocorre quando:
+- o ar engolido entra no esôfago em vez de ir para a traqueia.
+  > Ar no esôfago pode causar arrotos, não engasgo.
+* alimento ou líquido entra nas vias aéreas porque a epiglote não fechou.
+  > A tosse que segue o engasgo é o reflexo tentando expulsar o material das vias aéreas.
+- o diafragma se contrai de forma repetida e involuntária.
+  > Contrações involuntárias do diafragma causam soluço.
+- os cílios da traqueia param de bater.
+  > Isso prejudica a limpeza das vias aéreas, mas não é a causa do engasgo.
+- a faringe se fecha completamente durante a deglutição.
+  > A faringe permanece aberta. O controle da passagem é feito pela epiglote.
+
+## resp-033 | 2 | Pulmões
+Q: Por que o pulmão esquerdo é menor que o direito?
+- Porque o fígado ocupa parte do lado esquerdo do tórax, empurrando o pulmão.
+  > O fígado fica do lado direito, no abdome.
+- Porque o lado esquerdo recebe menos sangue.
+  > O tamanho não tem relação com a quantidade de sangue.
+* Porque divide espaço com o coração, que fica deslocado para a esquerda.
+  > Por isso o pulmão esquerdo tem dois lobos e uma reentrância para encaixar o coração.
+- Porque tem mais lobos, e cada um deles é menor que os do pulmão direito.
+  > Ele tem menos lobos (dois), e não mais.
+- Porque só o pulmão direito realiza hematose.
+  > Os dois pulmões realizam hematose.
+
+## resp-034 | 2 | Hematose
+Q: Na hematose, o O~2~ passa do alvéolo para o sangue e o CO~2~ faz o caminho inverso. O que determina esse sentido?
+- O bombeamento ativo feito pelas células dos alvéolos, com gasto de energia.
+  > Os alvéolos não bombeiam gases.
+* A difusão simples, do mais concentrado para o menos concentrado.
+  > O ar alveolar tem mais O~2~ que o sangue venoso, e o sangue venoso tem mais CO~2~ que o ar alveolar.
+- A ação dos cílios da traqueia.
+  > Os cílios atuam na limpeza das vias aéreas.
+- O gasto de ATP pelas hemácias.
+  > A difusão simples não gasta energia.
+- A contração do diafragma sobre os capilares.
+  > O diafragma muda o volume do tórax, mas não empurra os gases através da parede alveolar.
+
+## resp-035 | 2 | Integração com a circulação
+Q: Que sangue chega aos capilares que envolvem os alvéolos, e por qual vaso ele chega?
+- Sangue rico em O~2~ e pobre em CO~2~, pela aorta.
+  > A aorta leva sangue oxigenado ao corpo, não aos pulmões.
+* Sangue pobre em O~2~ e rico em CO~2~, pela artéria pulmonar.
+  > O ventrículo direito envia o sangue venoso aos pulmões pela artéria pulmonar. Após a hematose, ele volta oxigenado ao coração.
+- Sangue rico em O~2~, pelas veias pulmonares.
+  > As veias pulmonares levam o sangue já oxigenado dos pulmões para o coração.
+- Sangue pobre em O~2~ e rico em CO~2~, pelas veias cavas.
+  > As veias cavas desembocam no átrio direito, e não nos pulmões.
+- Sangue misturado, pela veia porta.
+  > A veia porta leva sangue do intestino ao fígado.
+
+## resp-036 | 2 | Doenças
+Q: Durante uma crise de **asma**, o que acontece nas vias aéreas?
+- Os alvéolos são destruídos de forma permanente.
+  > Destruição permanente dos alvéolos é o enfisema.
+- Bactérias se multiplicam nos pulmões e produzem pus.
+  > A asma não é uma infecção.
+* Os brônquios e bronquíolos se estreitam e inflamam.
+  > Isso causa falta de ar e chiado no peito. A crise costuma ser desencadeada por poeira, ácaros, pólen, frio ou poluição.
+- A epiglote fica fechada por horas.
+  > A epiglote não participa da asma.
+- O diafragma é paralisado por toxinas.
+  > A crise não paralisa o diafragma.
+
+## resp-037 | 2 | Funções
+Q: Além das trocas gasosas, qual função também é desempenhada pelo sistema respiratório?
+- Produção de hemácias nos alvéolos.
+  > As hemácias são produzidas na medula óssea vermelha.
+- Digestão de proteínas.
+  > A digestão ocorre no sistema digestório.
+* Ajudar a regular o pH do sangue.
+  > Respirar mais rápido elimina CO~2~ e reduz a acidez. Respirar mais devagar faz o contrário.
+- Filtração do sangue para produzir urina.
+  > A filtração do sangue é feita pelos rins.
+- Produção de insulina.
+  > A insulina é produzida pelo pâncreas.
+
+## resp-038 | 3 | Altitude
+Q: Um time joga a 3.600 metros de altitude. No início, os jogadores sentem fadiga e respiram de forma acelerada. Se ficarem algumas semanas no local, que adaptação deve ocorrer?
+- A porcentagem de O~2~ do ar local aumenta e o cansaço passa.
+  > A composição do ar não muda. É o organismo que se adapta.
+- O diafragma aumenta de tamanho e passa a bombear mais ar.
+  > A aclimatação principal ocorre no sangue.
+* Aumento na produção de hemácias.
+  > A resposta imediata é respirar mais rápido. A adaptação em semanas é produzir mais hemácias.
+- Os pulmões ganham mais lobos.
+  > O número de lobos não muda.
+- O bulbo deixa de controlar a respiração.
+  > O bulbo continua controlando a respiração.
+
+## resp-039 | 3 | Monóxido de carbono
+Q: Vítimas resgatadas de um incêndio em local fechado desmaiam mesmo sem queimaduras. O ar chegava aos pulmões, mas os tecidos estavam sem oxigênio. Qual é a explicação?
+- A fumaça aumentou a porcentagem de O~2~ no sangue até um nível tóxico.
+  > O problema é a falta de O~2~ nos tecidos.
+* O monóxido de carbono ocupou a hemoglobina e bloqueou o transporte de O~2~.
+  > A hemoglobina bloqueada pelo CO não entrega oxigênio, mesmo com o ar chegando aos alvéolos. É uma asfixia química.
+- O calor da fumaça destruiu todos os alvéolos pulmonares.
+  > Sem queimaduras, a explicação mais provável é a intoxicação por CO.
+- O CO~2~ formou oxiemoglobina.
+  > Oxiemoglobina é a ligação normal com o O~2~.
+- A epiglote se fechou por causa da fumaça e bloqueou a passagem do ar.
+  > A epiglote não é a causa da falta de oxigênio nos tecidos.
+
+## resp-040 | 3 | Tabagismo
+Q: Um fumante há 20 anos tem pneumonias e bronquites frequentes, além de tosse constante com catarro. Qual é a explicação mais adequada?
+- O cigarro aumenta a produção de hemácias e engrossa o sangue.
+  > Isso não explica as infecções respiratórias repetidas.
+* O alcatrão destruiu os cílios, e o muco com microrganismos se acumula.
+  > Sem o transporte mucociliar, bactérias e vírus ficam retidos e as infecções se repetem. A tosse é a tentativa de eliminar o muco.
+- A nicotina fortaleceu os anéis cartilaginosos, que impedem a tosse.
+  > A cartilagem não é afetada dessa forma.
+- O fumo aumentou o número de alvéolos, que acumulam ar.
+  > O fumo destrói alvéolos.
+- O diafragma ficou paralisado pelo monóxido de carbono.
+  > O CO afeta a hemoglobina, não o diafragma.
+
+## resp-041 | 3 | Mecânica respiratória
+Q: Qual afirmação sobre a ventilação pulmonar está correta?
+- Na inspiração, a pressão nos pulmões fica maior que a atmosférica para forçar a entrada do ar.
+  > Errado: se a pressão interna fosse maior, o ar sairia.
+- Na expiração, o diafragma se contrai e desce.
+  > Na expiração em repouso, o diafragma relaxa e sobe.
+* Na inspiração, a caixa torácica aumenta de volume, a pressão interna cai abaixo da atmosférica e o ar entra.
+  > O ar sempre flui da região de maior pressão para a de menor pressão.
+- Os pulmões se contraem ativamente para expulsar o ar.
+  > Os pulmões não têm músculos próprios.
+- O volume da caixa torácica não muda entre inspiração e expiração.
+  > É justamente a variação de volume que altera a pressão.
+
+## resp-042 | 3 | Controle da respiração
+Q: Quando uma pessoa prende a respiração voluntariamente, chega um momento em que ela é forçada a respirar. Considere as alterações no sangue:
+I. Aumento de O~2~
+II. Diminuição de O~2~
+III. Aumento de CO~2~
+IV. Diminuição de CO~2~
+Quais alterações ocorrem e qual delas é o principal estímulo para o bulbo?
+- I e IV; o principal estímulo é o aumento de O~2~ no sangue.
+  > Sem respirar, o O~2~ diminui e o CO~2~ aumenta.
+* II e III; o principal estímulo é o aumento de CO~2~.
+  > As células continuam consumindo O~2~ e produzindo CO~2~. A acidez resultante faz o bulbo disparar a respiração involuntariamente.
+- II e IV; o principal estímulo é a queda de CO~2~ no sangue.
+  > O CO~2~ se acumula quando a pessoa não respira.
+- I e III; o principal estímulo é o aumento de O~2~ nos tecidos.
+  > O O~2~ não aumenta sem respirar.
+- II e III; o principal estímulo é a queda de O~2~ no sangue.
+  > As alterações estão certas, mas o principal estímulo do bulbo é o CO~2~ e a acidez. A queda de O~2~ é detectada por receptores como os da aorta, em situações mais extremas.
+
+## resp-043 | 3 | Mecânica respiratória
+Q: Num modelo de garrafa PET, balões dentro da garrafa representam os pulmões e uma borracha no fundo representa o diafragma. Ao puxar a borracha para baixo, os balões enchem. Esse movimento representa:
+- a expiração, porque o diafragma relaxa.
+  > Os balões enchendo indicam entrada de ar, ou seja, inspiração.
+* a inspiração: o volume aumenta, a pressão cai e o ar entra.
+  > Puxar a borracha imita o diafragma descendo. O volume da garrafa aumenta, a pressão cai e os balões se enchem.
+- a inspiração, porque a pressão dentro da garrafa aumenta.
+  > A pressão interna diminui. Se aumentasse, o ar sairia.
+- a hematose, porque o ar passa dos balões para o sangue.
+  > O modelo representa apenas a ventilação.
+- a tosse, porque os balões expulsam o ar com força.
+  > Os balões estão se enchendo, não se esvaziando.
+
+## resp-044 | 3 | Transporte de gases
+Q: Leia: "A maior parte do gás carbônico eliminado nos pulmões viaja no sangue ligada diretamente às hemácias." Qual é o erro da frase?
+- Nenhum, a frase está correta.
+  > A frase contém um erro sobre a forma predominante de transporte.
+- O gás carbônico não é eliminado pelos pulmões.
+  > É eliminado, sim, na hematose.
+* A maior parte do CO~2~ viaja no plasma como bicarbonato.
+  > A carboemoglobina é minoria. O bicarbonato no plasma é a forma principal.
+- O gás carbônico viaja ligado às plaquetas, e não às hemácias.
+  > As plaquetas não transportam gases.
+- O gás carbônico viaja dentro dos leucócitos, e não das hemácias.
+  > Os leucócitos fazem defesa.
+
+## resp-045 | 3 | Altitude
+Q: O doping sanguíneo, proibido no esporte, consiste em retirar sangue do atleta e reinjetá-lo antes da prova, aumentando o número de hemácias. Qual é o objetivo e qual é um risco dessa prática?
+- Objetivo: reduzir o CO~2~; risco: aumento do número de lobos pulmonares.
+  > O doping não muda o número de lobos.
+* Objetivo: levar mais O~2~ aos músculos; risco: sangue mais viscoso.
+  > Mais hemácias levam mais oxigênio aos músculos, mas o excesso deixa o sangue mais espesso, sobrecarregando o coração e os vasos.
+- Objetivo: aumentar as plaquetas; risco: hemorragia.
+  > O alvo do doping são as hemácias.
+- Objetivo: fortalecer o diafragma; risco: asma.
+  > O doping sanguíneo não age sobre o diafragma.
+- Objetivo: imitar a intoxicação por monóxido de carbono; risco: nenhum.
+  > O doping não tem relação com o CO e não é isento de riscos.
+
+## resp-046 | 3 | Equilíbrio ácido-base
+Q: Se uma pessoa respirar de forma muito rápida e profunda por alguns minutos (hiperventilação), o que tende a acontecer com o CO~2~ e com o pH do sangue?
+- O CO~2~ aumenta e o pH diminui.
+  > Isso ocorre ao prender a respiração, não ao hiperventilar.
+* O CO~2~ diminui e o pH aumenta.
+  > Ao eliminar CO~2~ em excesso, forma-se menos ácido carbônico e menos H^+^, e o pH sobe.
+- O CO~2~ diminui e o pH diminui.
+  > Menos CO~2~ significa menos acidez, logo pH maior.
+- O CO~2~ e o pH não se alteram.
+  > A ventilação influencia diretamente o CO~2~ do sangue.
+- O O~2~ do sangue vira CO~2~.
+  > O O~2~ não se transforma em CO~2~ no sangue.
+
+## resp-047 | 3 | Vias aéreas
+Q: Considere as afirmações:
+I. A faringe é comum aos sistemas respiratório e digestório.
+II. A laringe abriga a epiglote e as pregas vocais.
+III. Os brônquios não têm cartilagem, por isso podem se fechar na asma.
+Está correto o que se afirma em:
+- I, apenas.
+  > A afirmação II também está correta.
+* I e II, apenas.
+  > A III está errada: os brônquios têm cartilagem. Na asma, o estreitamento ocorre por contração muscular, inflamação e muco, principalmente nos bronquíolos.
+- II e III, apenas.
+  > A I está correta e a III está errada.
+- I e III, apenas.
+  > A III está errada e a II está correta.
+- I, II e III.
+  > A III está errada.
+
+## resp-048 | 3 | Mecânica respiratória
+Q: Qual é a ordem correta dos eventos de uma inspiração?
+- Ar entra, pressão interna cai, diafragma e intercostais contraem, bulbo envia impulso.
+  > A ordem está invertida. O comando nervoso vem primeiro.
+* Bulbo envia impulso, diafragma contrai, volume aumenta, pressão cai, ar entra.
+  > Cada etapa causa a seguinte: o comando nervoso gera a contração, que aumenta o volume e reduz a pressão.
+- Diafragma relaxa, volume diminui, pressão sobe, ar entra.
+  > Essa sequência descreve a expiração, quando o ar sai.
+- Pressão interna sobe, diafragma contrai, ar entra, bulbo para.
+  > Pressão interna maior expulsaria o ar.
+- Pulmões se contraem, volume torácico aumenta, pressão cai, ar entra.
+  > Os pulmões não se contraem sozinhos.
+
+## resp-049 | 3 | Doenças
+Q: Após limpar um quarto empoeirado, uma jovem sente aperto no peito, chiado e falta de ar. Ela não tem febre. Qual é a hipótese mais provável e o tratamento mais coerente?
+- Pneumonia bacteriana causada pela poeira; antibiótico por sete dias.
+  > Sem febre e com início logo após a poeira, a infecção é menos provável.
+- Enfisema provocado pela poeira; transplante pulmonar.
+  > O enfisema é crônico e progressivo, não surge numa crise isolada.
+* Crise de asma; broncodilatador e anti-inflamatório.
+  > A poeira é um alérgeno comum. A crise estreita os brônquios e bronquíolos, e o broncodilatador reabre a passagem do ar.
+- Intoxicação por monóxido de carbono; oxigênio.
+  > Não há fonte de queima no relato.
+- Engasgo; manobra para desobstruir a traqueia.
+  > Não houve ingestão de alimento.
+
+## resp-050 | 3 | Controle da respiração
+Q: Na intoxicação por monóxido de carbono, a vítima muitas vezes não sente falta de ar antes de desmaiar. Qual explicação é coerente com o controle da respiração?
+- O CO aumenta muito o CO~2~ do sangue e desliga o bulbo.
+  > O CO não eleva o CO~2~. E o aumento de CO~2~ estimularia a respiração.
+* O bulbo responde ao CO~2~ e à acidez, que não aumentam na intoxicação por CO.
+  > O O~2~ continua chegando aos alvéolos e o CO~2~ é eliminado normalmente. O problema é o O~2~ não ser entregue pela hemoglobina bloqueada.
+- O CO paralisa os pulmões, que deixam de enviar sinais.
+  > Os pulmões não enviam o sinal principal da necessidade de respirar.
+- O CO destrói os receptores da traqueia que detectam a falta de ar.
+  > Isso não explica a ausência de falta de ar.
+- O CO aumenta a produção de hemácias, compensando a falta de oxigênio.
+  > O CO não estimula imediatamente a produção de hemácias.
