@@ -20,6 +20,7 @@ ASSUNTOS = [
     {"id": "vermes", "nome": "Doenças causadas por vermes", "arquivo": "vermes.txt"},
     {"id": "resp", "nome": "Sistema respiratório", "arquivo": "resp.txt"},
     {"id": "cardio", "nome": "Sistema cardiovascular", "arquivo": "cardio.txt"},
+    {"id": "org", "nome": "Organelas citoplasmáticas", "arquivo": "org.txt"},
 ]
 # Figuras (img/<nome>.svg) com o texto alternativo lido por leitores de tela.
 FIGURAS = {
@@ -30,6 +31,9 @@ FIGURAS = {
     "ciclo-ascaris": "Ciclo do Ascaris lumbricoides em seis etapas: 1 ovos nas fezes, 2 ovos no solo, na água e nos alimentos, 3 pessoa ingere os ovos e as larvas saem no intestino, 4 larvas vão pelo sangue ao fígado, coração e pulmões, 5 larvas sobem pela traqueia e são engolidas, 6 vermes adultos no intestino delgado.",
     "ciclo-schistosoma": "Ciclo do Schistosoma mansoni em seis etapas: 1 vermes adultos nas veias do sistema porta, 2 ovos nas fezes, 3 ovos na água doce liberam larvas, 4 larvas penetram no caramujo Biomphalaria, 5 caramujo libera cercárias na água, 6 cercárias penetram na pele humana.",
     "ciclo-tenia": "Ciclo da Taenia solium: 1 tênia adulta no intestino humano (teníase), 2 ovos nas fezes; de um lado, 3 porco ingere os ovos, 4 cisticercos na carne do porco, 5 pessoa come a carne crua ou malcozida, voltando a 1; do outro, 6 pessoa ingere ovos em água ou alimentos, 7 cisticercos em músculos e cérebro (cisticercose).",
+    "celula-animal": "Esquema de célula animal com estruturas numeradas: 1 núcleo, 2 retículo com ribossomos, 3 retículo em tubos sem ribossomos, 4 pilha de sacos achatados com vesículas, 5 organela alongada com dobras internas, 6 bolsa com grânulos, 7 bolsa com cristal central, 8 par de cilindros perpendiculares, 9 grânulos em fila, 10 membrana externa.",
+    "celula-vegetal": "Esquema de célula vegetal com estruturas numeradas: 1 camada externa espessa, 2 grande bolsa central, 3 organelas verdes com pilhas internas, 4 organela alongada com dobras, 5 núcleo junto à borda, 6 membrana logo abaixo da camada externa.",
+    "mito-cloro": "Duas organelas. A: duas membranas, com a interna formando dobras (2) e o espaço interno (3), além de um anel de DNA. B: duas membranas (4), pilhas de bolsas achatadas (5), fluido interno (6) e um anel de DNA.",
     "circulacao": "Esquema da circulação dupla: coração com quatro cavidades numeradas de 1 a 4, pulmões, tecidos do corpo e quatro vasos numerados de 5 a 8, com setas indicando o sentido do sangue.",
 }
 

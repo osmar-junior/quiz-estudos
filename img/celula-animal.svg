@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" class="fig fig-celula-animal" role="img">
+  <style>
+    .fig .citop { fill: var(--fig-citop, #FBF8F2); stroke: var(--fig-linha, #1C1838); stroke-width: 3; }
+    .fig .nucleo { fill: var(--fig-nucleo, #E3DDF6); stroke: var(--fig-linha, #1C1838); stroke-width: 2.2; }
+    .fig .nucleolo { fill: var(--fig-nucleolo, #A99AD8); }
+    .fig .ret { fill: none; stroke: var(--fig-ret, #B9A7E0); stroke-width: 8; stroke-linecap: round; }
+    .fig .retb { fill: none; stroke: var(--fig-ret-borda, #6E5BA8); stroke-width: 10.5; stroke-linecap: round; }
+    .fig .rib { fill: var(--fig-linha, #1C1838); }
+    .fig .golgi { fill: none; stroke: var(--fig-golgi, #F2C47F); stroke-width: 8; stroke-linecap: round; }
+    .fig .golgib { fill: none; stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 10.5; stroke-linecap: round; }
+    .fig .vesic { fill: var(--fig-golgi, #F2C47F); stroke: var(--fig-golgi-borda, #A8731F); stroke-width: 1.6; }
+    .fig .mito { fill: var(--fig-mito, #F4BFA8); stroke: var(--fig-mito-borda, #B0553A); stroke-width: 2; }
+    .fig .crista { fill: none; stroke: var(--fig-mito-borda, #B0553A); stroke-width: 1.8; }
+    .fig .liso { fill: var(--fig-liso, #D8C3F2); stroke: var(--fig-liso-borda, #7A54B8); stroke-width: 2; }
+    .fig .perox { fill: var(--fig-perox, #CFE8D7); stroke: var(--fig-perox-borda, #3E8A5C); stroke-width: 2; }
+    .fig .cristal { fill: var(--fig-perox-borda, #3E8A5C); }
+    .fig .centr { fill: var(--fig-centr, #DCE7F7); stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .guia { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Membrana plasmática e citoplasma -->
+  <ellipse class="citop" cx="240" cy="200" rx="222" ry="180"/>
+
+  <!-- Núcleo -->
+  <circle class="nucleo" cx="150" cy="200" r="60"/>
+  <circle class="nucleolo" cx="160" cy="194" r="17"/>
+
+  <!-- Retículo rugoso: cisternas em arco ao redor do núcleo, com ribossomos -->
+  <path class="retb" d="M213 152 A78 78 0 0 1 213 248 M226 140 A94 94 0 0 1 226 260 M238 128 A110 110 0 0 1 238 272"/>
+  <path class="ret" d="M213 152 A78 78 0 0 1 213 248 M226 140 A94 94 0 0 1 226 260 M238 128 A110 110 0 0 1 238 272"/>
+  <g class="rib">
+    <circle cx="220" cy="160" r="2.6"/><circle cx="227" cy="178" r="2.6"/><circle cx="230" cy="200" r="2.6"/><circle cx="227" cy="222" r="2.6"/><circle cx="220" cy="240" r="2.6"/>
+    <circle cx="235" cy="150" r="2.6"/><circle cx="243" cy="172" r="2.6"/><circle cx="246" cy="200" r="2.6"/><circle cx="243" cy="228" r="2.6"/><circle cx="235" cy="250" r="2.6"/>
+    <circle cx="248" cy="138" r="2.6"/><circle cx="258" cy="166" r="2.6"/><circle cx="262" cy="200" r="2.6"/><circle cx="258" cy="234" r="2.6"/><circle cx="248" cy="262" r="2.6"/>
+  </g>
+
+  <!-- Retículo liso: tubos sem ribossomos -->
+  <path class="retb" d="M180 312 Q205 296 230 314 Q255 332 280 312 M196 336 Q222 322 248 338"/>
+  <path class="ret" d="M180 312 Q205 296 230 314 Q255 332 280 312 M196 336 Q222 322 248 338"/>
+
+  <!-- Complexo de Golgi: pilha de sacos achatados e vesículas -->
+  <path class="golgib" d="M318 70 Q350 58 382 70 M312 86 Q350 72 388 86 M310 102 Q350 88 390 102 M314 118 Q350 104 386 118"/>
+  <path class="golgi" d="M318 70 Q350 58 382 70 M312 86 Q350 72 388 86 M310 102 Q350 88 390 102 M314 118 Q350 104 386 118"/>
+  <circle class="vesic" cx="400" cy="80" r="6"/><circle class="vesic" cx="404" cy="104" r="5"/><circle class="vesic" cx="352" cy="136" r="6"/>
+
+  <!-- Mitocôndrias -->
+  <ellipse class="mito" cx="372" cy="200" rx="40" ry="18" transform="rotate(-20 372 200)"/>
+  <path class="crista" d="M346 214 l4 -18 M358 212 l4 -22 M370 208 l4 -22 M382 204 l4 -20 M394 198 l3 -14" />
+  <ellipse class="mito" cx="122" cy="300" rx="34" ry="15" transform="rotate(15 122 300)"/>
+  <path class="crista" d="M102 290 l-3 16 M114 293 l-3 18 M126 297 l-3 18 M138 300 l-3 14"/>
+
+  <!-- Lisossomo -->
+  <circle class="liso" cx="330" cy="290" r="17"/>
+  <circle class="rib" cx="324" cy="286" r="2"/><circle class="rib" cx="334" cy="294" r="2"/><circle class="rib" cx="336" cy="283" r="2"/>
+  <!-- Peroxissomo (com cristal no centro) -->
+  <circle class="perox" cx="392" cy="270" r="15"/>
+  <rect class="cristal" x="386" y="264" width="12" height="12" rx="2"/>
+
+  <!-- Centríolos -->
+  <g transform="translate(232 70)">
+    <rect class="centr" x="-16" y="-5" width="32" height="11" rx="3"/>
+    <rect class="centr" x="20" y="-16" width="11" height="32" rx="3"/>
+    <line class="guia" x1="-10" y1="0.5" x2="10" y2="0.5" style="stroke-width:1"/>
+  </g>
+
+  <!-- Ribossomos livres e polissomo -->
+  <g class="rib">
+    <circle cx="300" cy="244" r="3"/><circle cx="292" cy="160" r="3"/><circle cx="420" cy="160" r="3"/><circle cx="60" cy="150" r="3"/>
+    <circle cx="280" cy="370" r="3"/><circle cx="160" cy="80" r="3"/>
+    <circle cx="74" cy="236" r="3"/><circle cx="82" cy="244" r="3"/><circle cx="90" cy="250" r="3"/><circle cx="99" cy="254" r="3"/>
+  </g>
+
+  <!-- Numeração -->
+  <g class="num"><circle cx="124" cy="226" r="14"/><text x="124" y="226">1</text></g>
+  <line class="guia" x1="262" y1="252" x2="284" y2="270"/>
+  <g class="num"><circle cx="294" cy="278" r="14"/><text x="294" y="278">2</text></g>
+  <line class="guia" x1="280" y1="314" x2="296" y2="326"/>
+  <g class="num"><circle cx="306" cy="334" r="14"/><text x="306" y="334">3</text></g>
+  <line class="guia" x1="312" y1="94" x2="290" y2="104"/>
+  <g class="num"><circle cx="278" cy="110" r="14"/><text x="278" y="110">4</text></g>
+  <line class="guia" x1="394" y1="186" x2="414" y2="176"/>
+  <g class="num"><circle cx="426" cy="170" r="14"/><text x="426" y="170">5</text></g>
+  <line class="guia" x1="330" y1="273" x2="330" y2="256"/>
+  <g class="num"><circle cx="330" cy="244" r="13"/><text x="330" y="244">6</text></g>
+  <line class="guia" x1="404" y1="280" x2="416" y2="292"/>
+  <g class="num"><circle cx="426" cy="302" r="14"/><text x="426" y="302">7</text></g>
+  <line class="guia" x1="232" y1="58" x2="232" y2="44"/>
+  <g class="num"><circle cx="232" cy="32" r="14"/><text x="232" y="32">8</text></g>
+  <line class="guia" x1="74" y1="228" x2="60" y2="216"/>
+  <g class="num"><circle cx="50" cy="206" r="13"/><text x="50" y="206">9</text></g>
+  <line class="guia" x1="96" y1="58" x2="82" y2="44"/>
+  <g class="num"><circle cx="72" cy="36" r="14"/><text x="72" y="36">10</text></g>
+</svg>

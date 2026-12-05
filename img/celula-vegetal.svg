@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" class="fig fig-celula-vegetal" role="img">
+  <style>
+    .fig .parede { fill: var(--fig-parede, #CFE3B6); stroke: var(--fig-parede-borda, #5E8A3A); stroke-width: 2; }
+    .fig .citop { fill: var(--fig-citop, #FBF8F2); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .vac { fill: var(--fig-vac, #DCEBFA); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .nucleo { fill: var(--fig-nucleo, #E3DDF6); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .nucleolo { fill: var(--fig-nucleolo, #A99AD8); }
+    .fig .cloro { fill: var(--fig-cloro, #A9D98F); stroke: var(--fig-cloro-borda, #3E7A2E); stroke-width: 2; }
+    .fig .grana { stroke: var(--fig-cloro-borda, #3E7A2E); stroke-width: 2.4; }
+    .fig .mito { fill: var(--fig-mito, #F4BFA8); stroke: var(--fig-mito-borda, #B0553A); stroke-width: 2; }
+    .fig .crista { fill: none; stroke: var(--fig-mito-borda, #B0553A); stroke-width: 1.6; }
+    .fig .guia { stroke: var(--fig-linha, #1C1838); stroke-width: 1.6; }
+    .fig .num circle { fill: var(--fig-num-fundo, #FFFFFF); stroke: var(--fig-linha, #1C1838); stroke-width: 2; }
+    .fig .num text { fill: var(--fig-linha, #1C1838); font: 700 15px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Parede celular (externa) e membrana plasmática com citoplasma -->
+  <rect class="parede" x="18" y="18" width="444" height="324" rx="16"/>
+  <rect class="citop" x="32" y="32" width="416" height="296" rx="10"/>
+
+  <!-- Vacúolo central -->
+  <rect class="vac" x="132" y="70" width="248" height="214" rx="62"/>
+
+  <!-- Núcleo deslocado para a borda -->
+  <circle class="nucleo" cx="86" cy="104" r="34"/>
+  <circle class="nucleolo" cx="92" cy="100" r="10"/>
+
+  <!-- Cloroplastos com grana -->
+  <g>
+    <ellipse class="cloro" cx="92" cy="246" rx="32" ry="15"/>
+    <path class="grana" d="M74 242 v8 M82 240 v12 M92 240 v12 M102 240 v12 M110 242 v8"/>
+    <ellipse class="cloro" cx="210" cy="306" rx="32" ry="14"/>
+    <path class="grana" d="M192 302 v8 M200 300 v12 M210 300 v12 M220 300 v12 M228 302 v8"/>
+    <ellipse class="cloro" cx="320" cy="306" rx="32" ry="14"/>
+    <path class="grana" d="M302 302 v8 M310 300 v12 M320 300 v12 M330 300 v12 M338 302 v8"/>
+    <ellipse class="cloro" cx="414" cy="190" rx="15" ry="32"/>
+    <path class="grana" d="M410 172 h8 M408 180 h12 M408 190 h12 M408 200 h12 M410 208 h8"/>
+    <ellipse class="cloro" cx="300" cy="50" rx="32" ry="12"/>
+    <path class="grana" d="M284 46 v8 M292 44 v12 M300 44 v12 M308 44 v12 M316 46 v8"/>
+  </g>
+
+  <!-- Mitocôndrias -->
+  <ellipse class="mito" cx="64" cy="180" rx="16" ry="26"/>
+  <path class="crista" d="M54 168 h14 M60 178 h14 M54 188 h14 M60 196 h10"/>
+  <ellipse class="mito" cx="412" cy="100" rx="22" ry="12"/>
+  <path class="crista" d="M398 94 v10 M406 96 v12 M414 94 v12 M422 96 v10"/>
+
+  <!-- Numeração -->
+  <line class="guia" x1="24" y1="330" x2="12" y2="346"/>
+  <g class="num"><circle cx="24" cy="342" r="13"/><text x="24" y="342">1</text></g>
+  <g class="num"><circle cx="256" cy="178" r="15"/><text x="256" y="178">2</text></g>
+  <line class="guia" x1="112" y1="258" x2="124" y2="272"/>
+  <g class="num"><circle cx="132" cy="282" r="13"/><text x="132" y="282">3</text></g>
+  <line class="guia" x1="64" y1="206" x2="64" y2="214"/>
+  <g class="num"><circle cx="64" cy="224" r="12"/><text x="64" y="224">4</text></g>
+  <g class="num"><circle cx="78" cy="118" r="12"/><text x="78" y="118">5</text></g>
+  <line class="guia" x1="448" y1="300" x2="456" y2="300"/>
+  <g class="num"><circle cx="440" cy="300" r="12"/><text x="440" y="300">6</text></g>
+</svg>

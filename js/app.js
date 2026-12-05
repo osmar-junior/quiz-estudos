@@ -189,8 +189,8 @@ function renderInicio() {
     <aside class="lateral">
       <div class="barra-misto">
         <button class="misto" data-acao="novo-teste" data-escopo="misto">
-          <span class="trio" aria-hidden="true"><i style="background:var(--vermes)"></i><i style="background:var(--resp)"></i><i style="background:var(--cardio)"></i></span>
-          <span><strong>Teste misturado</strong><small>${TAMANHO_TESTE} questões dos três assuntos${erros ? `, começando pelos seus ${erros} erro${erros === 1 ? "" : "s"}` : ""}</small></span>
+          <span class="trio" aria-hidden="true">${S.assuntos.map((a) => `<i style="background:var(--${a.id})"></i>`).join("")}</span>
+          <span><strong>Teste misturado</strong><small>${TAMANHO_TESTE} questões de todos os assuntos${erros ? `, começando pelos seus ${erros} erro${erros === 1 ? "" : "s"}` : ""}</small></span>
           <span class="seta"><span class="so-desk">Começar teste</span>${ICON.seta}</span>
         </button>
       </div>

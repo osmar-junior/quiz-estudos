@@ -1,0 +1,815 @@
+#! Organelas citoplasmáticas: 50 questões (15 básicas, 22 intermediárias, 13 avançadas)
+
+## org-001 | 1 | Ribossomos
+Q: Qual estrutura celular realiza a **síntese de proteínas**?
+- Lisossomo.
+  > O lisossomo faz a digestão intracelular.
+- Mitocôndria.
+  > A mitocôndria realiza a respiração celular e produz ATP.
+* Ribossomo.
+  > O ribossomo, formado por RNA ribossômico e proteínas, une os aminoácidos seguindo o RNA mensageiro.
+- Complexo de Golgi.
+  > O Golgi modifica e empacota proteínas já produzidas, mas não as sintetiza.
+- Peroxissomo.
+  > O peroxissomo degrada a água oxigenada e oxida ácidos graxos.
+
+## org-002 | 1 | Mitocôndria
+Q: Qual organela realiza a **respiração celular aeróbia**, produzindo a maior parte do ATP?
+- Cloroplasto.
+  > O cloroplasto faz fotossíntese.
+* Mitocôndria.
+  > Na mitocôndria, a glicose é degradada com uso de oxigênio, gerando grande quantidade de ATP.
+- Ribossomo.
+  > O ribossomo sintetiza proteínas.
+- Centríolo.
+  > O centríolo organiza o fuso de divisão e forma cílios e flagelos.
+- Retículo liso.
+  > O REL sintetiza lipídios e participa da desintoxicação.
+
+## org-003 | 1 | Cloroplasto
+Q: Em qual organela ocorre a **fotossíntese**?
+- Leucoplasto.
+  > O leucoplasto é incolor e armazena amido. Não faz fotossíntese.
+- Mitocôndria.
+  > A mitocôndria faz respiração celular.
+- Vacúolo.
+  > O vacúolo armazena água, sais e pigmentos.
+- Peroxissomo.
+  > O peroxissomo atua na desintoxicação oxidativa.
+* Cloroplasto.
+  > O cloroplasto tem clorofila e converte energia luminosa em energia química (glicose).
+
+## org-004 | 1 | Lisossomos
+Q: Qual organela é responsável pela **digestão intracelular**?
+- Peroxissomo.
+  > O peroxissomo decompõe água oxigenada, mas não faz a digestão geral.
+* Lisossomo.
+  > O lisossomo contém enzimas digestivas (hidrolases) que funcionam em meio ácido.
+- Ribossomo.
+  > O ribossomo produz proteínas.
+- Centríolo.
+  > O centríolo atua na divisão celular e na formação de cílios e flagelos.
+- Cloroplasto.
+  > O cloroplasto faz fotossíntese.
+
+## org-005 | 1 | Retículo endoplasmático
+Q: O que diferencia o retículo endoplasmático **rugoso** do **liso**?
+* A presença de ribossomos aderidos à sua membrana.
+  > Os ribossomos dão o aspecto granuloso ao RER. O REL não tem ribossomos.
+- A presença de clorofila no seu interior.
+  > A clorofila fica nos cloroplastos.
+- A presença de DNA próprio e circular.
+  > DNA próprio existe nas mitocôndrias e nos cloroplastos.
+- A presença de uma parede de celulose.
+  > A parede de celulose envolve a célula vegetal, não o retículo.
+- A presença de enzimas que quebram a água oxigenada.
+  > A catalase fica nos peroxissomos.
+
+## org-006 | 1 | Retículo endoplasmático
+Q: Qual é uma função do **retículo endoplasmático liso** (REL)?
+- Síntese de proteínas de exportação.
+  > Essa é a função do RER, que tem ribossomos.
+* Síntese de lipídios.
+  > O REL produz fosfolipídios, colesterol e esteroides, além de participar da desintoxicação.
+- Realização da fotossíntese nas folhas.
+  > A fotossíntese ocorre nos cloroplastos.
+- Formação do fuso de divisão.
+  > O fuso é formado por microtúbulos.
+- Digestão de bactérias englobadas pela célula.
+  > A digestão intracelular é feita pelos lisossomos.
+
+## org-007 | 1 | Complexo de Golgi
+Q: Qual é a principal função do **complexo de Golgi**?
+- Produzir ATP a partir da glicose e do oxigênio.
+  > Essa é a função da mitocôndria.
+- Sintetizar proteínas a partir do RNA.
+  > A síntese de proteínas é feita pelos ribossomos.
+* Modificar, empacotar e secretar substâncias.
+  > O Golgi recebe proteínas do RER, adiciona açúcares, empacota tudo em vesículas e envia para fora da célula ou para os lisossomos.
+- Armazenar água e manter o turgor.
+  > Essa é a função do vacúolo de suco celular nas plantas.
+- Decompor a água oxigenada.
+  > Essa é a função da catalase dos peroxissomos.
+
+## org-008 | 1 | Peroxissomos
+Q: A enzima **catalase**, que decompõe a água oxigenada (H~2~O~2~) em água e oxigênio, é característica de qual organela?
+- Lisossomo.
+  > Lisossomos têm hidrolases ácidas, que digerem macromoléculas.
+- Ribossomo.
+  > Ribossomos não armazenam enzimas. Eles sintetizam proteínas.
+- Complexo de Golgi.
+  > O Golgi modifica e empacota substâncias.
+* Peroxissomo.
+  > A catalase neutraliza a água oxigenada, um subproduto tóxico do metabolismo.
+- Centríolo.
+  > O centríolo é formado por microtúbulos e não armazena enzimas.
+
+## org-009 | 1 | Centríolos
+Q: Qual é a estrutura de um **centríolo**?
+- Uma bolsa membranosa cheia de enzimas.
+  > Isso descreve lisossomos e peroxissomos.
+- Duas membranas, sendo a interna cheia de dobras.
+  > Isso descreve a mitocôndria.
+* Nove trincas de microtúbulos em forma de cilindro.
+  > Cada centríolo é um cilindro com 9 trincas de microtúbulos. Os dois centríolos ficam perpendiculares.
+- Pilhas de bolsas achatadas com clorofila.
+  > Isso descreve os tilacoides do cloroplasto.
+- Grânulos de RNA e proteínas.
+  > Isso descreve os ribossomos.
+
+## org-010 | 1 | Vacúolos
+Q: Qual é a função do **vacúolo contrátil** dos protozoários de água doce?
+* Eliminar o excesso de água que entra na célula.
+  > A água doce é hipotônica em relação ao protozoário. A água entra por osmose, e o vacúolo a expulsa, evitando que a célula estoure.
+- Digerir os alimentos englobados.
+  > A digestão ocorre nos vacúolos digestivos, formados com os lisossomos.
+- Produzir energia para o movimento.
+  > Quem produz ATP é a mitocôndria.
+- Armazenar pigmentos que dão cor à célula.
+  > Pigmentos ficam no vacúolo de suco celular das plantas.
+- Fazer a fotossíntese quando há luz suficiente.
+  > Fotossíntese ocorre em cloroplastos.
+
+## org-011 | 1 | Procariontes e eucariontes
+Q: Qual estrutura está presente tanto em bactérias quanto em células eucarióticas?
+- Mitocôndria.
+  > Bactérias não têm mitocôndrias.
+- Complexo de Golgi.
+  > Bactérias não têm organelas membranosas.
+* Ribossomo.
+  > Por não ter membrana, o ribossomo existe em todos os seres vivos, inclusive nas bactérias.
+- Retículo endoplasmático.
+  > O retículo é uma organela membranosa, ausente em bactérias.
+- Lisossomo.
+  > O lisossomo é membranoso e exclusivo de eucariontes.
+
+## org-012 | 1 | Citoesqueleto
+Q: O citoesqueleto é formado por quais tipos de filamentos proteicos?
+- Celulose, quitina e queratina, todas fibrosas.
+  > Celulose forma a parede vegetal, e quitina, o exoesqueleto de artrópodes e a parede dos fungos.
+* Microfilamentos, microtúbulos e filamentos intermediários.
+  > Os três formam uma malha que sustenta a célula, ancora organelas e permite movimentos.
+- Ribossomos, centríolos e lisossomos do citoplasma.
+  > Essas são estruturas celulares distintas do citoesqueleto.
+- DNA, RNA e proteínas em forma de fios.
+  > Essas são moléculas, não os filamentos do citoesqueleto.
+- Cristas, tilacoides e cisternas.
+  > Essas são estruturas membranosas de organelas.
+
+## org-013 | 1 | Complexo de Golgi
+Q: O **acrossomo**, vesícula na cabeça do espermatozoide com enzimas que permitem penetrar no ovócito, é formado a partir:
+- das mitocôndrias da peça intermediária.
+  > As mitocôndrias do espermatozoide ficam na peça intermediária, fornecendo energia ao flagelo.
+- do centríolo.
+  > O centríolo origina a base do flagelo.
+* do complexo de Golgi.
+  > O Golgi empacota as enzimas digestivas que formam o acrossomo.
+- do núcleo.
+  > O núcleo guarda o material genético.
+- dos peroxissomos do citoplasma.
+  > O peroxissomo não participa da formação do acrossomo.
+
+## org-014 | 1 | Plastos
+Q: Os **leucoplastos** são plastos:
+- verdes, que realizam fotossíntese.
+  > Esses são os cloroplastos.
+- vermelhos ou amarelos, que dão cor a frutos e flores.
+  > Esses são os cromoplastos.
+* incolores, que armazenam amido.
+  > Os leucoplastos guardam reserva de amido, por exemplo na batata.
+- que digerem partículas englobadas.
+  > Digestão intracelular é papel dos lisossomos.
+- presentes apenas em células animais.
+  > Plastos são exclusivos de plantas e algas.
+
+## org-015 | 1 | Vacúolos
+Q: As **antocianinas**, pigmentos que dão cor roxa, azul ou vermelha a muitas flores, ficam armazenadas:
+- nos cloroplastos das pétalas.
+  > Os cloroplastos têm clorofila, que é verde.
+- nos ribossomos.
+  > Ribossomos sintetizam proteínas.
+- nas mitocôndrias.
+  > Mitocôndrias fazem respiração celular.
+* no vacúolo de suco celular.
+  > As antocianinas são pigmentos solúveis em água, dissolvidos no vacúolo.
+- na parede celular de celulose.
+  > A parede é formada principalmente por celulose.
+
+## org-016 | 2 | Ribossomos
+Q: Qual é a diferença entre as proteínas produzidas por ribossomos **livres** no citosol e por ribossomos **aderidos ao RER**?
+- Os livres produzem só enzimas, e os aderidos, só hormônios.
+  > A divisão não se dá por tipo químico, e sim pelo destino da proteína.
+* Os livres fazem proteínas de uso interno; os do RER, de exportação.
+  > Proteínas feitas no RER seguem para o Golgi e daí para fora da célula, para a membrana ou para os lisossomos.
+- Os livres produzem lipídios, e os aderidos ao RER, proteínas.
+  > Ribossomos não produzem lipídios.
+- Não há diferença: os dois produzem as mesmas proteínas.
+  > O local de síntese define o destino da proteína.
+- Os livres só existem em bactérias, e os aderidos, em eucariontes.
+  > Eucariontes também têm ribossomos livres.
+
+## org-017 | 2 | Ribossomos
+Q: O que é um **polirribossomo** (polissomo)?
+- Um ribossomo com várias subunidades maiores.
+  > Cada ribossomo tem só uma subunidade maior e uma menor.
+- Um conjunto de ribossomos dentro de uma vesícula.
+  > Ribossomos não ficam dentro de vesículas.
+* Vários ribossomos lendo ao mesmo tempo o mesmo RNA mensageiro.
+  > Assim, a célula produz várias cópias da mesma proteína simultaneamente.
+- Um ribossomo que produz vários tipos de proteína ao mesmo tempo.
+  > Cada ribossomo segue um RNA mensageiro por vez.
+- Um aglomerado de ribossomos dentro da mitocôndria.
+  > A mitocôndria tem ribossomos próprios, mas polissomo não é isso.
+
+## org-018 | 2 | Citoesqueleto
+Q: Os **microtúbulos**, formados pela proteína tubulina, participam de qual conjunto de estruturas?
+* Fuso de divisão, centríolos, cílios e flagelos.
+  > Os microtúbulos são cilindros ocos que organizam a separação dos cromossomos e o movimento de cílios e flagelos.
+- Parede celular, lamela média e vacúolo central.
+  > Essas estruturas não são formadas por microtúbulos.
+- Cristas mitocondriais e tilacoides.
+  > São dobras e bolsas de membrana, não microtúbulos.
+- Ribossomos, nucléolo e cromossomos.
+  > São formados por RNA, DNA e proteínas, não por tubulina.
+- Pseudópodes e anel de estrangulamento da citocinese.
+  > Esses dependem principalmente de microfilamentos de actina.
+
+## org-019 | 2 | Citoesqueleto
+Q: Os **microfilamentos de actina** estão diretamente envolvidos em qual processo?
+- Formação dos cílios e flagelos.
+  > Cílios e flagelos são formados por microtúbulos.
+* Formação de pseudópodes e ciclose.
+  > A actina permite a emissão de pseudópodes (como na ameba) e o movimento do citoplasma das células vegetais.
+- Produção de ATP na matriz.
+  > Isso ocorre na mitocôndria.
+- Organização dos centríolos em trincas.
+  > Os centríolos são formados por microtúbulos.
+- Síntese de lipídios na célula.
+  > Lipídios são sintetizados no REL.
+
+## org-020 | 2 | Lisossomos
+Q: Qual é a diferença entre **heterofagia** e **autofagia**?
+- Na heterofagia a célula digere a si mesma; na autofagia, material externo.
+  > Os conceitos estão invertidos.
+* Heterofagia digere material externo; autofagia, partes da própria célula.
+  > A heterofagia digere o que foi englobado por fagocitose ou pinocitose. A autofagia recicla organelas velhas.
+- As duas são feitas pelos peroxissomos.
+  > As duas são feitas pelos lisossomos.
+- A heterofagia ocorre só em plantas, e a autofagia, só em células animais.
+  > Os dois processos não se dividem por grupo de seres vivos.
+- A heterofagia produz ATP; a autofagia consome ATP.
+  > Os dois são processos de digestão, não de produção de energia.
+
+## org-021 | 2 | Lisossomos
+Q: Sobre as enzimas dos lisossomos, é correto afirmar:
+- São fabricadas pelo próprio lisossomo e funcionam em meio básico.
+  > O lisossomo não fabrica proteínas, e seu interior é ácido.
+- São fabricadas no REL e funcionam em meio neutro.
+  > O REL não sintetiza proteínas.
+* São fabricadas no RER, empacotadas no Golgi e funcionam em meio ácido.
+  > As hidrolases seguem a via de secreção e são liberadas do Golgi já dentro dos lisossomos primários.
+- São fabricadas nas mitocôndrias e funcionam fora da célula.
+  > As enzimas lisossômicas atuam dentro do lisossomo.
+- São produzidas pelos peroxissomos e quebram a água oxigenada.
+  > Quem quebra a água oxigenada é a catalase dos peroxissomos.
+
+## org-022 | 2 | Lisossomos
+Q: Como se forma o **vacúolo digestivo** (lisossomo secundário)?
+- Pela divisão de um lisossomo primário em dois lisossomos menores.
+  > O lisossomo secundário surge de uma fusão, não de uma divisão.
+- Pela fusão de duas mitocôndrias.
+  > Mitocôndrias não participam desse processo.
+* Pela fusão do lisossomo primário com a vesícula do material englobado.
+  > As enzimas do lisossomo passam a agir sobre o conteúdo da vesícula, digerindo-o.
+- Pelo brotamento direto do retículo liso.
+  > Lisossomos primários brotam do Golgi.
+- Pela entrada de um ribossomo no vacúolo de suco celular.
+  > Ribossomos não formam vacúolos digestivos.
+
+## org-023 | 2 | Secreção
+Q: Uma célula do pâncreas produz grandes quantidades de enzimas digestivas para exportação. Quais organelas devem ser muito desenvolvidas nela?
+- Retículo liso e peroxissomos.
+  > O REL produz lipídios, não enzimas proteicas.
+- Lisossomos e vacúolo contrátil bem desenvolvidos.
+  > Essas organelas não fazem síntese e secreção de proteínas.
+* Retículo rugoso e complexo de Golgi.
+  > O RER sintetiza as enzimas, que são proteínas, e o Golgi as empacota para secreção.
+- Cloroplastos e leucoplastos.
+  > Plastos não existem em células animais.
+- Centríolos e cílios.
+  > Essas estruturas não produzem secreções.
+
+## org-024 | 2 | Retículo endoplasmático
+Q: Por que as células do fígado (hepatócitos) têm muito retículo endoplasmático liso?
+- Porque precisam produzir muitas proteínas de exportação.
+  > Proteínas de exportação dependem do RER.
+* Porque o REL participa da desintoxicação de álcool e medicamentos.
+  > O fígado neutraliza compostos tóxicos, e boa parte desse trabalho ocorre no REL.
+- Porque o REL faz a fotossíntese no fígado.
+  > Células animais não fazem fotossíntese.
+- Porque o REL produz os centríolos que essas células usam na divisão.
+  > Centríolos não são produzidos pelo retículo.
+- Porque o REL digere as hemácias velhas do sangue.
+  > A destruição de hemácias velhas não é papel do REL.
+
+## org-025 | 2 | Retículo endoplasmático
+Q: A membrana do retículo endoplasmático rugoso é contínua com:
+- a membrana interna da mitocôndria mais próxima.
+  > A mitocôndria tem membranas próprias, separadas do sistema de endomembranas.
+- a parede celular.
+  > A parede fica do lado de fora da membrana plasmática, em plantas.
+* a membrana externa do envoltório nuclear.
+  > Por isso também há ribossomos aderidos à face externa do envoltório nuclear.
+- a membrana do cloroplasto.
+  > O cloroplasto também tem membranas próprias.
+- o citoesqueleto.
+  > O citoesqueleto é formado por proteínas, não por membranas.
+
+## org-026 | 2 | Mitocôndria
+Q: Qual característica da **mitocôndria** a diferencia da maioria das outras organelas?
+- Ausência de membrana.
+  > A mitocôndria tem duas membranas.
+- Presença de clorofila.
+  > Clorofila é exclusiva dos cloroplastos.
+* DNA e ribossomos próprios.
+  > Essas características também aparecem nos cloroplastos.
+- Formação a partir de vesículas do complexo de Golgi.
+  > Mitocôndrias surgem pela divisão de mitocôndrias já existentes.
+- Presença de enzimas digestivas ácidas.
+  > Essas enzimas ficam nos lisossomos.
+
+## org-027 | 2 | Mitocôndria
+Q: O que são as **cristas mitocondriais** e qual sua importância?
+- Dobras da membrana externa que armazenam DNA.
+  > O DNA mitocondrial fica na matriz.
+* Dobras da membrana interna que aumentam a área para produzir ATP.
+  > Nas cristas ficam as proteínas que produzem a maior parte do ATP.
+- Pilhas de bolsas com clorofila que captam luz.
+  > Essas são os tilacoides do cloroplasto.
+- Vesículas que brotam da mitocôndria para secretar enzimas digestivas.
+  > Isso não ocorre. A secreção é feita pelo Golgi.
+- Filamentos de actina que movem a mitocôndria.
+  > Cristas são membranas, não filamentos.
+
+## org-028 | 2 | Mitocôndria e cloroplasto
+Q: Um colega afirma que plantas "não precisam de mitocôndrias, pois já têm cloroplastos". Qual é a correção?
+- Está certo: plantas obtêm toda a energia diretamente da luz.
+  > A luz é convertida em glicose, que ainda precisa ser degradada para gerar ATP no restante da célula.
+* Está errado: plantas também fazem respiração celular nas mitocôndrias.
+  > O cloroplasto produz glicose, e a mitocôndria degrada essa glicose para fornecer ATP às atividades da célula.
+- Está certo: só células animais e de fungos têm mitocôndrias.
+  > Plantas, fungos e protozoários também têm mitocôndrias.
+- Está errado: plantas têm mitocôndrias, mas elas fazem fotossíntese.
+  > Mitocôndrias fazem respiração, não fotossíntese.
+- Está certo: cloroplastos e mitocôndrias são a mesma organela.
+  > São organelas diferentes, com funções diferentes.
+
+## org-029 | 2 | Centríolos
+Q: Como as células de **plantas com flores**, que não têm centríolos, conseguem se dividir?
+- Elas não se dividem: só crescem de tamanho.
+  > Plantas crescem justamente por divisão celular.
+- Usam os cloroplastos para separar os cromossomos.
+  > Os cloroplastos não participam da divisão dos cromossomos.
+* Os microtúbulos do fuso se organizam mesmo sem centríolos.
+  > Centríolos não são indispensáveis: outras regiões da célula organizam os microtúbulos do fuso.
+- O vacúolo central empurra os cromossomos para os polos.
+  > O vacúolo não separa cromossomos.
+- A parede celular puxa os cromossomos para os lados da célula.
+  > A parede não age sobre os cromossomos.
+
+## org-030 | 2 | Centríolos
+Q: Qual estrutura, derivada dos centríolos, fica na base de cílios e flagelos?
+- O acrossomo.
+  > O acrossomo vem do Golgi e fica na cabeça do espermatozoide.
+* O corpo basal.
+  > O corpo basal organiza os microtúbulos que formam o eixo de cílios e flagelos.
+- O nucléolo.
+  > O nucléolo fica no núcleo e participa da formação dos ribossomos.
+- A crista da membrana interna.
+  > Cristas são dobras da membrana interna da mitocôndria.
+- O granum.
+  > O granum é uma pilha de tilacoides no cloroplasto.
+
+## org-031 | 2 | Peroxissomos
+Q: Além de decompor a água oxigenada, os peroxissomos participam de qual processo?
+* Oxidação de ácidos graxos e desintoxicação.
+  > Os peroxissomos quebram ácidos graxos de cadeia longa e neutralizam substâncias tóxicas, como parte do álcool.
+- Síntese das proteínas que a célula exporta.
+  > Isso ocorre no RER.
+- Fotossíntese nas células das folhas.
+  > Isso ocorre nos cloroplastos.
+- Formação do fuso que separa os cromossomos.
+  > O fuso é formado por microtúbulos.
+- Empacotamento de enzimas digestivas.
+  > Isso é feito pelo Golgi.
+
+## org-032 | 2 | Mitocôndria
+Q: Comparando a respiração celular aeróbia com a fermentação, qual é a diferença no saldo de ATP por glicose?
+- As duas produzem cerca de 2 ATP por glicose.
+  > A respiração aeróbia rende muito mais.
+- A fermentação rende cerca de 30 ATP, e a respiração, cerca de 2.
+  > Os valores estão invertidos.
+* A respiração rende cerca de 30 ATP, e a fermentação, cerca de 2.
+  > A respiração usa oxigênio e aproveita muito mais a energia da glicose.
+- A fermentação rende mais porque ocorre dentro da mitocôndria.
+  > A fermentação ocorre no citosol e rende menos.
+- Nenhuma das duas produz ATP.
+  > As duas produzem ATP, em quantidades diferentes.
+
+## org-033 | 2 | Vacúolos
+Q: Qual é a importância do vacúolo de suco celular para plantas não lenhosas?
+- Produzir a glicose usada pela planta inteira.
+  > A glicose é produzida nos cloroplastos.
+* Manter o turgor, que deixa a planta firme.
+  > Cheio de água, o vacúolo pressiona o citoplasma contra a parede celular, sustentando a planta.
+- Formar a parede celular de celulose.
+  > O vacúolo não produz a parede.
+- Realizar a respiração celular.
+  > Respiração celular ocorre nas mitocôndrias.
+- Organizar o fuso durante a divisão.
+  > O fuso é formado por microtúbulos.
+
+## org-034 | 2 | Complexo de Golgi
+Q: Na divisão das células vegetais, que papel o complexo de Golgi desempenha?
+- Forma os centríolos que organizam o fuso.
+  > Plantas com flores não têm centríolos.
+- Produz o ATP gasto na separação dos cromossomos.
+  > O ATP vem das mitocôndrias.
+* Suas vesículas formam a lamela média entre as células-filhas.
+  > A lamela média, rica em pectina, cola as paredes das duas novas células.
+- Destrói a parede da célula-mãe para liberar as filhas.
+  > A parede não é destruída nesse processo.
+- Duplica os cloroplastos antes da divisão começar.
+  > Cloroplastos se duplicam por conta própria.
+
+## org-035 | 2 | Organização celular
+Q: Qual é a principal vantagem da **compartimentação** por membranas nas células eucarióticas?
+- Permitir que a célula viva sem ribossomos.
+  > Ribossomos são indispensáveis a todas as células.
+* Permitir que reações incompatíveis ocorram ao mesmo tempo.
+  > Cada organela mantém seu próprio ambiente químico, como o interior ácido do lisossomo.
+- Impedir que a célula produza energia.
+  > A compartimentação não impede a produção de energia. A mitocôndria é um exemplo de compartimento.
+- Eliminar a necessidade de uma membrana plasmática externa.
+  > A membrana plasmática continua essencial.
+- Tornar a célula incapaz de se dividir.
+  > Células eucarióticas se dividem normalmente.
+
+## org-036 | 2 | Plastos
+Q: Um tomate muda de verde para vermelho ao amadurecer. O que acontece com os plastos de suas células?
+- Os cloroplastos são destruídos pelos lisossomos e substituídos por mitocôndrias.
+  > Mitocôndrias não substituem plastos nem dão cor ao fruto.
+* Os cloroplastos se transformam em cromoplastos, que acumulam pigmentos vermelhos.
+  > Os plastos podem se converter uns nos outros conforme a necessidade da célula.
+- Os leucoplastos produzem clorofila vermelha.
+  > Não existe clorofila vermelha, e leucoplastos são incolores.
+- Os cromoplastos se transformam em cloroplastos.
+  > O sentido está invertido: o fruto perde o verde.
+- O vacúolo absorve os cloroplastos inteiros.
+  > O vacúolo não absorve organelas dessa forma.
+
+## org-037 | 2 | Cloroplasto
+Q: Dentro do cloroplasto, onde ficam a clorofila e onde ocorre a fixação do carbono?
+- Ambas no estroma.
+  > A clorofila fica nas membranas dos tilacoides.
+- Ambas nos tilacoides.
+  > A fixação do carbono acontece no estroma.
+* A clorofila nos tilacoides, e a fixação do carbono no estroma.
+  > Nos tilacoides ocorrem as reações que dependem de luz. No estroma, o CO~2~ é incorporado em açúcares.
+- A clorofila no estroma, e a fixação do carbono nas cristas.
+  > Cristas existem nas mitocôndrias, não nos cloroplastos.
+- A clorofila na membrana externa, e a fixação do carbono no núcleo.
+  > Nenhum dos dois locais está correto.
+
+## org-038 | 3 | Secreção
+Q: Leia: "As proteínas de secreção são produzidas por ribossomos livres no citosol e vão diretamente para fora da célula." Qual é o erro da frase?
+- Proteínas de secreção são produzidas pelo REL.
+  > O REL não tem ribossomos e não produz proteínas.
+* Elas são feitas no RER e passam pelo Golgi antes de sair.
+  > O caminho é RER, vesículas de transporte, Golgi, vesículas de secreção e membrana plasmática.
+- Proteínas de secreção são produzidas pelas mitocôndrias da célula.
+  > Mitocôndrias produzem ATP e só uma parte de suas próprias proteínas.
+- A frase está correta.
+  > A frase erra o local de síntese e o trajeto.
+- Proteínas de secreção são produzidas pelos lisossomos.
+  > Lisossomos digerem, não sintetizam.
+
+## org-039 | 3 | Secreção
+Q: Qual sequência mostra o caminho de uma enzima digestiva produzida por uma célula do pâncreas até ser secretada?
+- Ribossomo livre, REL, lisossomo, membrana plasmática.
+  > O REL e o lisossomo não fazem parte da via de secreção de proteínas.
+- Complexo de Golgi, RER, peroxissomo, exocitose.
+  > A ordem está invertida e inclui o peroxissomo, que não participa.
+* RER, vesícula, Golgi, vesícula de secreção.
+  > A enzima é sintetizada no RER, modificada e empacotada no Golgi e liberada por exocitose.
+- REL, ribossomos, centríolo, membrana plasmática.
+  > O centríolo não participa da secreção.
+- Mitocôndria, peroxissomo, vacúolo digestivo, RER.
+  > Essas organelas não formam a via de secreção.
+
+## org-040 | 3 | Retículo endoplasmático
+Q: Uma pessoa que bebe muito álcool há anos precisa de doses cada vez maiores para sentir o mesmo efeito. Qual alteração celular ajuda a explicar isso?
+- Diminuição do número de mitocôndrias no cérebro.
+  > A tolerância descrita está ligada ao fígado.
+* Aumento do retículo liso nas células do fígado.
+  > Com mais REL, o fígado elimina o álcool mais depressa. A sobrecarga crônica, porém, lesa o órgão e pode levar à cirrose.
+- Aumento do retículo rugoso nas células do cérebro.
+  > Essa é uma pegadinha clássica: a organela e o órgão estão errados.
+- Destruição dos lisossomos das células do estômago.
+  > Isso não explica a tolerância.
+- Aumento dos cloroplastos no fígado.
+  > Células animais não têm cloroplastos.
+
+## org-041 | 3 | Peroxissomos
+Q: No filme *O Óleo de Lorenzo*, um menino tem adrenoleucodistrofia: ácidos graxos de cadeia muito longa se acumulam e destroem a bainha de mielina dos neurônios. Qual organela está com defeito?
+- Lisossomo, que deixou de digerir proteínas.
+  > O acúmulo é de ácidos graxos de cadeia longa, que são oxidados nos peroxissomos.
+- Mitocôndria, que parou de produzir ATP.
+  > O problema descrito é o acúmulo de lipídios, não a falta de energia.
+* Peroxissomo, que não oxida esses ácidos graxos.
+  > Sem a oxidação nos peroxissomos, os ácidos graxos se acumulam e lesam a mielina.
+- Ribossomo, que produz mielina defeituosa.
+  > A mielina é rica em lipídios e não é produzida pelos ribossomos.
+- Centríolo, que impede a divisão dos neurônios.
+  > A doença não envolve centríolos.
+
+## org-042 | 3 | Vacúolos
+Q: Uma planta ficou dias sem água e murchou, mas voltou a ficar firme poucas horas depois de regada. O que explica a recuperação?
+* A água entrou por osmose e encheu o vacúolo central.
+  > Sem água, o vacúolo perde volume e a planta murcha. Com água, a pressão sobre a parede volta.
+- Os cloroplastos produziram água pela fotossíntese durante a noite.
+  > A fotossíntese consome água.
+- As mitocôndrias produziram uma nova parede celular mais rígida.
+  > Mitocôndrias não produzem parede.
+- O vacúolo contrátil expulsou o excesso de sais.
+  > Vacúolo contrátil é típico de protozoários de água doce, não de plantas.
+- Os lisossomos digeriram a parede celular rígida.
+  > Isso deixaria a planta ainda mais frágil.
+
+## org-043 | 3 | Vacúolos
+Q: Leia: "Protozoários marinhos têm vacúolos contráteis mais ativos que os de água doce, por causa do sal do mar." A afirmação está:
+- correta, pois o sal entra na célula e precisa ser expulso pelo vacúolo.
+  > O vacúolo contrátil expulsa água, não sal.
+- correta, pois a água do mar é hipotônica em relação ao protozoário.
+  > A água do mar não é hipotônica em relação a ele.
+* incorreta, pois o vacúolo trabalha mais na água doce.
+  > A água doce é hipotônica. No mar, a entrada de água é pequena, e o vacúolo trabalha pouco ou nem existe.
+- incorreta, pois nenhum protozoário tem vacúolo contrátil funcional.
+  > Muitos protozoários de água doce têm vacúolo contrátil.
+- incorreta, pois o vacúolo contrátil só existe em plantas.
+  > Plantas têm vacúolo de suco celular, não contrátil.
+
+## org-044 | 3 | Mitocôndria
+Q: Considere as afirmações:
+I. Toda célula eucariótica do corpo humano tem mitocôndrias.
+II. As hemácias maduras humanas não têm mitocôndrias e obtêm ATP por fermentação.
+III. Células musculares têm muitas mitocôndrias, pois gastam muita energia.
+Está correto o que se afirma em:
+- I, apenas.
+  > A I está errada: as hemácias maduras não têm mitocôndrias.
+- I e III, apenas.
+  > A I está errada.
+* II e III, apenas.
+  > As hemácias maduras perdem núcleo e organelas, e assim não consomem o oxigênio que transportam.
+- I e II, apenas.
+  > A I contradiz a II e está errada.
+- I, II e III.
+  > A I está errada.
+
+## org-045 | 3 | Secreção
+Q: Em um experimento clássico, células do pâncreas receberam aminoácidos radioativos, e a radioatividade foi rastreada ao longo do tempo. Em que ordem ela aparece nas estruturas?
+- Golgi, RER, vesículas de secreção.
+  > O Golgi recebe as proteínas depois do RER.
+- Vesículas de secreção, Golgi, RER.
+  > Essa ordem está completamente invertida.
+* RER, Golgi, vesículas de secreção.
+  > Os aminoácidos viram proteína no RER, passam ao Golgi e saem em vesículas de secreção.
+- REL, lisossomos, mitocôndrias.
+  > Essas estruturas não formam a via de secreção de proteínas.
+- Núcleo, mitocôndrias, RER.
+  > Aminoácidos não são incorporados primeiro no núcleo ou nas mitocôndrias.
+
+## org-046 | 3 | Lisossomos
+Q: Em algumas doenças genéticas, falta uma enzima lisossômica. O que tende a acontecer nas células afetadas?
+- A célula passa a produzir mais ATP.
+  > A falta de uma enzima digestiva não aumenta a produção de energia.
+* Substâncias não digeridas se acumulam nos lisossomos.
+  > São as doenças de depósito lisossômico: o material não digerido se acumula ao longo do tempo.
+- Os peroxissomos assumem toda a digestão intracelular no lugar deles.
+  > Peroxissomos não substituem as hidrolases lisossômicas.
+- O RER deixa de existir na célula.
+  > O RER continua existindo.
+- A célula passa a fazer fotossíntese.
+  > Células animais não fazem fotossíntese.
+
+## org-047 | 3 | Complexo de Golgi
+Q: Um espermatozoide tem o flagelo normal, mas não tem acrossomo. Qual é a consequência e qual organela falhou na sua formação?
+- Ele não consegue nadar; falharam as mitocôndrias.
+  > O flagelo está normal, então ele nada.
+* Não penetra no ovócito; falhou o complexo de Golgi.
+  > As enzimas do acrossomo digerem os envoltórios do ovócito. Sem elas, não há fecundação.
+- Não penetra no ovócito; falhou o centríolo da base do flagelo.
+  > O centríolo forma a base do flagelo, não o acrossomo.
+- Ele fecunda normalmente; o acrossomo não tem função.
+  > O acrossomo é essencial para a fecundação.
+- Ele não tem DNA; falhou o núcleo.
+  > A ausência de acrossomo não afeta o núcleo.
+
+## org-048 | 3 | Lisossomos e peroxissomos
+Q: Considere as afirmações:
+I. Lisossomos contêm hidrolases que atuam em meio ácido.
+II. A catalase é a enzima típica dos lisossomos.
+III. Peroxissomos são abundantes nas células do fígado e dos rins.
+Está correto o que se afirma em:
+- I, apenas.
+  > A III também está correta.
+* I e III, apenas.
+  > A II está errada: a catalase é a enzima característica dos peroxissomos.
+- II e III, apenas.
+  > A II está errada.
+- I e II, apenas.
+  > A II está errada.
+- I, II e III.
+  > A II está errada.
+
+## org-049 | 3 | Mitocôndria e cloroplasto
+Q: Segundo a teoria da endossimbiose, mitocôndrias e cloroplastos se originaram de bactérias que passaram a viver dentro de outras células. Qual característica dessas organelas apoia essa teoria?
+- Terem sido formadas a partir do complexo de Golgi.
+  > Elas se originam da divisão de organelas preexistentes, não do Golgi.
+- Não possuírem nenhuma membrana.
+  > Elas têm duas membranas.
+* Terem DNA circular e ribossomos próprios.
+  > Também se dividem sozinhas e têm dupla membrana, semelhanças com bactérias.
+- Estarem presentes apenas em procariontes.
+  > Procariontes não têm mitocôndrias nem cloroplastos.
+- Serem produzidas pelos ribossomos aderidos ao RER.
+  > Ribossomos produzem proteínas, não organelas inteiras.
+
+## org-050 | 3 | Mitocôndria
+Q: Qual célula do corpo humano deve ter **mais mitocôndrias**?
+- Hemácia madura.
+  > A hemácia madura não tem mitocôndrias.
+- Célula morta da camada mais externa da pele.
+  > Células mortas não têm atividade metabólica.
+* Célula do músculo cardíaco.
+  > O coração trabalha sem parar e precisa de ATP o tempo todo, por isso suas células são ricas em mitocôndrias.
+- Célula de gordura em repouso.
+  > Ela é ocupada principalmente por uma gota de gordura e gasta pouca energia.
+- Célula da camada córnea das unhas.
+  > É uma célula morta, cheia de queratina.
+
+#! Questões com figura (org-051 a org-061)
+
+## org-051 | 1 | Célula animal (esquema)
+IMG: celula-animal
+Q: No esquema da célula animal, qual número indica o **complexo de Golgi**?
+- 2
+  > O 2 é o retículo rugoso, com ribossomos aderidos.
+- 3
+  > O 3 é o retículo liso, sem ribossomos.
+* 4
+  > O 4 mostra a pilha de sacos achatados com vesículas ao redor, típica do Golgi.
+- 6
+  > O 6 é um lisossomo.
+- 8
+  > O 8 são os centríolos.
+
+## org-052 | 2 | Célula animal (esquema)
+IMG: celula-animal
+Q: Qual número do esquema indica a organela que sintetiza lipídios e participa da desintoxicação?
+- 2
+  > O retículo rugoso produz proteínas.
+* 3
+  > O 3 é o retículo liso, formado por tubos sem ribossomos.
+- 4
+  > O Golgi modifica e empacota substâncias.
+- 7
+  > O peroxissomo também atua na desintoxicação, mas não sintetiza lipídios de membrana e hormônios.
+- 5
+  > A mitocôndria produz ATP.
+
+## org-053 | 2 | Célula animal (esquema)
+IMG: celula-animal
+Q: A organela 2 do esquema se diferencia da organela 3 por:
+* ter ribossomos aderidos e produzir proteínas.
+  > Os pontinhos sobre o 2 são ribossomos. O 3, liso, produz lipídios.
+- ter DNA próprio e produzir ATP.
+  > Essas são características da mitocôndria (5).
+- conter enzimas digestivas em meio ácido.
+  > Isso descreve o lisossomo (6).
+- ser formada por nove trincas de microtúbulos.
+  > Isso descreve os centríolos (8).
+- não ter membrana e ficar solta no citoplasma.
+  > O retículo rugoso é membranoso e contínuo com o envoltório nuclear.
+
+## org-054 | 3 | Célula animal (esquema)
+IMG: celula-animal
+Q: Qual sequência de números representa o caminho de uma enzima produzida para ser secretada pela célula?
+- 3, 6, 10
+  > O retículo liso e o lisossomo não fazem parte dessa via.
+* 2, 4, 10
+  > A enzima é sintetizada no retículo rugoso, segue para o Golgi e sai por exocitose na membrana plasmática.
+- 9, 7, 10
+  > Ribossomos livres produzem proteínas de uso interno, e o peroxissomo não participa da secreção.
+- 4, 2, 1
+  > A ordem está invertida e termina no núcleo, não fora da célula.
+- 2, 6, 5
+  > A enzima não passa por lisossomos e mitocôndrias para ser secretada.
+
+## org-055 | 2 | Célula animal (esquema)
+IMG: celula-animal
+Q: As organelas 6 e 7 do esquema são parecidas na aparência. Qual é a diferença entre elas?
+- A 6 decompõe água oxigenada, e a 7 digere partículas englobadas.
+  > As funções estão invertidas.
+* A 6 faz digestão intracelular, e a 7 decompõe água oxigenada.
+  > O 6 é um lisossomo e o 7 é um peroxissomo, com o cristal de enzimas desenhado no centro.
+- As duas produzem ATP, mas a 7 trabalha mais rápido que a 6.
+  > Quem produz ATP é a mitocôndria (5).
+- A 6 forma o fuso de divisão, e a 7 forma os cílios.
+  > Essas funções são dos microtúbulos e dos centríolos (8).
+- A 6 sintetiza proteínas, e a 7 sintetiza lipídios.
+  > Isso descreve os retículos rugoso (2) e liso (3).
+
+## org-056 | 1 | Célula vegetal (esquema)
+IMG: celula-vegetal
+Q: No esquema da célula vegetal, qual número indica a estrutura que mantém o **turgor** da célula?
+* 2
+  > O 2 é o vacúolo central, que pressiona o citoplasma contra a parede quando está cheio de água.
+- 1
+  > O 1 é a parede celular, que resiste à pressão, mas não a produz.
+- 3
+  > O 3 é um cloroplasto, que faz fotossíntese.
+- 5
+  > O 5 é o núcleo, empurrado para a borda pelo vacúolo.
+- 6
+  > O 6 é a membrana plasmática.
+
+## org-057 | 2 | Célula vegetal (esquema)
+IMG: celula-vegetal
+Q: Quais estruturas numeradas no esquema **não** existem em uma célula animal?
+- 3, 4 e 5
+  > Mitocôndria (4) e núcleo (5) existem em células animais.
+* 1, 2 e 3
+  > Parede celular, vacúolo central e cloroplastos são típicos das células vegetais.
+- 4, 5 e 6
+  > Mitocôndria, núcleo e membrana plasmática existem nas duas células.
+- 1, 4 e 6
+  > A mitocôndria (4) e a membrana (6) existem em células animais.
+- 2, 5 e 6
+  > O núcleo e a membrana plasmática existem em células animais.
+
+## org-058 | 3 | Célula vegetal (esquema)
+IMG: celula-vegetal
+Q: Nessa célula, qual estrutura produz glicose e qual a degrada para gerar ATP?
+- A 4 produz glicose, e a 3 a degrada.
+  > As funções estão invertidas.
+* A 3 produz glicose, e a 4 a degrada.
+  > O cloroplasto (3) faz fotossíntese, e a mitocôndria (4) faz respiração celular.
+- A 2 produz glicose, e a 5 a degrada.
+  > Vacúolo e núcleo não fazem essas funções.
+- A 1 produz glicose, e a 3 a degrada.
+  > A parede celular não produz glicose, e o cloroplasto não a degrada para gerar ATP.
+- A 3 faz as duas coisas, e a 4 não tem função.
+  > A célula vegetal depende das mitocôndrias para obter ATP.
+
+## org-059 | 1 | Mitocôndria e cloroplasto (esquema)
+IMG: mito-cloro
+Q: No esquema das organelas A e B, em qual número fica a **clorofila**?
+- 6
+  > O 6 é o estroma, o fluido onde ocorre a fixação do carbono.
+* 5
+  > O 5 é uma pilha de tilacoides (granum), cujas membranas contêm clorofila.
+- 4
+  > O 4 é o envoltório de duas membranas do cloroplasto.
+- 2
+  > O 2 é uma crista, na organela A, que é a mitocôndria.
+- 3
+  > O 3 é a matriz mitocondrial.
+
+## org-060 | 2 | Mitocôndria e cloroplasto (esquema)
+IMG: mito-cloro
+Q: O número 2 indica dobras da membrana interna da organela A. Qual é a importância delas?
+- Armazenar o DNA da organela.
+  > O DNA fica na matriz, desenhado como um pequeno anel.
+* Aumentar a área onde se produz ATP.
+  > As cristas reúnem as proteínas que produzem a maior parte do ATP da célula.
+- Captar a luz do Sol para a fotossíntese.
+  > Quem capta luz são os tilacoides da organela B.
+- Produzir enzimas digestivas.
+  > Enzimas digestivas ficam nos lisossomos.
+- Fixar o carbono do ar em moléculas de açúcar.
+  > A fixação do carbono ocorre no estroma do cloroplasto (6).
+
+## org-061 | 3 | Mitocôndria e cloroplasto (esquema)
+IMG: mito-cloro
+Q: Que característica comum às organelas A e B, visível no esquema, apoia a teoria da endossimbiose?
+- As duas têm clorofila nas membranas.
+  > Só a B, o cloroplasto, tem clorofila.
+- As duas têm cristas na membrana interna.
+  > Cristas existem só na A, a mitocôndria.
+* As duas têm duas membranas e DNA próprio.
+  > Dupla membrana e DNA circular próprio lembram bactérias englobadas por outra célula.
+- As duas não têm membrana.
+  > As duas têm duas membranas.
+- As duas produzem glicose a partir da luz.
+  > Só o cloroplasto produz glicose.

@@ -26,6 +26,7 @@
   --vermes: #B07210;
   --resp: #2C68C9;
   --cardio: #C22F57;
+  --org: #0D7A84;
   --display: "Bricolage", system-ui, sans-serif;
   --body: "Atkinson", system-ui, sans-serif;
   color-scheme: light;
@@ -49,6 +50,7 @@
   --vermes: #E2AA45;
   --resp: #74A6F7;
   --cardio: #F2708F;
+  --org: #4CC6CE;
   color-scheme: dark;
 }
 
@@ -67,6 +69,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--hema); outline-
 .vermes { --tema: var(--vermes); }
 .resp   { --tema: var(--resp); }
 .cardio { --tema: var(--cardio); }
+.org    { --tema: var(--org); }
 
 /* ---------- barra superior ---------- */
 .topbar {
@@ -281,12 +284,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--hema); outline-
   .inicio { padding: 26px 40px 60px; display: grid; grid-template-columns: 1fr 340px; gap: 28px 36px; }
   .saudacao { grid-column: 1 / -1; display: flex; align-items: flex-end; justify-content: space-between; }
   .saudacao h1 { font-size: 58px; }
-  .assuntos { grid-template-columns: repeat(3, 1fr); margin-top: 0; gap: 18px; align-content: start; }
-  .assunto { display: flex; flex-direction: column; align-items: stretch; padding: 22px; }
-  .assunto .placa { grid-row: auto; width: 78%; margin: 4px auto 18px; }
-  .assunto h2 { font-size: 22px; }
-  .assunto .acoes { flex-direction: column; align-items: stretch; margin-top: auto; padding-top: 16px; }
-  .assunto .acoes .btn { width: 100%; }
+  .assuntos { grid-template-columns: repeat(2, 1fr); margin-top: 0; gap: 18px; align-content: start; }
+  .assunto { grid-template-columns: 128px 1fr; padding: 20px; gap: 4px 18px; }
+  .assunto h2 { font-size: 21px; }
   .assunto .pendentes { min-height: 20px; }
   .barra-misto { position: static; padding: 0; background: none; }
   .lateral { display: grid; gap: 18px; align-content: start; }
@@ -455,8 +455,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--hema); outline-
 .nivel:disabled:hover { background: var(--surface-2); }
 
 /* figuras das questões */
-:root { --fig-musc: #E9B8AC; --fig-musc-borda: #A3584A; --fig-ven: #CFE0FA; --fig-ven-borda: #2C68C9; --fig-art: #F6CFD3; --fig-art-borda: #C23B3B; --fig-valva: #FFFFFF; --fig-linha: #1C1838; --fig-num-fundo: #FFFFFF; --fig-orgao: #F4F2FA; --fig-fundo: #FFFFFF; --fig-pulmao: #F5D5DA; --fig-pulmao-borda: #B85A6E; --fig-hum: #FBEBD5; --fig-amb: #DDF0E6; --fig-hosp: #E6E2FA; --fig-seta: #6B6788; }
-[data-theme="dark"] { --fig-musc: #5B3942; --fig-musc-borda: #C98A7C; --fig-ven: #233A63; --fig-ven-borda: #7FA9F2; --fig-art: #5C2832; --fig-art-borda: #F2788A; --fig-valva: #EEECF8; --fig-linha: #EEECF8; --fig-num-fundo: #1D1A38; --fig-orgao: #28244A; --fig-fundo: #1D1A38; --fig-pulmao: #4E2A3A; --fig-pulmao-borda: #E58AA0; --fig-hum: #4A3622; --fig-amb: #1E3D33; --fig-hosp: #312B63; --fig-seta: #A6A2C4; }
+:root { --fig-musc: #E9B8AC; --fig-musc-borda: #A3584A; --fig-ven: #CFE0FA; --fig-ven-borda: #2C68C9; --fig-art: #F6CFD3; --fig-art-borda: #C23B3B; --fig-valva: #FFFFFF; --fig-linha: #1C1838; --fig-num-fundo: #FFFFFF; --fig-orgao: #F4F2FA; --fig-fundo: #FFFFFF; --fig-pulmao: #F5D5DA; --fig-pulmao-borda: #B85A6E; --fig-hum: #FBEBD5; --fig-amb: #DDF0E6; --fig-hosp: #E6E2FA; --fig-seta: #6B6788; --fig-citop: #FBF8F2; --fig-nucleo: #E3DDF6; --fig-nucleolo: #A99AD8; --fig-ret: #B9A7E0; --fig-ret-borda: #6E5BA8; --fig-golgi: #F2C47F; --fig-golgi-borda: #A8731F; --fig-mito: #F4BFA8; --fig-mito-borda: #B0553A; --fig-matriz: #FBE3D8; --fig-liso: #D8C3F2; --fig-liso-borda: #7A54B8; --fig-perox: #CFE8D7; --fig-perox-borda: #3E8A5C; --fig-centr: #DCE7F7; --fig-parede: #CFE3B6; --fig-parede-borda: #5E8A3A; --fig-vac: #DCEBFA; --fig-cloro: #A9D98F; --fig-cloro-borda: #3E7A2E; --fig-estroma: #E3F3D8; }
+[data-theme="dark"] { --fig-musc: #5B3942; --fig-musc-borda: #C98A7C; --fig-ven: #233A63; --fig-ven-borda: #7FA9F2; --fig-art: #5C2832; --fig-art-borda: #F2788A; --fig-valva: #EEECF8; --fig-linha: #EEECF8; --fig-num-fundo: #1D1A38; --fig-orgao: #28244A; --fig-fundo: #1D1A38; --fig-pulmao: #4E2A3A; --fig-pulmao-borda: #E58AA0; --fig-hum: #4A3622; --fig-amb: #1E3D33; --fig-hosp: #312B63; --fig-seta: #A6A2C4; --fig-citop: #221F40; --fig-nucleo: #3A3368; --fig-nucleolo: #7C6CC4; --fig-ret: #4E4290; --fig-ret-borda: #A898E8; --fig-golgi: #6A4E22; --fig-golgi-borda: #E8B868; --fig-mito: #6A3628; --fig-mito-borda: #F09A7C; --fig-matriz: #3E2420; --fig-liso: #4A3570; --fig-liso-borda: #C4A4F0; --fig-perox: #1E4430; --fig-perox-borda: #6CCB92; --fig-centr: #2A3A5C; --fig-parede: #2E4224; --fig-parede-borda: #9CC97A; --fig-vac: #1F3552; --fig-cloro: #2F5A26; --fig-cloro-borda: #9CD884; --fig-estroma: #1F3A1C; }
 .figura { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 12px 12px 8px; margin: 16px 0 4px; max-width: 440px; cursor: zoom-in; }
 .figura svg { display: block; width: 100%; height: auto; }
 .figura figcaption { text-align: center; font-size: 13px; color: var(--ink-3); margin-top: 4px; }
